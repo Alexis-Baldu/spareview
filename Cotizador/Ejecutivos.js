@@ -22,6 +22,11 @@ window.ejecutivos = [
     telefono: "+56991957914"
 },
 {
+    nombre: "Lucia Elgueda",
+    email: "lucia.elgueda@imegaventus.cl",
+    telefono: "+56952170044"
+},
+{
     nombre: "Mariana De Luca",
     email: "serviciotecnico4@ventuscorp.cl",
     telefono: "+56947711407"
