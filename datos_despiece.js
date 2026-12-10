@@ -4086,6 +4086,12 @@ const datosDespiece = [
     "modelo": "EUG-910"
   },
   {
+    "codigoFabrica": "4581510",
+    "codigoSAP": 500455,
+    "cantidad": 1,
+    "modelo": "BF-910T-HDO"
+  },
+  {
     "codigoFabrica": "4582030",
     "codigoSAP": 500456,
     "cantidad": 1,
@@ -6308,8 +6314,8 @@ const datosDespiece = [
   {
     "codigoFabrica": "1209 0008",
     "codigoSAP": 500567,
-    "cantidad": null,
-    "modelo": "1"
+    "cantidad": 1,
+    "modelo": "BYM-102"
   },
   {
     "codigoFabrica": "1209 0009",
@@ -20307,7 +20313,7 @@ const datosDespiece = [
     "codigoFabrica": "101013600016R011",
     "codigoSAP": 502034,
     "cantidad": 8,
-    "modelo": "VC-800LS INV"
+    "modelo": "VC-800L INV"
   },
   {
     "codigoFabrica": "101013600016R011",
@@ -38118,6 +38124,12 @@ const datosDespiece = [
     "modelo": "VMPC-8"
   },
   {
+    "codigoFabrica": "103011000004R066",
+    "codigoSAP": 504041,
+    "cantidad": 1,
+    "modelo": "VSP-50MAX"
+  },
+  {
     "codigoFabrica": "103011000004R067",
     "codigoSAP": 504042,
     "cantidad": 1,
@@ -53490,18 +53502,6 @@ const datosDespiece = [
     "modelo": "VAM-50"
   },
   {
-    "codigoFabrica": "5",
-    "codigoSAP": 506048,
-    "cantidad": 1,
-    "modelo": "VHPE-REV1"
-  },
-  {
-    "codigoFabrica": "102013900005R066",
-    "codigoSAP": 506048,
-    "cantidad": 1,
-    "modelo": "VHPE-REV2"
-  },
-  {
     "codigoFabrica": "102013900006R055",
     "codigoSAP": 506049,
     "cantidad": 1,
@@ -57414,6 +57414,18 @@ const datosDespiece = [
     "modelo": "CTVD-600"
   },
   {
+    "codigoFabrica": "",
+    "codigoSAP": 506582,
+    "cantidad": 1,
+    "modelo": "VC-540L INV"
+  },
+  {
+    "codigoFabrica": "",
+    "codigoSAP": 506582,
+    "cantidad": 1,
+    "modelo": "VC-800L INV"
+  },
+  {
     "codigoFabrica": "101012900045R021",
     "codigoSAP": 506583,
     "cantidad": 1,
@@ -57426,10 +57438,28 @@ const datosDespiece = [
     "modelo": "CTVD-330"
   },
   {
+    "codigoFabrica": "0L1535",
+    "codigoSAP": 506584,
+    "cantidad": 3,
+    "modelo": "ESR20EL5"
+  },
+  {
+    "codigoFabrica": "0L1535",
+    "codigoSAP": 506584,
+    "cantidad": 1,
+    "modelo": "EMR25NERV"
+  },
+  {
     "codigoFabrica": "101012900045R022",
     "codigoSAP": 506585,
     "cantidad": 1,
     "modelo": "CTVD-215"
+  },
+  {
+    "codigoFabrica": "096059",
+    "codigoSAP": 506586,
+    "cantidad": 1,
+    "modelo": "PA7 PRO"
   },
   {
     "codigoFabrica": "101012900045R032",
@@ -57466,6 +57496,12 @@ const datosDespiece = [
     "codigoSAP": 506590,
     "cantidad": 1,
     "modelo": "CTVD-215"
+  },
+  {
+    "codigoFabrica": "096067",
+    "codigoSAP": 506591,
+    "cantidad": 1,
+    "modelo": "PA7 PRO"
   },
   {
     "codigoFabrica": "101012900045R038",
@@ -64574,20 +64610,20 @@ const datosDespiece = [
   {
     "codigoFabrica": "0CK9EU",
     "codigoSAP": 507406,
-    "cantidad": null,
-    "modelo": "1"
+    "cantidad": 1,
+    "modelo": "ECOE201K2A0"
   },
   {
     "codigoFabrica": "0CK9EU",
     "codigoSAP": 507406,
-    "cantidad": null,
-    "modelo": "1"
+    "cantidad": 1,
+    "modelo": "ECOE202C2A0"
   },
   {
     "codigoFabrica": "0CK9EU",
     "codigoSAP": 507406,
-    "cantidad": null,
-    "modelo": "1"
+    "cantidad": 1,
+    "modelo": "ECOG201K2H0"
   },
   {
     "codigoFabrica": "0CK9EV",
@@ -71918,8 +71954,8 @@ const datosDespiece = [
   {
     "codigoFabrica": "40.06.816P",
     "codigoSAP": 508203,
-    "cantidad": null,
-    "modelo": "1"
+    "cantidad": 1,
+    "modelo": "ICOMBI"
   },
   {
     "codigoFabrica": "40.07.257P",
@@ -77028,18 +77064,6 @@ const datosDespiece = [
     "modelo": "ECOE201K2A0"
   },
   {
-    "codigoFabrica": "0CK598",
-    "codigoSAP": 508943,
-    "cantidad": null,
-    "modelo": ""
-  },
-  {
-    "codigoFabrica": "0CK598",
-    "codigoSAP": 508943,
-    "cantidad": null,
-    "modelo": ""
-  },
-  {
     "codigoFabrica": "0CK631",
     "codigoSAP": 508944,
     "cantidad": 1,
@@ -79800,10 +79824,22 @@ const datosDespiece = [
     "modelo": "TERRA"
   },
   {
+    "codigoFabrica": "3.012.004.4031",
+    "codigoSAP": 509249,
+    "cantidad": 1,
+    "modelo": "EOS"
+  },
+  {
     "codigoFabrica": "3.023.005.4004",
     "codigoSAP": 509250,
     "cantidad": 1,
     "modelo": "TERRA"
+  },
+  {
+    "codigoFabrica": "3.023.005.4004",
+    "codigoSAP": 509250,
+    "cantidad": 1,
+    "modelo": "EOS"
   },
   {
     "codigoFabrica": "2.033.001.1001",
@@ -81429,55 +81465,55 @@ const datosDespiece = [
     "codigoFabrica": "300BN003",
     "codigoSAP": 509377,
     "cantidad": 1,
-    "modelo": "V-300 AUTO PRO"
+    "modelo": "V-300 AUTO"
   },
   {
     "codigoFabrica": "300BN009",
     "codigoSAP": 509378,
     "cantidad": 1,
-    "modelo": "V-300 AUTO PRO"
+    "modelo": "V-300 AUTO"
   },
   {
     "codigoFabrica": "300BN013",
     "codigoSAP": 509379,
     "cantidad": 1,
-    "modelo": "V-300 AUTO PRO"
+    "modelo": "V-300 AUTO"
   },
   {
     "codigoFabrica": "300BN015",
     "codigoSAP": 509380,
     "cantidad": 1,
-    "modelo": "V-300 AUTO PRO"
+    "modelo": "V-300 AUTO"
   },
   {
     "codigoFabrica": "300BN016",
     "codigoSAP": 509381,
     "cantidad": 1,
-    "modelo": "V-300 AUTO PRO"
+    "modelo": "V-300 AUTO"
   },
   {
     "codigoFabrica": "300BN043",
     "codigoSAP": 509382,
     "cantidad": 1,
-    "modelo": "V-300 AUTO PRO"
+    "modelo": "V-300 AUTO"
   },
   {
     "codigoFabrica": "300BN058",
     "codigoSAP": 509383,
     "cantidad": 1,
-    "modelo": "V-300 AUTO PRO"
+    "modelo": "V-300 AUTO"
   },
   {
     "codigoFabrica": "300BN076",
     "codigoSAP": 509384,
     "cantidad": 1,
-    "modelo": "V-300 AUTO PRO"
+    "modelo": "V-300 AUTO"
   },
   {
     "codigoFabrica": "300BN084",
     "codigoSAP": 509385,
     "cantidad": 1,
-    "modelo": "V-300 AUTO PRO"
+    "modelo": "V-300 AUTO"
   },
   {
     "codigoFabrica": "Y02",
@@ -85165,6 +85201,12 @@ const datosDespiece = [
   },
   {
     "codigoFabrica": "",
+    "codigoSAP": 509649,
+    "cantidad": 1,
+    "modelo": "VC-800L INV"
+  },
+  {
+    "codigoFabrica": "",
     "codigoSAP": 509650,
     "cantidad": 1,
     "modelo": "KRF25-2"
@@ -85372,5 +85414,1817 @@ const datosDespiece = [
     "codigoSAP": 509661,
     "cantidad": 1,
     "modelo": "X-8C"
+  },
+  {
+    "codigoFabrica": "130.04836.1",
+    "codigoSAP": 509663,
+    "cantidad": 1,
+    "modelo": "L12 HL"
+  },
+  {
+    "codigoFabrica": "130.02556.0",
+    "codigoSAP": 509664,
+    "cantidad": 1,
+    "modelo": "L12 HL"
+  },
+  {
+    "codigoFabrica": "130.04841.5",
+    "codigoSAP": 509665,
+    "cantidad": 1,
+    "modelo": "L12 HL"
+  },
+  {
+    "codigoFabrica": "110.00060.0",
+    "codigoSAP": 509666,
+    "cantidad": 1,
+    "modelo": "L12 HL"
+  },
+  {
+    "codigoFabrica": "110.01141.5",
+    "codigoSAP": 509667,
+    "cantidad": 1,
+    "modelo": "L12 HL"
+  },
+  {
+    "codigoFabrica": "K04980",
+    "codigoSAP": 509668,
+    "cantidad": 1,
+    "modelo": "CS 45.15"
+  },
+  {
+    "codigoFabrica": "K04323",
+    "codigoSAP": 509669,
+    "cantidad": 1,
+    "modelo": "CS 45.15"
+  },
+  {
+    "codigoFabrica": "72.00.067P",
+    "codigoSAP": 509670,
+    "cantidad": 1,
+    "modelo": "SCCWE101G"
+  },
+  {
+    "codigoFabrica": "87.01.024",
+    "codigoSAP": 509671,
+    "cantidad": 1,
+    "modelo": "SCCWE101G"
+  },
+  {
+    "codigoFabrica": "87.01.082",
+    "codigoSAP": 509672,
+    "cantidad": 1,
+    "modelo": "SCCWE101G"
+  },
+  {
+    "codigoFabrica": "56.01.466P",
+    "codigoSAP": 509673,
+    "cantidad": 1,
+    "modelo": "ICC061E"
+  },
+  {
+    "codigoFabrica": "56.01.466P",
+    "codigoSAP": 509673,
+    "cantidad": 1,
+    "modelo": "ICP101E"
+  },
+  {
+    "codigoFabrica": "56.01.466P",
+    "codigoSAP": 509673,
+    "cantidad": 1,
+    "modelo": "ICC101G"
+  },
+  {
+    "codigoFabrica": "56.01.466P",
+    "codigoSAP": 509673,
+    "cantidad": 1,
+    "modelo": "ICC201E"
+  },
+  {
+    "codigoFabrica": "56.01.466P",
+    "codigoSAP": 509673,
+    "cantidad": 1,
+    "modelo": "ICC202E"
+  },
+  {
+    "codigoFabrica": "A0805000028",
+    "codigoSAP": 509674,
+    "cantidad": 2,
+    "modelo": "UDR-12"
+  },
+  {
+    "codigoFabrica": "01203620",
+    "codigoSAP": 509675,
+    "cantidad": 1,
+    "modelo": "MKF1111GTC"
+  },
+  {
+    "codigoFabrica": "01900031",
+    "codigoSAP": 509676,
+    "cantidad": 1,
+    "modelo": "MKF1111GTC"
+  },
+  {
+    "codigoFabrica": "11080200",
+    "codigoSAP": 509677,
+    "cantidad": 1,
+    "modelo": "INO-9SG15"
+  },
+  {
+    "codigoFabrica": "11203602000659",
+    "codigoSAP": 509678,
+    "cantidad": 1,
+    "modelo": "VHCA-1000"
+  },
+  {
+    "codigoFabrica": "B.5.03.038",
+    "codigoSAP": 509679,
+    "cantidad": 1,
+    "modelo": "VMCH-120"
+  },
+  {
+    "codigoFabrica": "B.5.03.038",
+    "codigoSAP": 509679,
+    "cantidad": 1,
+    "modelo": "VMCH-120C"
+  },
+  {
+    "codigoFabrica": "B.5.03.038",
+    "codigoSAP": 509679,
+    "cantidad": 1,
+    "modelo": "VMCH-145"
+  },
+  {
+    "codigoFabrica": "B.5.03.038",
+    "codigoSAP": 509679,
+    "cantidad": 1,
+    "modelo": "VMCH-145C"
+  },
+  {
+    "codigoFabrica": "B.5.03.038",
+    "codigoSAP": 509679,
+    "cantidad": 1,
+    "modelo": "VMCH-160"
+  },
+  {
+    "codigoFabrica": "B.5.03.038",
+    "codigoSAP": 509679,
+    "cantidad": 1,
+    "modelo": "VMCH-160C"
+  },
+  {
+    "codigoFabrica": "B.5.03.038",
+    "codigoSAP": 509679,
+    "cantidad": 1,
+    "modelo": "MCH-195"
+  },
+  {
+    "codigoFabrica": "B.5.03.038",
+    "codigoSAP": 509679,
+    "cantidad": 1,
+    "modelo": "VMCH-195C"
+  },
+  {
+    "codigoFabrica": "B.5.03.039",
+    "codigoSAP": 509680,
+    "cantidad": 1,
+    "modelo": "VMCH-120"
+  },
+  {
+    "codigoFabrica": "B.5.03.039",
+    "codigoSAP": 509680,
+    "cantidad": 1,
+    "modelo": "VMCH-120C"
+  },
+  {
+    "codigoFabrica": "B.5.03.039",
+    "codigoSAP": 509680,
+    "cantidad": 1,
+    "modelo": "VMCH-145"
+  },
+  {
+    "codigoFabrica": "B.5.03.039",
+    "codigoSAP": 509680,
+    "cantidad": 1,
+    "modelo": "VMCH-145C"
+  },
+  {
+    "codigoFabrica": "B.5.03.039",
+    "codigoSAP": 509680,
+    "cantidad": 1,
+    "modelo": "VMCH-160"
+  },
+  {
+    "codigoFabrica": "B.5.03.039",
+    "codigoSAP": 509680,
+    "cantidad": 1,
+    "modelo": "VMCH-160C"
+  },
+  {
+    "codigoFabrica": "B.5.03.039",
+    "codigoSAP": 509680,
+    "cantidad": 1,
+    "modelo": "MCH-195"
+  },
+  {
+    "codigoFabrica": "B.5.03.039",
+    "codigoSAP": 509680,
+    "cantidad": 1,
+    "modelo": "VMCH-195C"
+  },
+  {
+    "codigoFabrica": "B.7.HW.120.030",
+    "codigoSAP": 509681,
+    "cantidad": 1,
+    "modelo": "VMCH-120"
+  },
+  {
+    "codigoFabrica": "B.7.HW.120.030",
+    "codigoSAP": 509681,
+    "cantidad": 1,
+    "modelo": "VMCH-120C"
+  },
+  {
+    "codigoFabrica": "B.2.HW.120.020",
+    "codigoSAP": 509682,
+    "cantidad": 2,
+    "modelo": "VMCH-120"
+  },
+  {
+    "codigoFabrica": "B.2.HW.120.020",
+    "codigoSAP": 509682,
+    "cantidad": 2,
+    "modelo": "VMCH-120C"
+  },
+  {
+    "codigoFabrica": "B.2.HW.120.020",
+    "codigoSAP": 509682,
+    "cantidad": 2,
+    "modelo": "VMCH-160"
+  },
+  {
+    "codigoFabrica": "B.2.HW.120.020",
+    "codigoSAP": 509682,
+    "cantidad": 2,
+    "modelo": "VMCH-160C"
+  },
+  {
+    "codigoFabrica": "B.7.HW.120.061",
+    "codigoSAP": 509683,
+    "cantidad": 2,
+    "modelo": "VMCH-120C"
+  },
+  {
+    "codigoFabrica": "B.7.HW.120.061",
+    "codigoSAP": 509683,
+    "cantidad": 2,
+    "modelo": "VMCH-160C"
+  },
+  {
+    "codigoFabrica": "B.7.HW.120.040",
+    "codigoSAP": 509684,
+    "cantidad": 1,
+    "modelo": "VMCH-120C"
+  },
+  {
+    "codigoFabrica": "B.7.HW.120.040",
+    "codigoSAP": 509684,
+    "cantidad": 1,
+    "modelo": "VMCH-145C"
+  },
+  {
+    "codigoFabrica": "B7.HW.120.050",
+    "codigoSAP": 509685,
+    "cantidad": 1,
+    "modelo": "VMCH-120C"
+  },
+  {
+    "codigoFabrica": "B.2.CW.120.010",
+    "codigoSAP": 509686,
+    "cantidad": 1,
+    "modelo": "VMCH-120"
+  },
+  {
+    "codigoFabrica": "B.2.CW.120.010",
+    "codigoSAP": 509686,
+    "cantidad": 1,
+    "modelo": "VMCH-120C"
+  },
+  {
+    "codigoFabrica": "B.2.CW.120.010",
+    "codigoSAP": 509686,
+    "cantidad": 1,
+    "modelo": "VMCH-145"
+  },
+  {
+    "codigoFabrica": "B.2.CW.120.010",
+    "codigoSAP": 509686,
+    "cantidad": 1,
+    "modelo": "VMCH-145C"
+  },
+  {
+    "codigoFabrica": "B2.CW.120.020",
+    "codigoSAP": 509687,
+    "cantidad": 1,
+    "modelo": "VMCH-120"
+  },
+  {
+    "codigoFabrica": "B2.CW.120.020",
+    "codigoSAP": 509687,
+    "cantidad": 1,
+    "modelo": "VMCH-120C"
+  },
+  {
+    "codigoFabrica": "B2.CW.120.020",
+    "codigoSAP": 509687,
+    "cantidad": 1,
+    "modelo": "VMCH-145"
+  },
+  {
+    "codigoFabrica": "B2.CW.120.020",
+    "codigoSAP": 509687,
+    "cantidad": 1,
+    "modelo": "VMCH-145C"
+  },
+  {
+    "codigoFabrica": "B2.HW.120.010",
+    "codigoSAP": 509688,
+    "cantidad": 1,
+    "modelo": "VMCH-120"
+  },
+  {
+    "codigoFabrica": "B2.HW.120.010",
+    "codigoSAP": 509688,
+    "cantidad": 1,
+    "modelo": "VMCH-120C"
+  },
+  {
+    "codigoFabrica": "B2.HW.120.010",
+    "codigoSAP": 509688,
+    "cantidad": 1,
+    "modelo": "VMCH-145"
+  },
+  {
+    "codigoFabrica": "B2.HW.120.010",
+    "codigoSAP": 509688,
+    "cantidad": 1,
+    "modelo": "VMCH-145C"
+  },
+  {
+    "codigoFabrica": "B.5.09.001",
+    "codigoSAP": 509689,
+    "cantidad": 1,
+    "modelo": "VMCH-120"
+  },
+  {
+    "codigoFabrica": "B.5.09.001",
+    "codigoSAP": 509689,
+    "cantidad": 1,
+    "modelo": "VMCH-120C"
+  },
+  {
+    "codigoFabrica": "B.5.09.001",
+    "codigoSAP": 509689,
+    "cantidad": 1,
+    "modelo": "VMCH-145"
+  },
+  {
+    "codigoFabrica": "B.5.09.001",
+    "codigoSAP": 509689,
+    "cantidad": 1,
+    "modelo": "VMCH-145C"
+  },
+  {
+    "codigoFabrica": "B.9.02.003",
+    "codigoSAP": 509690,
+    "cantidad": 1,
+    "modelo": "VMCH-120"
+  },
+  {
+    "codigoFabrica": "B.9.02.003",
+    "codigoSAP": 509690,
+    "cantidad": 1,
+    "modelo": "VMCH-120C"
+  },
+  {
+    "codigoFabrica": "B.9.02.003",
+    "codigoSAP": 509690,
+    "cantidad": 1,
+    "modelo": "VMCH-145"
+  },
+  {
+    "codigoFabrica": "B.9.02.003",
+    "codigoSAP": 509690,
+    "cantidad": 1,
+    "modelo": "VMCH-145C"
+  },
+  {
+    "codigoFabrica": "B.9.02.003",
+    "codigoSAP": 509690,
+    "cantidad": 1,
+    "modelo": "VMCH-160"
+  },
+  {
+    "codigoFabrica": "B.9.02.003",
+    "codigoSAP": 509690,
+    "cantidad": 1,
+    "modelo": "VMCH-160C"
+  },
+  {
+    "codigoFabrica": "B.9.02.003",
+    "codigoSAP": 509690,
+    "cantidad": 1,
+    "modelo": "VMCH-195"
+  },
+  {
+    "codigoFabrica": "B.9.02.003",
+    "codigoSAP": 509690,
+    "cantidad": 1,
+    "modelo": "VMCH-195C"
+  },
+  {
+    "codigoFabrica": "B.7.HW.120.020",
+    "codigoSAP": 509691,
+    "cantidad": 2,
+    "modelo": "VMCH-120"
+  },
+  {
+    "codigoFabrica": "B.7.HW.120.020",
+    "codigoSAP": 509691,
+    "cantidad": 2,
+    "modelo": "VMCH-160"
+  },
+  {
+    "codigoFabrica": "B.7.HW.120.010",
+    "codigoSAP": 509692,
+    "cantidad": 1,
+    "modelo": "VMCH-120"
+  },
+  {
+    "codigoFabrica": "B.7.HW.160.020",
+    "codigoSAP": 509693,
+    "cantidad": 2,
+    "modelo": "VMCH-160"
+  },
+  {
+    "codigoFabrica": "B.7.HW.160.020",
+    "codigoSAP": 509693,
+    "cantidad": 2,
+    "modelo": "VMCH-160C"
+  },
+  {
+    "codigoFabrica": "B.7.HW.160.030",
+    "codigoSAP": 509694,
+    "cantidad": 1,
+    "modelo": "VMCH-160C"
+  },
+  {
+    "codigoFabrica": "B.7.HW.160.030",
+    "codigoSAP": 509694,
+    "cantidad": 1,
+    "modelo": "VMCH-195C"
+  },
+  {
+    "codigoFabrica": "B.7.HW.160.040",
+    "codigoSAP": 509695,
+    "cantidad": 1,
+    "modelo": "VMCH-160C"
+  },
+  {
+    "codigoFabrica": "B.2.CW.160.010",
+    "codigoSAP": 509696,
+    "cantidad": 1,
+    "modelo": "VMCH-160"
+  },
+  {
+    "codigoFabrica": "B.2.CW.160.010",
+    "codigoSAP": 509696,
+    "cantidad": 1,
+    "modelo": "VMCH-160C"
+  },
+  {
+    "codigoFabrica": "B.2.CW.160.010",
+    "codigoSAP": 509696,
+    "cantidad": 1,
+    "modelo": "VMCH-195"
+  },
+  {
+    "codigoFabrica": "B.2.CW.160.010",
+    "codigoSAP": 509696,
+    "cantidad": 1,
+    "modelo": "VMCH-195C"
+  },
+  {
+    "codigoFabrica": "B.2.CW.160.020",
+    "codigoSAP": 509697,
+    "cantidad": 1,
+    "modelo": "VMCH-160"
+  },
+  {
+    "codigoFabrica": "B.2.CW.160.020",
+    "codigoSAP": 509697,
+    "cantidad": 1,
+    "modelo": "VMCH-160C"
+  },
+  {
+    "codigoFabrica": "B.2.CW.160.020",
+    "codigoSAP": 509697,
+    "cantidad": 1,
+    "modelo": "VMCH-195"
+  },
+  {
+    "codigoFabrica": "B.2.CW.160.020",
+    "codigoSAP": 509697,
+    "cantidad": 1,
+    "modelo": "VMCH-195C"
+  },
+  {
+    "codigoFabrica": "B.2.HW.160.010",
+    "codigoSAP": 509698,
+    "cantidad": 1,
+    "modelo": "VMCH-160"
+  },
+  {
+    "codigoFabrica": "B.2.HW.160.010",
+    "codigoSAP": 509698,
+    "cantidad": 1,
+    "modelo": "VMCH-160C"
+  },
+  {
+    "codigoFabrica": "B.2.HW.160.010",
+    "codigoSAP": 509698,
+    "cantidad": 1,
+    "modelo": "VMCH-195"
+  },
+  {
+    "codigoFabrica": "B.2.HW.160.010",
+    "codigoSAP": 509698,
+    "cantidad": 1,
+    "modelo": "VMCH-195C"
+  },
+  {
+    "codigoFabrica": "B.5.09.002",
+    "codigoSAP": 509699,
+    "cantidad": 1,
+    "modelo": "VMCH-160"
+  },
+  {
+    "codigoFabrica": "B.5.09.002",
+    "codigoSAP": 509699,
+    "cantidad": 1,
+    "modelo": "VMCH-160C"
+  },
+  {
+    "codigoFabrica": "B.5.09.002",
+    "codigoSAP": 509699,
+    "cantidad": 1,
+    "modelo": "VMCH-195C"
+  },
+  {
+    "codigoFabrica": "B.7.HW.160.10",
+    "codigoSAP": 509700,
+    "cantidad": 1,
+    "modelo": "VMCH-160"
+  },
+  {
+    "codigoFabrica": "B.7.HW.145R.030",
+    "codigoSAP": 509701,
+    "cantidad": 2,
+    "modelo": "VMCH-145C"
+  },
+  {
+    "codigoFabrica": "B.7.HW.145R.010",
+    "codigoSAP": 509702,
+    "cantidad": 1,
+    "modelo": "VMCH-145"
+  },
+  {
+    "codigoFabrica": "B.7.HW.145R.010",
+    "codigoSAP": 509702,
+    "cantidad": 1,
+    "modelo": "VMCH-145C"
+  },
+  {
+    "codigoFabrica": "B.7.HW.145R.010",
+    "codigoSAP": 509702,
+    "cantidad": 1,
+    "modelo": "VMCH-195C"
+  },
+  {
+    "codigoFabrica": "B.7.HW.145R.010",
+    "codigoSAP": 509702,
+    "cantidad": 1,
+    "modelo": "VMCH-195"
+  },
+  {
+    "codigoFabrica": "B.7.HW.145.010",
+    "codigoSAP": 509703,
+    "cantidad": 2,
+    "modelo": "VMCH-145C"
+  },
+  {
+    "codigoFabrica": "B.7.HW.195R.020",
+    "codigoSAP": 509704,
+    "cantidad": 2,
+    "modelo": "VMCH-195"
+  },
+  {
+    "codigoFabrica": "B.7.HW.195R.020",
+    "codigoSAP": 509704,
+    "cantidad": 2,
+    "modelo": "VMCH-195C"
+  },
+  {
+    "codigoFabrica": "B.7.HW.195.010",
+    "codigoSAP": 509705,
+    "cantidad": 1,
+    "modelo": "VMCH-195C"
+  },
+  {
+    "codigoFabrica": "B.7.HW.195R.010",
+    "codigoSAP": 509706,
+    "cantidad": 1,
+    "modelo": "VMCH-195"
+  },
+  {
+    "codigoFabrica": "B.5.09.006",
+    "codigoSAP": 509707,
+    "cantidad": 1,
+    "modelo": "VMCH-195"
+  },
+  {
+    "codigoFabrica": "3.041.010.4004",
+    "codigoSAP": 509708,
+    "cantidad": 1,
+    "modelo": "EOS"
+  },
+  {
+    "codigoFabrica": "3.041.010.4005",
+    "codigoSAP": 509709,
+    "cantidad": 1,
+    "modelo": "EOS"
+  },
+  {
+    "codigoFabrica": "5.002.001.2042",
+    "codigoSAP": 509710,
+    "cantidad": 1,
+    "modelo": "EOS"
+  },
+  {
+    "codigoFabrica": "6",
+    "codigoSAP": 509711,
+    "cantidad": 1,
+    "modelo": "VAM2B-20"
+  },
+  {
+    "codigoFabrica": "44",
+    "codigoSAP": 509712,
+    "cantidad": 4,
+    "modelo": "VAM2B-20"
+  },
+  {
+    "codigoFabrica": "2.041.010.0501",
+    "codigoSAP": 509713,
+    "cantidad": 1,
+    "modelo": "EOS"
+  },
+  {
+    "codigoFabrica": "3.041.010.1220",
+    "codigoSAP": 509714,
+    "cantidad": 1,
+    "modelo": "EOS"
+  },
+  {
+    "codigoFabrica": "3.041.010.1224",
+    "codigoSAP": 509715,
+    "cantidad": 1,
+    "modelo": "EOS"
+  },
+  {
+    "codigoFabrica": "2.041.010.1701",
+    "codigoSAP": 509716,
+    "cantidad": 1,
+    "modelo": "EOS"
+  },
+  {
+    "codigoFabrica": "3.012.004.4015",
+    "codigoSAP": 509717,
+    "cantidad": 1,
+    "modelo": "EOS"
+  },
+  {
+    "codigoFabrica": "3.041.010.4031",
+    "codigoSAP": 509718,
+    "cantidad": 1,
+    "modelo": "EOS"
+  },
+  {
+    "codigoFabrica": "2.041.010.1801",
+    "codigoSAP": 509719,
+    "cantidad": 1,
+    "modelo": "EOS"
+  },
+  {
+    "codigoFabrica": "3.033.001.1602",
+    "codigoSAP": 509720,
+    "cantidad": 1,
+    "modelo": "EOS"
+  },
+  {
+    "codigoFabrica": "3.041.001.4029",
+    "codigoSAP": 509721,
+    "cantidad": 1,
+    "modelo": "EOS"
+  },
+  {
+    "codigoFabrica": "3.041.010.4026",
+    "codigoSAP": 509722,
+    "cantidad": 1,
+    "modelo": "EOS"
+  },
+  {
+    "codigoFabrica": "2.041.018.1001",
+    "codigoSAP": 509723,
+    "cantidad": 1,
+    "modelo": "EOS"
+  },
+  {
+    "codigoFabrica": "3.041.010.4024",
+    "codigoSAP": 509724,
+    "cantidad": 1,
+    "modelo": "EOS"
+  },
+  {
+    "codigoFabrica": "3.051.002.4005",
+    "codigoSAP": 509725,
+    "cantidad": 1,
+    "modelo": "EOS"
+  },
+  {
+    "codigoFabrica": "3.051.002.4007",
+    "codigoSAP": 509726,
+    "cantidad": 1,
+    "modelo": "EOS"
+  },
+  {
+    "codigoFabrica": "3.051.002.4006",
+    "codigoSAP": 509727,
+    "cantidad": 1,
+    "modelo": "EOS"
+  },
+  {
+    "codigoFabrica": "3.041.010.4013",
+    "codigoSAP": 509728,
+    "cantidad": 1,
+    "modelo": "EOS"
+  },
+  {
+    "codigoFabrica": "3.041.010.2106",
+    "codigoSAP": 509729,
+    "cantidad": 1,
+    "modelo": "EOS"
+  },
+  {
+    "codigoFabrica": "3.036.001.4003",
+    "codigoSAP": 509730,
+    "cantidad": 1,
+    "modelo": "EOS"
+  },
+  {
+    "codigoFabrica": "3.038.008.4002",
+    "codigoSAP": 509731,
+    "cantidad": 1,
+    "modelo": "EOS"
+  },
+  {
+    "codigoFabrica": "3.041.001.4031",
+    "codigoSAP": 509732,
+    "cantidad": 1,
+    "modelo": "EOS"
+  },
+  {
+    "codigoFabrica": "3.051.002.4004",
+    "codigoSAP": 509733,
+    "cantidad": 1,
+    "modelo": "EOS"
+  },
+  {
+    "codigoFabrica": "1",
+    "codigoSAP": 509734,
+    "cantidad": 1,
+    "modelo": "AURA"
+  },
+  {
+    "codigoFabrica": "2",
+    "codigoSAP": 509735,
+    "cantidad": 1,
+    "modelo": "AURA"
+  },
+  {
+    "codigoFabrica": "3",
+    "codigoSAP": 509736,
+    "cantidad": 1,
+    "modelo": "AURA"
+  },
+  {
+    "codigoFabrica": "4",
+    "codigoSAP": 509737,
+    "cantidad": 1,
+    "modelo": "AURA"
+  },
+  {
+    "codigoFabrica": "5",
+    "codigoSAP": 509738,
+    "cantidad": 1,
+    "modelo": "AURA"
+  },
+  {
+    "codigoFabrica": "6",
+    "codigoSAP": 509739,
+    "cantidad": 1,
+    "modelo": "AURA"
+  },
+  {
+    "codigoFabrica": "7",
+    "codigoSAP": 509740,
+    "cantidad": 1,
+    "modelo": "AURA"
+  },
+  {
+    "codigoFabrica": "8",
+    "codigoSAP": 509741,
+    "cantidad": 1,
+    "modelo": "AURA"
+  },
+  {
+    "codigoFabrica": "9",
+    "codigoSAP": 509742,
+    "cantidad": 1,
+    "modelo": "AURA"
+  },
+  {
+    "codigoFabrica": "10",
+    "codigoSAP": 509743,
+    "cantidad": 1,
+    "modelo": "AURA"
+  },
+  {
+    "codigoFabrica": "11",
+    "codigoSAP": 509744,
+    "cantidad": 1,
+    "modelo": "AURA"
+  },
+  {
+    "codigoFabrica": "12",
+    "codigoSAP": 509745,
+    "cantidad": 1,
+    "modelo": "AURA"
+  },
+  {
+    "codigoFabrica": "13",
+    "codigoSAP": 509746,
+    "cantidad": 1,
+    "modelo": "AURA"
+  },
+  {
+    "codigoFabrica": "14",
+    "codigoSAP": 509747,
+    "cantidad": 1,
+    "modelo": "AURA"
+  },
+  {
+    "codigoFabrica": "15",
+    "codigoSAP": 509748,
+    "cantidad": 1,
+    "modelo": "AURA"
+  },
+  {
+    "codigoFabrica": "16",
+    "codigoSAP": 509749,
+    "cantidad": 1,
+    "modelo": "AURA"
+  },
+  {
+    "codigoFabrica": "17",
+    "codigoSAP": 509750,
+    "cantidad": 1,
+    "modelo": "AURA"
+  },
+  {
+    "codigoFabrica": "18",
+    "codigoSAP": 509751,
+    "cantidad": 1,
+    "modelo": "AURA"
+  },
+  {
+    "codigoFabrica": "19",
+    "codigoSAP": 509752,
+    "cantidad": 1,
+    "modelo": "AURA"
+  },
+  {
+    "codigoFabrica": "20",
+    "codigoSAP": 509753,
+    "cantidad": 1,
+    "modelo": "AURA"
+  },
+  {
+    "codigoFabrica": "21",
+    "codigoSAP": 509754,
+    "cantidad": 1,
+    "modelo": "AURA"
+  },
+  {
+    "codigoFabrica": "22",
+    "codigoSAP": 509755,
+    "cantidad": 1,
+    "modelo": "AURA"
+  },
+  {
+    "codigoFabrica": "23",
+    "codigoSAP": 509756,
+    "cantidad": 1,
+    "modelo": "AURA"
+  },
+  {
+    "codigoFabrica": "24",
+    "codigoSAP": 509757,
+    "cantidad": 1,
+    "modelo": "AURA"
+  },
+  {
+    "codigoFabrica": "25",
+    "codigoSAP": 509758,
+    "cantidad": 1,
+    "modelo": "AURA"
+  },
+  {
+    "codigoFabrica": "26",
+    "codigoSAP": 509759,
+    "cantidad": 1,
+    "modelo": "AURA"
+  },
+  {
+    "codigoFabrica": "3",
+    "codigoSAP": 509760,
+    "cantidad": 4,
+    "modelo": "VPCE-818"
+  },
+  {
+    "codigoFabrica": "3",
+    "codigoSAP": 509760,
+    "cantidad": 4,
+    "modelo": "VPCE-820"
+  },
+  {
+    "codigoFabrica": "3",
+    "codigoSAP": 509760,
+    "cantidad": 4,
+    "modelo": "VPCE-822"
+  },
+  {
+    "codigoFabrica": "8",
+    "codigoSAP": 509761,
+    "cantidad": 1,
+    "modelo": "VPCE-818"
+  },
+  {
+    "codigoFabrica": "19",
+    "codigoSAP": 509761,
+    "cantidad": 2,
+    "modelo": "VPCE-820"
+  },
+  {
+    "codigoFabrica": "19",
+    "codigoSAP": 509761,
+    "cantidad": 2,
+    "modelo": "VPCE-822"
+  },
+  {
+    "codigoFabrica": "9",
+    "codigoSAP": 509762,
+    "cantidad": 1,
+    "modelo": "VPCE-818"
+  },
+  {
+    "codigoFabrica": "18",
+    "codigoSAP": 509762,
+    "cantidad": 2,
+    "modelo": "VPCE-820"
+  },
+  {
+    "codigoFabrica": "18",
+    "codigoSAP": 509762,
+    "cantidad": 2,
+    "modelo": "VPCE-822"
+  },
+  {
+    "codigoFabrica": "10",
+    "codigoSAP": 509763,
+    "cantidad": 1,
+    "modelo": "VPCE-818"
+  },
+  {
+    "codigoFabrica": "13",
+    "codigoSAP": 509764,
+    "cantidad": 1,
+    "modelo": "VPCE-818"
+  },
+  {
+    "codigoFabrica": "5",
+    "codigoSAP": 509764,
+    "cantidad": 1,
+    "modelo": "VPCE-820"
+  },
+  {
+    "codigoFabrica": "5",
+    "codigoSAP": 509764,
+    "cantidad": 1,
+    "modelo": "VPCE-822"
+  },
+  {
+    "codigoFabrica": "14",
+    "codigoSAP": 509765,
+    "cantidad": 1,
+    "modelo": "VPCE-818"
+  },
+  {
+    "codigoFabrica": "3",
+    "codigoSAP": 509765,
+    "cantidad": 2,
+    "modelo": "VPCE-820"
+  },
+  {
+    "codigoFabrica": "3",
+    "codigoSAP": 509765,
+    "cantidad": 2,
+    "modelo": "VPCE-822"
+  },
+  {
+    "codigoFabrica": "15",
+    "codigoSAP": 509766,
+    "cantidad": 1,
+    "modelo": "VPCE-818"
+  },
+  {
+    "codigoFabrica": "17",
+    "codigoSAP": 509766,
+    "cantidad": 2,
+    "modelo": "VPCE-820"
+  },
+  {
+    "codigoFabrica": "17",
+    "codigoSAP": 509766,
+    "cantidad": 2,
+    "modelo": "VPCE-822"
+  },
+  {
+    "codigoFabrica": "17",
+    "codigoSAP": 509767,
+    "cantidad": 1,
+    "modelo": "VPCE-818"
+  },
+  {
+    "codigoFabrica": "20",
+    "codigoSAP": 509767,
+    "cantidad": 2,
+    "modelo": "VPCE-820"
+  },
+  {
+    "codigoFabrica": "20",
+    "codigoSAP": 509767,
+    "cantidad": 2,
+    "modelo": "VPCE-822"
+  },
+  {
+    "codigoFabrica": "9",
+    "codigoSAP": 509768,
+    "cantidad": 2,
+    "modelo": "VPCE-820"
+  },
+  {
+    "codigoFabrica": "9",
+    "codigoSAP": 509768,
+    "cantidad": 2,
+    "modelo": "VPCE-822"
+  },
+  {
+    "codigoFabrica": "4",
+    "codigoSAP": 509769,
+    "cantidad": 1,
+    "modelo": "V-220 PRO"
+  },
+  {
+    "codigoFabrica": "5",
+    "codigoSAP": 509770,
+    "cantidad": 1,
+    "modelo": "V-220 PRO"
+  },
+  {
+    "codigoFabrica": "6",
+    "codigoSAP": 509771,
+    "cantidad": 1,
+    "modelo": "V-220 PRO"
+  },
+  {
+    "codigoFabrica": "12",
+    "codigoSAP": 509772,
+    "cantidad": 1,
+    "modelo": "V-220 PRO"
+  },
+  {
+    "codigoFabrica": "17",
+    "codigoSAP": 509773,
+    "cantidad": 1,
+    "modelo": "V-220 PRO"
+  },
+  {
+    "codigoFabrica": "19",
+    "codigoSAP": 509774,
+    "cantidad": 2,
+    "modelo": "V-220 PRO"
+  },
+  {
+    "codigoFabrica": "19",
+    "codigoSAP": 509774,
+    "cantidad": 2,
+    "modelo": "V-250 PRO"
+  },
+  {
+    "codigoFabrica": "21",
+    "codigoSAP": 509775,
+    "cantidad": 1,
+    "modelo": "V-220 PRO"
+  },
+  {
+    "codigoFabrica": "21",
+    "codigoSAP": 509775,
+    "cantidad": 1,
+    "modelo": "V-250 PRO"
+  },
+  {
+    "codigoFabrica": "22",
+    "codigoSAP": 509776,
+    "cantidad": 1,
+    "modelo": "V-220 PRO"
+  },
+  {
+    "codigoFabrica": "25",
+    "codigoSAP": 509777,
+    "cantidad": 1,
+    "modelo": "V-220 PRO"
+  },
+  {
+    "codigoFabrica": "27",
+    "codigoSAP": 509778,
+    "cantidad": 1,
+    "modelo": "V-220 PRO"
+  },
+  {
+    "codigoFabrica": "32",
+    "codigoSAP": 509779,
+    "cantidad": 1,
+    "modelo": "V-220 PRO"
+  },
+  {
+    "codigoFabrica": "35",
+    "codigoSAP": 509780,
+    "cantidad": 1,
+    "modelo": "V-220 PRO"
+  },
+  {
+    "codigoFabrica": "35",
+    "codigoSAP": 509780,
+    "cantidad": 1,
+    "modelo": "V-250 PRO"
+  },
+  {
+    "codigoFabrica": "36",
+    "codigoSAP": 509781,
+    "cantidad": 1,
+    "modelo": "V-220 PRO"
+  },
+  {
+    "codigoFabrica": "37",
+    "codigoSAP": 509782,
+    "cantidad": 1,
+    "modelo": "V-220 PRO"
+  },
+  {
+    "codigoFabrica": "37",
+    "codigoSAP": 509782,
+    "cantidad": 1,
+    "modelo": "V-250 PRO"
+  },
+  {
+    "codigoFabrica": "40",
+    "codigoSAP": 509783,
+    "cantidad": 1,
+    "modelo": "V-220 PRO"
+  },
+  {
+    "codigoFabrica": "41",
+    "codigoSAP": 509784,
+    "cantidad": 1,
+    "modelo": "V-220 PRO"
+  },
+  {
+    "codigoFabrica": "47",
+    "codigoSAP": 509785,
+    "cantidad": 1,
+    "modelo": "V-220 PRO"
+  },
+  {
+    "codigoFabrica": "47",
+    "codigoSAP": 509785,
+    "cantidad": 1,
+    "modelo": "V-250 PRO"
+  },
+  {
+    "codigoFabrica": "48",
+    "codigoSAP": 509786,
+    "cantidad": 1,
+    "modelo": "V-220 PRO"
+  },
+  {
+    "codigoFabrica": "57",
+    "codigoSAP": 509787,
+    "cantidad": 1,
+    "modelo": "V-220 PRO"
+  },
+  {
+    "codigoFabrica": "57",
+    "codigoSAP": 509787,
+    "cantidad": 1,
+    "modelo": "V-250 PRO"
+  },
+  {
+    "codigoFabrica": "60",
+    "codigoSAP": 509788,
+    "cantidad": 1,
+    "modelo": "V-220 PRO"
+  },
+  {
+    "codigoFabrica": "60",
+    "codigoSAP": 509788,
+    "cantidad": 1,
+    "modelo": "V-250 PRO"
+  },
+  {
+    "codigoFabrica": "61",
+    "codigoSAP": 509789,
+    "cantidad": 1,
+    "modelo": "V-220 PRO"
+  },
+  {
+    "codigoFabrica": "83",
+    "codigoSAP": 509790,
+    "cantidad": 3,
+    "modelo": "V-220 PRO"
+  },
+  {
+    "codigoFabrica": "83",
+    "codigoSAP": 509790,
+    "cantidad": 3,
+    "modelo": "V-250 PRO"
+  },
+  {
+    "codigoFabrica": "28",
+    "codigoSAP": 509791,
+    "cantidad": 1,
+    "modelo": "VAED-13LTS"
+  },
+  {
+    "codigoFabrica": "33",
+    "codigoSAP": 509792,
+    "cantidad": 1,
+    "modelo": "VAED-13LTS"
+  },
+  {
+    "codigoFabrica": "36",
+    "codigoSAP": 509793,
+    "cantidad": 1,
+    "modelo": "VAED-13LTS"
+  },
+  {
+    "codigoFabrica": "300BN006",
+    "codigoSAP": 509794,
+    "cantidad": 1,
+    "modelo": "V-300 AUTO"
+  },
+  {
+    "codigoFabrica": "300BN036",
+    "codigoSAP": 509795,
+    "cantidad": 1,
+    "modelo": "V-300 AUTO"
+  },
+  {
+    "codigoFabrica": "300BN038",
+    "codigoSAP": 509796,
+    "cantidad": 1,
+    "modelo": "V-300 AUTO"
+  },
+  {
+    "codigoFabrica": "300BN039",
+    "codigoSAP": 509797,
+    "cantidad": 1,
+    "modelo": "V-300 AUTO"
+  },
+  {
+    "codigoFabrica": "300BN041",
+    "codigoSAP": 509798,
+    "cantidad": 1,
+    "modelo": "V-300 AUTO"
+  },
+  {
+    "codigoFabrica": "300BN042",
+    "codigoSAP": 509799,
+    "cantidad": 2,
+    "modelo": "V-300 AUTO"
+  },
+  {
+    "codigoFabrica": "300BN044",
+    "codigoSAP": 509800,
+    "cantidad": 1,
+    "modelo": "V-300 AUTO"
+  },
+  {
+    "codigoFabrica": "300BN050",
+    "codigoSAP": 509801,
+    "cantidad": 1,
+    "modelo": "V-300 AUTO"
+  },
+  {
+    "codigoFabrica": "300BN067",
+    "codigoSAP": 509802,
+    "cantidad": 1,
+    "modelo": "V-300 AUTO"
+  },
+  {
+    "codigoFabrica": "300BN070",
+    "codigoSAP": 509803,
+    "cantidad": 1,
+    "modelo": "V-300 AUTO"
+  },
+  {
+    "codigoFabrica": "300BN080",
+    "codigoSAP": 509804,
+    "cantidad": 1,
+    "modelo": "V-300 AUTO"
+  },
+  {
+    "codigoFabrica": "300BN081",
+    "codigoSAP": 509805,
+    "cantidad": 1,
+    "modelo": "V-300 AUTO"
+  },
+  {
+    "codigoFabrica": "300BN082",
+    "codigoSAP": 509806,
+    "cantidad": 2,
+    "modelo": "V-300 AUTO"
+  },
+  {
+    "codigoFabrica": "300BN093",
+    "codigoSAP": 509807,
+    "cantidad": 1,
+    "modelo": "V-300 AUTO"
+  },
+  {
+    "codigoFabrica": "4",
+    "codigoSAP": 509808,
+    "cantidad": 1,
+    "modelo": "V-250 PRO"
+  },
+  {
+    "codigoFabrica": "41",
+    "codigoSAP": 509809,
+    "cantidad": 1,
+    "modelo": "V-250 PRO"
+  },
+  {
+    "codigoFabrica": "57",
+    "codigoSAP": 509810,
+    "cantidad": 1,
+    "modelo": "V-250 PRO"
+  },
+  {
+    "codigoFabrica": "59",
+    "codigoSAP": 509811,
+    "cantidad": 1,
+    "modelo": "V-250 PRO"
+  },
+  {
+    "codigoFabrica": "63",
+    "codigoSAP": 509812,
+    "cantidad": 1,
+    "modelo": "V-250 PRO"
+  },
+  {
+    "codigoFabrica": "65",
+    "codigoSAP": 509813,
+    "cantidad": 2,
+    "modelo": "V-250 PRO"
+  },
+  {
+    "codigoFabrica": "82",
+    "codigoSAP": 509814,
+    "cantidad": 1,
+    "modelo": "V-250 PRO"
+  },
+  {
+    "codigoFabrica": "104",
+    "codigoSAP": 509815,
+    "cantidad": 1,
+    "modelo": "V-300 PRO"
+  },
+  {
+    "codigoFabrica": "112",
+    "codigoSAP": 509816,
+    "cantidad": 1,
+    "modelo": "V-300 PRO"
+  },
+  {
+    "codigoFabrica": "114",
+    "codigoSAP": 509817,
+    "cantidad": 1,
+    "modelo": "V-300 PRO"
+  },
+  {
+    "codigoFabrica": "115",
+    "codigoSAP": 509818,
+    "cantidad": 1,
+    "modelo": "V-300 PRO"
+  },
+  {
+    "codigoFabrica": "119",
+    "codigoSAP": 509819,
+    "cantidad": 2,
+    "modelo": "V-300 PRO"
+  },
+  {
+    "codigoFabrica": "125",
+    "codigoSAP": 509820,
+    "cantidad": 1,
+    "modelo": "V-300 PRO"
+  },
+  {
+    "codigoFabrica": "137",
+    "codigoSAP": 509821,
+    "cantidad": 1,
+    "modelo": "V-300 PRO"
+  },
+  {
+    "codigoFabrica": "142",
+    "codigoSAP": 509822,
+    "cantidad": 1,
+    "modelo": "V-300 PRO"
+  },
+  {
+    "codigoFabrica": "154",
+    "codigoSAP": 509823,
+    "cantidad": 2,
+    "modelo": "V-300 PRO"
+  },
+  {
+    "codigoFabrica": "156",
+    "codigoSAP": 509824,
+    "cantidad": 1,
+    "modelo": "V-300 PRO"
+  },
+  {
+    "codigoFabrica": "160",
+    "codigoSAP": 509825,
+    "cantidad": 1,
+    "modelo": "V-300 PRO"
+  },
+  {
+    "codigoFabrica": "162",
+    "codigoSAP": 509826,
+    "cantidad": 1,
+    "modelo": "V-300 PRO"
+  },
+  {
+    "codigoFabrica": "163",
+    "codigoSAP": 509827,
+    "cantidad": 1,
+    "modelo": "V-300 PRO"
+  },
+  {
+    "codigoFabrica": "164",
+    "codigoSAP": 509828,
+    "cantidad": 1,
+    "modelo": "V-300 PRO"
+  },
+  {
+    "codigoFabrica": "165",
+    "codigoSAP": 509829,
+    "cantidad": 1,
+    "modelo": "V-300 PRO"
+  },
+  {
+    "codigoFabrica": "Y14",
+    "codigoSAP": 509830,
+    "cantidad": 1,
+    "modelo": "V-350 AUTO"
+  },
+  {
+    "codigoFabrica": "Y15",
+    "codigoSAP": 509831,
+    "cantidad": 1,
+    "modelo": "V-350 AUTO"
+  },
+  {
+    "codigoFabrica": "Y16",
+    "codigoSAP": 509832,
+    "cantidad": 1,
+    "modelo": "V-350 AUTO"
+  },
+  {
+    "codigoFabrica": "T06",
+    "codigoSAP": 509833,
+    "cantidad": 1,
+    "modelo": "V-350 AUTO"
+  },
+  {
+    "codigoFabrica": "T08",
+    "codigoSAP": 509834,
+    "cantidad": 2,
+    "modelo": "V-350 AUTO"
+  },
+  {
+    "codigoFabrica": "Z11",
+    "codigoSAP": 509835,
+    "cantidad": 1,
+    "modelo": "V-350 AUTO"
+  },
+  {
+    "codigoFabrica": "Z20",
+    "codigoSAP": 509836,
+    "cantidad": 1,
+    "modelo": "V-350 AUTO"
+  },
+  {
+    "codigoFabrica": "Z28",
+    "codigoSAP": 509837,
+    "cantidad": 1,
+    "modelo": "V-350 AUTO"
+  },
+  {
+    "codigoFabrica": "U3",
+    "codigoSAP": 509838,
+    "cantidad": 1,
+    "modelo": "V-350 AUTO"
+  },
+  {
+    "codigoFabrica": "U4",
+    "codigoSAP": 509839,
+    "cantidad": 1,
+    "modelo": "V-350 AUTO"
+  },
+  {
+    "codigoFabrica": "U25-1",
+    "codigoSAP": 509840,
+    "cantidad": 1,
+    "modelo": "V-350 AUTO"
+  },
+  {
+    "codigoFabrica": "7",
+    "codigoSAP": 509841,
+    "cantidad": 1,
+    "modelo": "VHC-8A PRO"
+  },
+  {
+    "codigoFabrica": "14",
+    "codigoSAP": 509842,
+    "cantidad": 1,
+    "modelo": "VHC-8A PRO"
+  },
+  {
+    "codigoFabrica": "15",
+    "codigoSAP": 509843,
+    "cantidad": 1,
+    "modelo": "VHC-8A PRO"
+  },
+  {
+    "codigoFabrica": "18",
+    "codigoSAP": 509844,
+    "cantidad": 1,
+    "modelo": "VHC-8A PRO"
+  },
+  {
+    "codigoFabrica": "19",
+    "codigoSAP": 509845,
+    "cantidad": 1,
+    "modelo": "VHC-8A PRO"
+  },
+  {
+    "codigoFabrica": "28",
+    "codigoSAP": 509846,
+    "cantidad": 2,
+    "modelo": "VHC-8A PRO"
+  },
+  {
+    "codigoFabrica": "29",
+    "codigoSAP": 509847,
+    "cantidad": 1,
+    "modelo": "VHC-8A PRO"
+  },
+  {
+    "codigoFabrica": "35",
+    "codigoSAP": 509848,
+    "cantidad": 1,
+    "modelo": "VHC-8A PRO"
+  },
+  {
+    "codigoFabrica": "45",
+    "codigoSAP": 509849,
+    "cantidad": 2,
+    "modelo": "VHC-8A PRO"
+  },
+  {
+    "codigoFabrica": "53",
+    "codigoSAP": 509850,
+    "cantidad": 1,
+    "modelo": "VHC-8A PRO"
+  },
+  {
+    "codigoFabrica": "54",
+    "codigoSAP": 509851,
+    "cantidad": 2,
+    "modelo": "VHC-8A PRO"
+  },
+  {
+    "codigoFabrica": "55",
+    "codigoSAP": 509852,
+    "cantidad": 2,
+    "modelo": "VHC-8A PRO"
+  },
+  {
+    "codigoFabrica": "57",
+    "codigoSAP": 509853,
+    "cantidad": 1,
+    "modelo": "VHC-8A PRO"
+  },
+  {
+    "codigoFabrica": "40.03.425P",
+    "codigoSAP": 509854,
+    "cantidad": 1,
+    "modelo": "CMP201E"
+  },
+  {
+    "codigoFabrica": "40.03.425P",
+    "codigoSAP": 509854,
+    "cantidad": 1,
+    "modelo": "CMP201G"
+  },
+  {
+    "codigoFabrica": "40.03.425P",
+    "codigoSAP": 509854,
+    "cantidad": 1,
+    "modelo": "CMP202E"
+  },
+  {
+    "codigoFabrica": "40.03.425P",
+    "codigoSAP": 509854,
+    "cantidad": 1,
+    "modelo": "CMP202G"
+  },
+  {
+    "codigoFabrica": "40.03.425P",
+    "codigoSAP": 509854,
+    "cantidad": 1,
+    "modelo": "SCCWE102G"
+  },
+  {
+    "codigoFabrica": "40.03.425P",
+    "codigoSAP": 509854,
+    "cantidad": 1,
+    "modelo": "SCCWE201E"
+  },
+  {
+    "codigoFabrica": "40.03.425P",
+    "codigoSAP": 509854,
+    "cantidad": 1,
+    "modelo": "SCCWE201G"
+  },
+  {
+    "codigoFabrica": "40.03.425P",
+    "codigoSAP": 509854,
+    "cantidad": 1,
+    "modelo": "SCCWE202E"
+  },
+  {
+    "codigoFabrica": "40.03.425P",
+    "codigoSAP": 509854,
+    "cantidad": 1,
+    "modelo": "SCCWE202G"
+  },
+  {
+    "codigoFabrica": "10.00.709P",
+    "codigoSAP": 509855,
+    "cantidad": 1,
+    "modelo": "ICC061E"
+  },
+  {
+    "codigoFabrica": "10.00.709P",
+    "codigoSAP": 509855,
+    "cantidad": 1,
+    "modelo": "ICC101G"
+  },
+  {
+    "codigoFabrica": "10.00.709P",
+    "codigoSAP": 509855,
+    "cantidad": 1,
+    "modelo": "ICC201E"
+  },
+  {
+    "codigoFabrica": "10.00.709P",
+    "codigoSAP": 509855,
+    "cantidad": 1,
+    "modelo": "ICC202E"
+  },
+  {
+    "codigoFabrica": "10.00.709P",
+    "codigoSAP": 509855,
+    "cantidad": 1,
+    "modelo": "ICOMBI"
+  },
+  {
+    "codigoFabrica": "10.00.709P",
+    "codigoSAP": 509855,
+    "cantidad": 1,
+    "modelo": "ICP101E"
+  },
+  {
+    "codigoFabrica": "10.00.709P",
+    "codigoSAP": 509855,
+    "cantidad": 1,
+    "modelo": "ICPXS6X2-3"
+  },
+  {
+    "codigoFabrica": "40.03.410P",
+    "codigoSAP": 509857,
+    "cantidad": 1,
+    "modelo": "CMP101E"
+  },
+  {
+    "codigoFabrica": "40.03.410P",
+    "codigoSAP": 509857,
+    "cantidad": 1,
+    "modelo": "CMP201E"
+  },
+  {
+    "codigoFabrica": "40.03.410P",
+    "codigoSAP": 509857,
+    "cantidad": 1,
+    "modelo": "CMP62E"
+  },
+  {
+    "codigoFabrica": "40.03.410P",
+    "codigoSAP": 509857,
+    "cantidad": 1,
+    "modelo": "SCCWE101E"
+  },
+  {
+    "codigoFabrica": "40.03.410P",
+    "codigoSAP": 509857,
+    "cantidad": 1,
+    "modelo": "SCCWE201E"
+  },
+  {
+    "codigoFabrica": "40.03.410P",
+    "codigoSAP": 509857,
+    "cantidad": 1,
+    "modelo": "SCCWE62E"
+  },
+  {
+    "codigoFabrica": "40.03.999P",
+    "codigoSAP": 509861,
+    "cantidad": 1,
+    "modelo": "CMP201E"
+  },
+  {
+    "codigoFabrica": "40.03.999P",
+    "codigoSAP": 509861,
+    "cantidad": 1,
+    "modelo": "CMP202E"
+  },
+  {
+    "codigoFabrica": "40.03.999P",
+    "codigoSAP": 509861,
+    "cantidad": 1,
+    "modelo": "SCCWE201E"
+  },
+  {
+    "codigoFabrica": "40.03.999P",
+    "codigoSAP": 509861,
+    "cantidad": 1,
+    "modelo": "SCCWE202E"
+  },
+  {
+    "codigoFabrica": "40.03.998P",
+    "codigoSAP": 509862,
+    "cantidad": 1,
+    "modelo": "ICPXS6X2-3"
   }
 ];

@@ -46123,6 +46123,13 @@ window.repuestos = [
     "Proveedor": "640004"
   },
   {
+    "codigoSAP": 506582,
+    "descripcion": "CONTROLADOR INVERSOR COMPRES. VFL070CU01",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "07-12-2026",
+    "Proveedor": "640042"
+  },
+  {
     "codigoSAP": 506583,
     "descripcion": "ARANDELA DENTADA (CTVD-215/CTVD-330)",
     "tipoMaterial": "Repuesto",
@@ -46130,11 +46137,25 @@ window.repuestos = [
     "Proveedor": "640004"
   },
   {
+    "codigoSAP": 506584,
+    "descripcion": "RESISTENCIA 1375W 230V 0L1535",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "07-12-2026",
+    "Proveedor": "640068"
+  },
+  {
     "codigoSAP": 506585,
     "descripcion": "COMPRESOR (CTVD-215)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-06-2023",
     "Proveedor": "640004"
+  },
+  {
+    "codigoSAP": 506586,
+    "descripcion": "DISCO REBANADOR E3 3MM 1/8 (PA7 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "09-12-2026",
+    "Proveedor": "640102"
   },
   {
     "codigoSAP": 506587,
@@ -46163,6 +46184,13 @@ window.repuestos = [
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-06-2023",
     "Proveedor": "640004"
+  },
+  {
+    "codigoSAP": 506591,
+    "descripcion": "DISCO REBANADOR E5 5MM 3/16 (PA7 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "09-12-2026",
+    "Proveedor": "640102"
   },
   {
     "codigoSAP": 506592,
@@ -60172,6 +60200,13 @@ window.repuestos = [
     "Proveedor": "640183"
   },
   {
+    "codigoSAP": 508593,
+    "descripcion": "MARCO CENEFA (VC-900B)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "26-05-2025",
+    "Proveedor": ""
+  },
+  {
     "codigoSAP": 508594,
     "descripcion": "MARCO CENEFA (VC-600B)",
     "tipoMaterial": "Repuesto",
@@ -65570,7 +65605,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 509365,
-    "descripcion": "CUCHILLA 220MM (V-250 PRO)",
+    "descripcion": "HOJA CUCHILLA (V-250 PRO)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "22-06-2026",
     "Proveedor": "640258"
@@ -65640,42 +65675,42 @@ window.repuestos = [
   },
   {
     "codigoSAP": 509375,
-    "descripcion": "BOTON MULCHING (V-300 PRO)",
+    "descripcion": "PROTECTOR INTERRUPTOR ON-OFF (V-300 PRO)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "22-06-2026",
     "Proveedor": "640258"
   },
   {
     "codigoSAP": 509376,
-    "descripcion": "INTERRUPTOR BOTON (V-300 PRO)",
+    "descripcion": "INTERRUPTOR ON-OFF (V-300 PRO)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "22-06-2026",
     "Proveedor": "640258"
   },
   {
     "codigoSAP": 509377,
-    "descripcion": "SOPORTE BANDEJA ALIMENTOS (V-300 AUTO)",
+    "descripcion": "CUBIERTA SOPORTE BANDEJA (V-300 AUTO)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "22-06-2026",
     "Proveedor": "640258"
   },
   {
     "codigoSAP": 509378,
-    "descripcion": "MOTOR CORTE (V-300 AUTO)",
+    "descripcion": "MOTOR (V-300 AUTO)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "22-06-2026",
     "Proveedor": "640258"
   },
   {
     "codigoSAP": 509379,
-    "descripcion": "BASE (V-300 AUTO)",
+    "descripcion": "PATA (V-300 AUTO)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "22-06-2026",
     "Proveedor": "640258"
   },
   {
     "codigoSAP": 509380,
-    "descripcion": "PERILLA ESCALA (V-300 AUTO)",
+    "descripcion": "PERILLA AJUSTE ESPESOR (V-300 AUTO)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "22-06-2026",
     "Proveedor": "640258"
@@ -65689,14 +65724,14 @@ window.repuestos = [
   },
   {
     "codigoSAP": 509382,
-    "descripcion": "CUCHILLA (V-300 AUTO)",
+    "descripcion": "HOJA CUCHILLA (V-300 AUTO)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "22-06-2026",
     "Proveedor": "640258"
   },
   {
     "codigoSAP": 509383,
-    "descripcion": "MUELLE AMORTIGUADOR (V-300 AUTO)",
+    "descripcion": "RESORTE AMORTIGUADOR (V-300 AUTO)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "22-06-2026",
     "Proveedor": "640258"
@@ -65745,7 +65780,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 509390,
-    "descripcion": "CUCHILLA (V-350 AUTO)",
+    "descripcion": "HOJA CUCHILLA (V-350 AUTO)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "22-06-2026",
     "Proveedor": "640258"
@@ -67653,5 +67688,1412 @@ window.repuestos = [
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "18-11-2026",
     "Proveedor": "640118"
+  },
+  {
+    "codigoSAP": 509663,
+    "descripcion": "MONTURA MODIFICADA",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640089"
+  },
+  {
+    "codigoSAP": 509664,
+    "descripcion": "TENSOR CORREA ESTRIADA",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640089"
+  },
+  {
+    "codigoSAP": 509665,
+    "descripcion": "SENSOR DE VELOCIDAD S20",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640089"
+  },
+  {
+    "codigoSAP": 509666,
+    "descripcion": "RECEPTOR DE SENSOR S20",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640089"
+  },
+  {
+    "codigoSAP": 509667,
+    "descripcion": "POLEA MOTOR BATIDOR",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640089"
+  },
+  {
+    "codigoSAP": 509668,
+    "descripcion": "ELECTROVALVULA GAS NC (CS 45.15)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640085"
+  },
+  {
+    "codigoSAP": 509669,
+    "descripcion": "COMPRESOR ML90TB R404A (CS 45.15)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640085"
+  },
+  {
+    "codigoSAP": 509670,
+    "descripcion": "SELLO SOPORTE QUEMADOR",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640188"
+  },
+  {
+    "codigoSAP": 509671,
+    "descripcion": "KIT QUEMADOR GENERADOR VAPOR",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640188"
+  },
+  {
+    "codigoSAP": 509672,
+    "descripcion": "KIT QUEMADOR AIRE CALIENTE",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640188"
+  },
+  {
+    "codigoSAP": 509673,
+    "descripcion": "CONTENEDOR CUIDADO CON BOMBA",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640188"
+  },
+  {
+    "codigoSAP": 509674,
+    "descripcion": "MOTOVENTILADOR CIRCULACION AXIAL(UDR-12)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640065"
+  },
+  {
+    "codigoSAP": 509675,
+    "descripcion": "KIT ELECTRODO (ENCENDIDO + DETECCION)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640133"
+  },
+  {
+    "codigoSAP": 509676,
+    "descripcion": "CENTRALITA GAS AUTOMATICA HONEYWELL",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640133"
+  },
+  {
+    "codigoSAP": 509677,
+    "descripcion": "CHISPERO ELECTRICO (INO-9SG15)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640066"
+  },
+  {
+    "codigoSAP": 509678,
+    "descripcion": "FILTRO INTERFERENCIA (VHCA-1000)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640003"
+  },
+  {
+    "codigoSAP": 509679,
+    "descripcion": "TERMOSTATO (VMCH-120C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640027"
+  },
+  {
+    "codigoSAP": 509680,
+    "descripcion": "TERMOMETRO MECANICO (VMCH-120C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640027"
+  },
+  {
+    "codigoSAP": 509681,
+    "descripcion": "PUERTA VIDRIO (VMCH-120C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640027"
+  },
+  {
+    "codigoSAP": 509682,
+    "descripcion": "MANILLA PUERTA (VMCH-120C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640027"
+  },
+  {
+    "codigoSAP": 509683,
+    "descripcion": "VIDRIO LATERAL (VMCH-120C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640027"
+  },
+  {
+    "codigoSAP": 509684,
+    "descripcion": "VIDRIO SUPERIOR (VMCH-120C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640027"
+  },
+  {
+    "codigoSAP": 509685,
+    "descripcion": "VIDRIO FRONTAL (VMCH-120C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640027"
+  },
+  {
+    "codigoSAP": 509686,
+    "descripcion": "REJILLA SUPERIOR (VMCH-120C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640027"
+  },
+  {
+    "codigoSAP": 509687,
+    "descripcion": "REJILLA MEDIO (VMCH-120C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640027"
+  },
+  {
+    "codigoSAP": 509688,
+    "descripcion": "REJILLA INFERIOR (VMCH-120C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640027"
+  },
+  {
+    "codigoSAP": 509689,
+    "descripcion": "RESISTENCIA (VMCH-120C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640027"
+  },
+  {
+    "codigoSAP": 509690,
+    "descripcion": "DEPOSITO AGUA (VMCH-120C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640027"
+  },
+  {
+    "codigoSAP": 509691,
+    "descripcion": "VIDRIO LATERAL (VMCH-120)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640027"
+  },
+  {
+    "codigoSAP": 509692,
+    "descripcion": "VIDRIO FRONTAL CURVO (VMCH-120)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640027"
+  },
+  {
+    "codigoSAP": 509693,
+    "descripcion": "PUERTA VIDRIO (VMCH-160C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640027"
+  },
+  {
+    "codigoSAP": 509694,
+    "descripcion": "VIDRIO SUPERIOR (VMCH-160C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640027"
+  },
+  {
+    "codigoSAP": 509695,
+    "descripcion": "VIDRIO FRONTAL (VMCH-160C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640027"
+  },
+  {
+    "codigoSAP": 509696,
+    "descripcion": "REJILLA SUPERIOR (VMCH-160C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640027"
+  },
+  {
+    "codigoSAP": 509697,
+    "descripcion": "REJILLA MEDIO (VMCH-160C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640027"
+  },
+  {
+    "codigoSAP": 509698,
+    "descripcion": "REJILLA INFERIOR (VMCH-160C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640027"
+  },
+  {
+    "codigoSAP": 509699,
+    "descripcion": "RESISTENCIA (VMCH-160C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640027"
+  },
+  {
+    "codigoSAP": 509700,
+    "descripcion": "VIDRIO FRONTAL CURVO (VMCH-160)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640027"
+  },
+  {
+    "codigoSAP": 509701,
+    "descripcion": "PUERTA VIDRIO (VMCH-145C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640027"
+  },
+  {
+    "codigoSAP": 509702,
+    "descripcion": "MANILLA PUERTA (VMCH-145C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640027"
+  },
+  {
+    "codigoSAP": 509703,
+    "descripcion": "VIDRIO FRONTAL (VMCH-145C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640027"
+  },
+  {
+    "codigoSAP": 509704,
+    "descripcion": "PUERTA VIDRIO (VMCH-195C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640027"
+  },
+  {
+    "codigoSAP": 509705,
+    "descripcion": "VIDRIO FRONTAL (VMCH-195C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640027"
+  },
+  {
+    "codigoSAP": 509706,
+    "descripcion": "VIDRIO FRONTAL CURVO (VMCH-195C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640027"
+  },
+  {
+    "codigoSAP": 509707,
+    "descripcion": "RESISTENCIA (VMCH-195C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640027"
+  },
+  {
+    "codigoSAP": 509708,
+    "descripcion": "PANTALLA TACTIL 7 PULGADAS (EOS)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640029"
+  },
+  {
+    "codigoSAP": 509709,
+    "descripcion": "TARJETA MADRE ANDROID (EOS)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640029"
+  },
+  {
+    "codigoSAP": 509710,
+    "descripcion": "IMAN MAGNETICO PUERTA (EOS)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640029"
+  },
+  {
+    "codigoSAP": 509711,
+    "descripcion": "CORREA DENTADA (VAM2B-20)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "09-12-2026",
+    "Proveedor": "640014"
+  },
+  {
+    "codigoSAP": 509712,
+    "descripcion": "MANGO SOPORTE FRONTAL (VAM2B-20)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "09-12-2026",
+    "Proveedor": "640014"
+  },
+  {
+    "codigoSAP": 509713,
+    "descripcion": "CONJUNTO TOLVA GRANOS (EOS)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640029"
+  },
+  {
+    "codigoSAP": 509714,
+    "descripcion": "DEPOSITO GRANOS (EOS)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640029"
+  },
+  {
+    "codigoSAP": 509715,
+    "descripcion": "PERILLA AJUSTE GROSOR (EOS)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640029"
+  },
+  {
+    "codigoSAP": 509716,
+    "descripcion": "CONJUNTO MOTOR ELABORACION (EOS)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640029"
+  },
+  {
+    "codigoSAP": 509717,
+    "descripcion": "PLACA DETECCION FOTOELECTRICA (EOS)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640029"
+  },
+  {
+    "codigoSAP": 509718,
+    "descripcion": "MICROINTERRUPTOR UNIDAD ELABORACION(EOS)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640029"
+  },
+  {
+    "codigoSAP": 509719,
+    "descripcion": "CONJUNTO BOMBA ELECTROMAGNETICA (EOS)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640029"
+  },
+  {
+    "codigoSAP": 509720,
+    "descripcion": "VALVULA ALIVIO PRESION (EOS)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640029"
+  },
+  {
+    "codigoSAP": 509721,
+    "descripcion": "BOMBA ELECTROMAGNETICA (EOS)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640029"
+  },
+  {
+    "codigoSAP": 509722,
+    "descripcion": "VALVULA SOLENOIDE DOBLE VIA JLT (EOS)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640029"
+  },
+  {
+    "codigoSAP": 509723,
+    "descripcion": "CONJUNTO UNIDAD ELABORACION 16G (EOS)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640029"
+  },
+  {
+    "codigoSAP": 509724,
+    "descripcion": "TARJETA MADRE (EOS)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640029"
+  },
+  {
+    "codigoSAP": 509725,
+    "descripcion": "VALVULA SOLENOIDE CAFE (EOS)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640029"
+  },
+  {
+    "codigoSAP": 509726,
+    "descripcion": "MOLINILLO (EOS)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640029"
+  },
+  {
+    "codigoSAP": 509727,
+    "descripcion": "VALVULA SOLENOIDE (EOS)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640029"
+  },
+  {
+    "codigoSAP": 509728,
+    "descripcion": "TARJETA ALIMENTACION 220V (EOS)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640029"
+  },
+  {
+    "codigoSAP": 509729,
+    "descripcion": "PLACA SOPORTE TARJETA ALIMENTACION (EOS)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640029"
+  },
+  {
+    "codigoSAP": 509730,
+    "descripcion": "FLOTADOR DOBLE (EOS)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640029"
+  },
+  {
+    "codigoSAP": 509731,
+    "descripcion": "BOMBA DIAFRAGMA (EOS)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640029"
+  },
+  {
+    "codigoSAP": 509732,
+    "descripcion": "FLUJOMETRO DIGMESA (EOS)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640029"
+  },
+  {
+    "codigoSAP": 509733,
+    "descripcion": "RESISTENCIA 1400W (EOS)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640029"
+  },
+  {
+    "codigoSAP": 509734,
+    "descripcion": "TARJETA TECLADO (AURA)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640222"
+  },
+  {
+    "codigoSAP": 509735,
+    "descripcion": "TARJETA CONTROL (AURA)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640222"
+  },
+  {
+    "codigoSAP": 509736,
+    "descripcion": "CALDERA 1,6LTS (AURA)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640222"
+  },
+  {
+    "codigoSAP": 509737,
+    "descripcion": "FUSIBLE (AURA)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640222"
+  },
+  {
+    "codigoSAP": 509738,
+    "descripcion": "INTERRUPTOR FLOTADOR (AURA)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640222"
+  },
+  {
+    "codigoSAP": 509739,
+    "descripcion": "SELLO ROJO (AURA)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640222"
+  },
+  {
+    "codigoSAP": 509740,
+    "descripcion": "CAJA MATERIA PRIMA (AURA)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640222"
+  },
+  {
+    "codigoSAP": 509741,
+    "descripcion": "CERRADURA PUERTA (AURA)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640222"
+  },
+  {
+    "codigoSAP": 509742,
+    "descripcion": "VALVULA RETENCION (AURA)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640222"
+  },
+  {
+    "codigoSAP": 509743,
+    "descripcion": "VALVULA FILTRO (AURA)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640222"
+  },
+  {
+    "codigoSAP": 509744,
+    "descripcion": "INTERRUPTOR BASCULANTE (AURA)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640222"
+  },
+  {
+    "codigoSAP": 509745,
+    "descripcion": "PORTAFUSIBLE CFH052S (AURA)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640222"
+  },
+  {
+    "codigoSAP": 509746,
+    "descripcion": "TRANSFORMADOR (AURA)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640222"
+  },
+  {
+    "codigoSAP": 509747,
+    "descripcion": "DUCTO ESCAPE 450MM (AURA)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640222"
+  },
+  {
+    "codigoSAP": 509748,
+    "descripcion": "VALVULA SOLENOIDE ENTRADA AGUA (AURA)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640222"
+  },
+  {
+    "codigoSAP": 509749,
+    "descripcion": "MOTOR ALIMENTACION 130RPM (AURA)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640222"
+  },
+  {
+    "codigoSAP": 509750,
+    "descripcion": "VALVULA SOLENOIDE 2 VIAS ALIMENT. (AURA)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640222"
+  },
+  {
+    "codigoSAP": 509751,
+    "descripcion": "VENTILADOR 7025 (AURA)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640222"
+  },
+  {
+    "codigoSAP": 509752,
+    "descripcion": "MOTOR AGITADOR BAJA VELOCIDAD (AURA)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640222"
+  },
+  {
+    "codigoSAP": 509753,
+    "descripcion": "TAPA CONTENEDOR MEZCLA (AURA)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640222"
+  },
+  {
+    "codigoSAP": 509754,
+    "descripcion": "CONTENEDOR MEZCLA (AURA)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640222"
+  },
+  {
+    "codigoSAP": 509755,
+    "descripcion": "SOPORTE CONTENEDOR MEZCLA (AURA)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640222"
+  },
+  {
+    "codigoSAP": 509756,
+    "descripcion": "BATIDOR (AURA)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640222"
+  },
+  {
+    "codigoSAP": 509757,
+    "descripcion": "BOQUILLA AGUA CON PESTILLO (AURA)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640222"
+  },
+  {
+    "codigoSAP": 509758,
+    "descripcion": "FRENTE (AURA)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640222"
+  },
+  {
+    "codigoSAP": 509759,
+    "descripcion": "SELLO SILICONA SOPORTE FRONTAL (AURA)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640222"
+  },
+  {
+    "codigoSAP": 509760,
+    "descripcion": "PATA GOMA (VPCE-818)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640021"
+  },
+  {
+    "codigoSAP": 509761,
+    "descripcion": "LUZ PILOTO VERDE (VPCE-818)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640021"
+  },
+  {
+    "codigoSAP": 509762,
+    "descripcion": "LUZ PILOTO AMARILLA (VPCE-818)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640021"
+  },
+  {
+    "codigoSAP": 509763,
+    "descripcion": "RESISTENCIA (VPCE-818)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640021"
+  },
+  {
+    "codigoSAP": 509764,
+    "descripcion": "BLOCK TERMINAL CERAMICO (VPCE-818)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640021"
+  },
+  {
+    "codigoSAP": 509765,
+    "descripcion": "TERMOSTATO (VPCE-818)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640021"
+  },
+  {
+    "codigoSAP": 509766,
+    "descripcion": "PERILLA TERMOSTATO (VPCE-818)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640021"
+  },
+  {
+    "codigoSAP": 509767,
+    "descripcion": "HI-LIMIT (VPCE-818)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640021"
+  },
+  {
+    "codigoSAP": 509768,
+    "descripcion": "RESISTENCIA (VPCE-820)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640021"
+  },
+  {
+    "codigoSAP": 509769,
+    "descripcion": "PROTECCION HOJA CUCHILLA (V-220 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509770,
+    "descripcion": "HOJA CUCHILLA (V-220 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509771,
+    "descripcion": "ANILLO PROTECION CUCHILLA (V-220 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509772,
+    "descripcion": "MOTOR (V-220 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509773,
+    "descripcion": "POLEA CUCHILLA D=66 (V-220 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509774,
+    "descripcion": "CORREA SV.330 (V-220 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509775,
+    "descripcion": "CABLE ALIMENTACION (V-220 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509776,
+    "descripcion": "EJE DESLIZADOR (V-220 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509777,
+    "descripcion": "LEVA (V-220 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509778,
+    "descripcion": "DESLIZADOR (V-220 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509779,
+    "descripcion": "SOPORTE ARRASTRE (V-220 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509780,
+    "descripcion": "PERILLA SOPORTE REMOLQUE (V-250 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509781,
+    "descripcion": "TARJETA ALIMENTACION (V-220 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509782,
+    "descripcion": "CAPACITOR (V-220 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509783,
+    "descripcion": "INTERRUPTOR ON-OFF (V-220 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509784,
+    "descripcion": "PLACA INFERIOR CUBRE BASE (V-220 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509785,
+    "descripcion": "PIEDRA AFILADOR FINO D=45 (V-220 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509786,
+    "descripcion": "PIEDRA AFILADOR GRUESO D=45 (V-220 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509787,
+    "descripcion": "POLEA MOTOR (V-220 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509788,
+    "descripcion": "KIT POLEA (V-220 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509789,
+    "descripcion": "KIT AFILADOR (V-220 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509790,
+    "descripcion": "TORNILLO CUCHILLA (V-220 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509791,
+    "descripcion": "ANILLO BASE CUERPO (VAED-13LTS)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "642635"
+  },
+  {
+    "codigoSAP": 509792,
+    "descripcion": "TARJETA CONTROL (VAED-13LTS)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "642635"
+  },
+  {
+    "codigoSAP": 509793,
+    "descripcion": "TARJETA ALIMENTACION (VAED-13LTS",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "642635"
+  },
+  {
+    "codigoSAP": 509794,
+    "descripcion": "PROTECCION HOJA CUCHILLA (V-300 AUTO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509795,
+    "descripcion": "POLEA EJE HOJA CUCHILLA (V-300 AUTO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509796,
+    "descripcion": "EJE HOJA CUCHILLA (V-300 AUTO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509797,
+    "descripcion": "TUERCA PROTECCION CUCHILLA (V-300 AUTO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509798,
+    "descripcion": "PERNO PROTECCION CUCHILLA (V-300 AUTO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509799,
+    "descripcion": "RODAMIENTO 6304 (V-300 AUTO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509800,
+    "descripcion": "POLEA MOTOR (V-300 AUTO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509801,
+    "descripcion": "SWITCH INTERRUPTOR ON-OFF (V-300 AUTO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509802,
+    "descripcion": "MOTOR CARRO (V-300 AUTO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509803,
+    "descripcion": "POLEA MOTOR CARRO (V-300 AUTO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509804,
+    "descripcion": "CAPACITOR MOTOR CARRO (V-300 AUTO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509805,
+    "descripcion": "TARJETA ALIMENTACION (V-300 AUTO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509806,
+    "descripcion": "VENTILADOR (V-300 AUTO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509807,
+    "descripcion": "SOPORTE AJUSTE (V-300 AUTO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509808,
+    "descripcion": "PROTECCION HOJA CUCHILLA (V-250 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509809,
+    "descripcion": "PLACA INFERIOR CUBRE BASE (V-250 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509810,
+    "descripcion": "POLEA MOTOR (V-250 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509811,
+    "descripcion": "TUERCA TORNILLO CUCHILLA (V-250 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509812,
+    "descripcion": "SEGURO SEEGER D=35 (V-250 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509813,
+    "descripcion": "TORNILLO BANDEJA PROTECCION (V-250 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509814,
+    "descripcion": "SEGURO SEEGER PASADOR POLEA (V-250 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509815,
+    "descripcion": "PROTECCION HOJA CUCHILLA (V-300 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509816,
+    "descripcion": "MOTOR (V-300 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509817,
+    "descripcion": "CABLE ALIMENTACION (V-300 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509818,
+    "descripcion": "PERNO PROTECCION CUCHILLA (V-300 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509819,
+    "descripcion": "CORREA SV.400 (V-300 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509820,
+    "descripcion": "CAPACITOR (V-300 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509821,
+    "descripcion": "TARJETA ALIMENTACION (V-300 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509822,
+    "descripcion": "PERILLA SOPORTE REMOLQUE (V-300 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509823,
+    "descripcion": "PASADOR PROTECTOR CUCHILLA (V-300 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509824,
+    "descripcion": "PROTECTOR PLASTICO BANDEJA (V-300 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509825,
+    "descripcion": "MANILLA SOPORTE BANDEJA (V-300 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509826,
+    "descripcion": "KIT POLEA HOJA CUCHILLA (V-300 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509827,
+    "descripcion": "KIT AFILADOR (V-300 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509828,
+    "descripcion": "SEGURO SEGGER EJE D=20",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509829,
+    "descripcion": "SEGURO SEGGER D=47",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509830,
+    "descripcion": "PROTECCION HOJA CUCHILLA (V-350 AUTO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509831,
+    "descripcion": "TAPA AJUSTE PROTECTOR HOJA (V-350 AUTO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509832,
+    "descripcion": "TAPA CAJA AJUSTE ESPESOR (V-350 AUTO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509833,
+    "descripcion": "POLEA CAJA TRANSMISION (V-350 AUTO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509834,
+    "descripcion": "POLEA MOTOR (V-350 AUTO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509835,
+    "descripcion": "EJE SIN FIN AJUSTE ESPESOR (V-350 AUTO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509836,
+    "descripcion": "EJE PRINCIPAL HOJA CUCHILLA (V-350 AUTO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509837,
+    "descripcion": "TUERCA POLEA MOTOR (V-350 AUTO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509838,
+    "descripcion": "CAJA TRANSMISION (V-350 AUTO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509839,
+    "descripcion": "CORREA DENTADA (V-350 AUTO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509840,
+    "descripcion": "INTERRUPTOR ON-OFF (V-350 AUTO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640258"
+  },
+  {
+    "codigoSAP": 509841,
+    "descripcion": "BOQUILLA TUBO AGUA (VHC-8A PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640021"
+  },
+  {
+    "codigoSAP": 509842,
+    "descripcion": "BURLETE PUERTA (VHC-8A PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640021"
+  },
+  {
+    "codigoSAP": 509843,
+    "descripcion": "VIDRIO EXTERIOR BORDE NEGRO (VHC-8A PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640021"
+  },
+  {
+    "codigoSAP": 509844,
+    "descripcion": "VIDRIO INTERIOR PUERTA (VHC-8A PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640021"
+  },
+  {
+    "codigoSAP": 509845,
+    "descripcion": "MANILLA PUERTA (VHC-8A PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640021"
+  },
+  {
+    "codigoSAP": 509846,
+    "descripcion": "SOPORTE BANDEJA (VHC-8A PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640021"
+  },
+  {
+    "codigoSAP": 509847,
+    "descripcion": "MICROINTERRUPTOR (VHC-8A PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640021"
+  },
+  {
+    "codigoSAP": 509848,
+    "descripcion": "AISLANTE SILICONA MOTOVENTI. (VHC-8 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640021"
+  },
+  {
+    "codigoSAP": 509849,
+    "descripcion": "MOTOVENTILADOR CAMARA (VHC-8 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640021"
+  },
+  {
+    "codigoSAP": 509850,
+    "descripcion": "TARJETA TECLADO (VHC-8 PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640021"
+  },
+  {
+    "codigoSAP": 509851,
+    "descripcion": "BISAGRA SUPERIOR (VHC-8A PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640021"
+  },
+  {
+    "codigoSAP": 509852,
+    "descripcion": "BISAGRA INFERIOR (VHC-8A PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640021"
+  },
+  {
+    "codigoSAP": 509853,
+    "descripcion": "IMAN (VHC-8A PRO)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "02-12-2026",
+    "Proveedor": "640021"
+  },
+  {
+    "codigoSAP": 509854,
+    "descripcion": "VENTILADOR AXIAL 18W - 19W 230V",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "03-12-2026",
+    "Proveedor": "640188"
+  },
+  {
+    "codigoSAP": 509855,
+    "descripcion": "TUERCA HEXAGONAL ROSCA M6 UE (10 UNID)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "03-12-2026",
+    "Proveedor": "640188"
+  },
+  {
+    "codigoSAP": 509856,
+    "descripcion": "SOPORTE BOMBA GENERADOR VAPOR",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "03-12-2026",
+    "Proveedor": "640188"
+  },
+  {
+    "codigoSAP": 509857,
+    "descripcion": "BRIDA CONJUNTO CALENTAMIENTO",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "03-12-2026",
+    "Proveedor": "640188"
+  },
+  {
+    "codigoSAP": 509858,
+    "descripcion": "BARRA LED IZQUIERDA DERECHA",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "03-12-2026",
+    "Proveedor": "640188"
+  },
+  {
+    "codigoSAP": 509859,
+    "descripcion": "MOTOVENTILADOR 230V 50HZ",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "03-12-2026",
+    "Proveedor": "640188"
+  },
+  {
+    "codigoSAP": 509860,
+    "descripcion": "CLIP REMACHE SEPARADOR PLASTICO (2 UNID)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "03-12-2026",
+    "Proveedor": "640188"
+  },
+  {
+    "codigoSAP": 509861,
+    "descripcion": "CABLE BUS 1.5M",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "03-12-2026",
+    "Proveedor": "640188"
+  },
+  {
+    "codigoSAP": 509862,
+    "descripcion": "CABLE DATOS L=1150MM 6 POLOS",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "03-12-2026",
+    "Proveedor": "640188"
+  },
+  {
+    "codigoSAP": 509863,
+    "descripcion": "VIDRIO INTERIOR PUERTA (MKF1111TS)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "09-12-2026",
+    "Proveedor": "640133"
   }
 ];

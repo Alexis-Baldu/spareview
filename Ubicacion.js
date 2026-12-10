@@ -1256,6 +1256,10 @@ const ubicacionData = [
     "ubicacion": "EN040301"
   },
   {
+    "codigoSAP": 500859,
+    "ubicacion": "EA030404"
+  },
+  {
     "codigoSAP": 500861,
     "ubicacion": "CA010501"
   },
@@ -1490,6 +1494,10 @@ const ubicacionData = [
   {
     "codigoSAP": 500976,
     "ubicacion": "EA040203"
+  },
+  {
+    "codigoSAP": 500977,
+    "ubicacion": "RC030101"
   },
   {
     "codigoSAP": 500981,
@@ -4865,7 +4873,7 @@ const ubicacionData = [
   },
   {
     "codigoSAP": 502531,
-    "ubicacion": "RA080201"
+    "ubicacion": "RA080301"
   },
   {
     "codigoSAP": 502532,
@@ -10089,7 +10097,7 @@ const ubicacionData = [
   },
   {
     "codigoSAP": 505102,
-    "ubicacion": "EG010402"
+    "ubicacion": "EH010103"
   },
   {
     "codigoSAP": 505103,
@@ -15228,6 +15236,10 @@ const ubicacionData = [
     "ubicacion": "EA060602"
   },
   {
+    "codigoSAP": 508063,
+    "ubicacion": "EA030404"
+  },
+  {
     "codigoSAP": 508064,
     "ubicacion": "RE010101"
   },
@@ -16169,7 +16181,7 @@ const ubicacionData = [
   },
   {
     "codigoSAP": 508316,
-    "ubicacion": "EK050401"
+    "ubicacion": "EK040101"
   },
   {
     "codigoSAP": 508317,
@@ -18749,7 +18761,7 @@ const ubicacionData = [
   },
   {
     "codigoSAP": 509143,
-    "ubicacion": "EA040301"
+    "ubicacion": "EI010901"
   },
   {
     "codigoSAP": 509144,
@@ -19628,6 +19640,14 @@ const ubicacionData = [
     "ubicacion": "EC030601"
   },
   {
+    "codigoSAP": 509493,
+    "ubicacion": "ED010804"
+  },
+  {
+    "codigoSAP": 509494,
+    "ubicacion": "ED010804"
+  },
+  {
     "codigoSAP": 509498,
     "ubicacion": "EE010801"
   },
@@ -19894,6 +19914,22 @@ const ubicacionData = [
   {
     "codigoSAP": 509648,
     "ubicacion": "EU020501"
+  },
+  {
+    "codigoSAP": 509651,
+    "ubicacion": "RC030101"
+  },
+  {
+    "codigoSAP": 509652,
+    "ubicacion": "EA050901"
+  },
+  {
+    "codigoSAP": 509656,
+    "ubicacion": "EA010703"
+  },
+  {
+    "codigoSAP": 509657,
+    "ubicacion": "EN060201"
   },
   {
     "codigoSAP": 509660,

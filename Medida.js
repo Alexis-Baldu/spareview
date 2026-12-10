@@ -15321,11 +15321,11 @@ const medidaData = [
   },
   {
     "codigoSAP": 501908,
-    "largo": "12",
-    "ancho": "15",
+    "largo": "138",
+    "ancho": "67",
     "alto": "5",
-    "m3": "0,001",
-    "peso": "1,000"
+    "m3": "0,046",
+    "peso": "38,500"
   },
   {
     "codigoSAP": 501909,
@@ -15473,11 +15473,11 @@ const medidaData = [
   },
   {
     "codigoSAP": 501927,
-    "largo": "12",
-    "ancho": "15",
-    "alto": "5",
-    "m3": "0,001",
-    "peso": "1,000"
+    "largo": "144",
+    "ancho": "58",
+    "alto": "7",
+    "m3": "0,058",
+    "peso": "22,180"
   },
   {
     "codigoSAP": 501928,
@@ -15577,11 +15577,11 @@ const medidaData = [
   },
   {
     "codigoSAP": 501940,
-    "largo": "12",
-    "ancho": "15",
+    "largo": "138",
+    "ancho": "67",
     "alto": "5",
-    "m3": "0,001",
-    "peso": "1,000"
+    "m3": "0,046",
+    "peso": "33,500"
   },
   {
     "codigoSAP": 501941,
@@ -29209,11 +29209,11 @@ const medidaData = [
   },
   {
     "codigoSAP": 503644,
-    "largo": "12",
-    "ancho": "15",
-    "alto": "5",
-    "m3": "0,001",
-    "peso": "1,000"
+    "largo": "40",
+    "ancho": "40",
+    "alto": "3",
+    "m3": "0,005",
+    "peso": "3,300"
   },
   {
     "codigoSAP": 503645,
@@ -46009,11 +46009,11 @@ const medidaData = [
   },
   {
     "codigoSAP": 505744,
-    "largo": "12",
-    "ancho": "15",
+    "largo": "138",
+    "ancho": "67",
     "alto": "5",
-    "m3": "0,001",
-    "peso": "1,000"
+    "m3": "0,046",
+    "peso": "34,900"
   },
   {
     "codigoSAP": 505745,
@@ -52712,6 +52712,14 @@ const medidaData = [
     "peso": "1,000"
   },
   {
+    "codigoSAP": 506582,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
     "codigoSAP": 506583,
     "largo": "12",
     "ancho": "15",
@@ -52720,12 +52728,28 @@ const medidaData = [
     "peso": "1,000"
   },
   {
+    "codigoSAP": 506584,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
     "codigoSAP": 506585,
     "largo": "12",
     "ancho": "15",
     "alto": "5",
     "m3": "0,001",
     "peso": "1,000"
+  },
+  {
+    "codigoSAP": 506586,
+    "largo": "21",
+    "ancho": "21",
+    "alto": "4",
+    "m3": "0,002",
+    "peso": "0,800"
   },
   {
     "codigoSAP": 506587,
@@ -52758,6 +52782,14 @@ const medidaData = [
     "alto": "5",
     "m3": "0,001",
     "peso": "1,000"
+  },
+  {
+    "codigoSAP": 506591,
+    "largo": "21",
+    "ancho": "21",
+    "alto": "4",
+    "m3": "0,002",
+    "peso": "0,800"
   },
   {
     "codigoSAP": 506592,
@@ -68768,6 +68800,14 @@ const medidaData = [
     "peso": "0,100"
   },
   {
+    "codigoSAP": 508593,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
     "codigoSAP": 508594,
     "largo": "12",
     "ancho": "15",
@@ -69193,11 +69233,11 @@ const medidaData = [
   },
   {
     "codigoSAP": 508647,
-    "largo": "12",
-    "ancho": "15",
+    "largo": "138",
+    "ancho": "67",
     "alto": "5",
-    "m3": "0,001",
-    "peso": "5,000"
+    "m3": "0,046",
+    "peso": "38,500"
   },
   {
     "codigoSAP": 508648,
@@ -77318,5 +77358,1613 @@ const medidaData = [
     "alto": "5",
     "m3": "0,001",
     "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509663,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509664,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509665,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509666,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509667,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509668,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509669,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509670,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,070"
+  },
+  {
+    "codigoSAP": 509671,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,480"
+  },
+  {
+    "codigoSAP": 509672,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,880"
+  },
+  {
+    "codigoSAP": 509673,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509674,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509675,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,090"
+  },
+  {
+    "codigoSAP": 509676,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,270"
+  },
+  {
+    "codigoSAP": 509677,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509678,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509679,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509680,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509681,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509682,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509683,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509684,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509685,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509686,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509687,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509688,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509689,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509690,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509691,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509692,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509693,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509694,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509695,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509696,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509697,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509698,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509699,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509700,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509701,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509702,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509703,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509704,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509705,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509706,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509707,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509708,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509709,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509710,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509711,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509712,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509713,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509714,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509715,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509716,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509717,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509718,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509719,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509720,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509721,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509722,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509723,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509724,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509725,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509726,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509727,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509728,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509729,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509730,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509731,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509732,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509733,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509734,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509735,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509736,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509737,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509738,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509739,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509740,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509741,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509742,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509743,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509744,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509745,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509746,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509747,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509748,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509749,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509750,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509751,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509752,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509753,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509754,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509755,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509756,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509757,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509758,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509759,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509760,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509761,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509762,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509763,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509764,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509765,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509766,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509767,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509768,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509769,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509770,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509771,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509772,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509773,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509774,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509775,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509776,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509777,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509778,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509779,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509780,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509781,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509782,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509783,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509784,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509785,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509786,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509787,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509788,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509789,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509790,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509791,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509792,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509793,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509794,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509795,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509796,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509797,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509798,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509799,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509800,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509801,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509802,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509803,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509804,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509805,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509806,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509807,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509808,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509809,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509810,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509811,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509812,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509813,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509814,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509815,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509816,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509817,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509818,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509819,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509820,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509821,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509822,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509823,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509824,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509825,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509826,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509827,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509828,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509829,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509830,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509831,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509832,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509833,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509834,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509835,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509836,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509837,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509838,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509839,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509840,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509841,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509842,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509843,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509844,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509845,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509846,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509847,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509848,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509849,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509850,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509851,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509852,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509853,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,100"
+  },
+  {
+    "codigoSAP": 509854,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,540"
+  },
+  {
+    "codigoSAP": 509855,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,030"
+  },
+  {
+    "codigoSAP": 509856,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,030"
+  },
+  {
+    "codigoSAP": 509857,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,190"
+  },
+  {
+    "codigoSAP": 509858,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,130"
+  },
+  {
+    "codigoSAP": 509859,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "4,310"
+  },
+  {
+    "codigoSAP": 509860,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,001"
+  },
+  {
+    "codigoSAP": 509861,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,050"
+  },
+  {
+    "codigoSAP": 509862,
+    "largo": "12",
+    "ancho": "15",
+    "alto": "5",
+    "m3": "0,001",
+    "peso": "0,160"
+  },
+  {
+    "codigoSAP": 509863,
+    "largo": "120",
+    "ancho": "73",
+    "alto": "5",
+    "m3": "0,044",
+    "peso": "7,085"
   }
 ];

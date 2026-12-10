@@ -49861,11 +49861,11 @@ const precioData = [
     "precio30": "$20,00"
   },
   {
-    "codigoSAP": 507594,
-    "precio24": "$960.375",
-    "precio28": "$864.338",
-    "precio29": "$960.375",
-    "precio30": "$865,00"
+    "codigoSAP": 507592,
+    "precio24": "$6.300",
+    "precio28": "$5.355",
+    "precio29": "$6.300",
+    "precio30": "$8,00"
   },
   {
     "codigoSAP": 507595,
@@ -57743,6 +57743,13 @@ const precioData = [
     "precio30": ""
   },
   {
+    "codigoSAP": 509190,
+    "precio24": "$1.880.321",
+    "precio28": "$1.598.273",
+    "precio29": "$1.880.321",
+    "precio30": ""
+  },
+  {
     "codigoSAP": 509224,
     "precio24": "$303.000",
     "precio28": "",
@@ -58254,6 +58261,83 @@ const precioData = [
     "precio30": ""
   },
   {
+    "codigoSAP": 509567,
+    "precio24": "$76.000",
+    "precio28": "$66.087",
+    "precio29": "$76.000",
+    "precio30": ""
+  },
+  {
+    "codigoSAP": 509568,
+    "precio24": "$7.600",
+    "precio28": "$6.609",
+    "precio29": "$7.600",
+    "precio30": ""
+  },
+  {
+    "codigoSAP": 509569,
+    "precio24": "$93.100",
+    "precio28": "$80.957",
+    "precio29": "$93.100",
+    "precio30": ""
+  },
+  {
+    "codigoSAP": 509570,
+    "precio24": "$1.900",
+    "precio28": "$1.652",
+    "precio29": "$1.900",
+    "precio30": ""
+  },
+  {
+    "codigoSAP": 509571,
+    "precio24": "$13.300",
+    "precio28": "$11.565",
+    "precio29": "$13.300",
+    "precio30": ""
+  },
+  {
+    "codigoSAP": 509572,
+    "precio24": "$9.500",
+    "precio28": "$8.261",
+    "precio29": "$9.500",
+    "precio30": ""
+  },
+  {
+    "codigoSAP": 509573,
+    "precio24": "$3.800",
+    "precio28": "$3.304",
+    "precio29": "$3.800",
+    "precio30": ""
+  },
+  {
+    "codigoSAP": 509574,
+    "precio24": "$72.200",
+    "precio28": "$62.783",
+    "precio29": "$72.200",
+    "precio30": ""
+  },
+  {
+    "codigoSAP": 509575,
+    "precio24": "$3.800",
+    "precio28": "$3.304",
+    "precio29": "$3.800",
+    "precio30": ""
+  },
+  {
+    "codigoSAP": 509576,
+    "precio24": "$950",
+    "precio28": "$826",
+    "precio29": "$950",
+    "precio30": ""
+  },
+  {
+    "codigoSAP": 509577,
+    "precio24": "$9.500",
+    "precio28": "$8.261",
+    "precio29": "$9.500",
+    "precio30": ""
+  },
+  {
     "codigoSAP": 509589,
     "precio24": "$120.000",
     "precio28": "",
@@ -58293,6 +58377,223 @@ const precioData = [
     "precio24": "$1.356.600",
     "precio28": "$220.273",
     "precio29": "$1.356.600",
+    "precio30": ""
+  },
+  {
+    "codigoSAP": 509675,
+    "precio24": "$187.500",
+    "precio28": "",
+    "precio29": "",
+    "precio30": ""
+  },
+  {
+    "codigoSAP": 509676,
+    "precio24": "$268.093",
+    "precio28": "",
+    "precio29": "",
+    "precio30": ""
+  },
+  {
+    "codigoSAP": 509679,
+    "precio24": "$7.980",
+    "precio28": "$6.939",
+    "precio29": "$7.980",
+    "precio30": ""
+  },
+  {
+    "codigoSAP": 509680,
+    "precio24": "$13.300",
+    "precio28": "$11.565",
+    "precio29": "$13.300",
+    "precio30": ""
+  },
+  {
+    "codigoSAP": 509681,
+    "precio24": "$6.218",
+    "precio28": "$5.407",
+    "precio29": "$6.218",
+    "precio30": ""
+  },
+  {
+    "codigoSAP": 509682,
+    "precio24": "$6.218",
+    "precio28": "$5.407",
+    "precio29": "$6.218",
+    "precio30": ""
+  },
+  {
+    "codigoSAP": 509683,
+    "precio24": "$44.322",
+    "precio28": "$38.541",
+    "precio29": "$44.322",
+    "precio30": ""
+  },
+  {
+    "codigoSAP": 509684,
+    "precio24": "$20.382",
+    "precio28": "$17.724",
+    "precio29": "$20.382",
+    "precio30": ""
+  },
+  {
+    "codigoSAP": 509685,
+    "precio24": "$17.722",
+    "precio28": "$15.411",
+    "precio29": "$17.722",
+    "precio30": ""
+  },
+  {
+    "codigoSAP": 509686,
+    "precio24": "$23.042",
+    "precio28": "$20.037",
+    "precio29": "$23.042",
+    "precio30": ""
+  },
+  {
+    "codigoSAP": 509687,
+    "precio24": "$23.940",
+    "precio28": "$20.817",
+    "precio29": "$23.940",
+    "precio30": ""
+  },
+  {
+    "codigoSAP": 509688,
+    "precio24": "$25.170",
+    "precio28": "$21.887",
+    "precio29": "$25.170",
+    "precio30": ""
+  },
+  {
+    "codigoSAP": 509689,
+    "precio24": "$13.832",
+    "precio28": "$12.028",
+    "precio29": "$13.832",
+    "precio30": ""
+  },
+  {
+    "codigoSAP": 509690,
+    "precio24": "$8.678",
+    "precio28": "$7.546",
+    "precio29": "$8.678",
+    "precio30": ""
+  },
+  {
+    "codigoSAP": 509691,
+    "precio24": "$33.283",
+    "precio28": "$28.942",
+    "precio29": "$33.283",
+    "precio30": ""
+  },
+  {
+    "codigoSAP": 509692,
+    "precio24": "$103.707",
+    "precio28": "$90.180",
+    "precio29": "$103.707",
+    "precio30": ""
+  },
+  {
+    "codigoSAP": 509693,
+    "precio24": "$7.980",
+    "precio28": "$6.939",
+    "precio29": "$7.980",
+    "precio30": ""
+  },
+  {
+    "codigoSAP": 509694,
+    "precio24": "$26.600",
+    "precio28": "$23.130",
+    "precio29": "$26.600",
+    "precio30": ""
+  },
+  {
+    "codigoSAP": 509695,
+    "precio24": "$22.178",
+    "precio28": "$19.285",
+    "precio29": "$22.178",
+    "precio30": ""
+  },
+  {
+    "codigoSAP": 509696,
+    "precio24": "$28.362",
+    "precio28": "$24.663",
+    "precio29": "$28.362",
+    "precio30": ""
+  },
+  {
+    "codigoSAP": 509697,
+    "precio24": "$29.260",
+    "precio28": "$25.443",
+    "precio29": "$29.260",
+    "precio30": ""
+  },
+  {
+    "codigoSAP": 509698,
+    "precio24": "$31.488",
+    "precio28": "$27.381",
+    "precio29": "$31.488",
+    "precio30": ""
+  },
+  {
+    "codigoSAP": 509699,
+    "precio24": "$18.454",
+    "precio28": "$16.047",
+    "precio29": "$18.454",
+    "precio30": ""
+  },
+  {
+    "codigoSAP": 509700,
+    "precio24": "$132.601",
+    "precio28": "$115.305",
+    "precio29": "$132.601",
+    "precio30": ""
+  },
+  {
+    "codigoSAP": 509701,
+    "precio24": "$12.203",
+    "precio28": "$10.611",
+    "precio29": "$12.203",
+    "precio30": ""
+  },
+  {
+    "codigoSAP": 509702,
+    "precio24": "$9.476",
+    "precio28": "$8.240",
+    "precio29": "$9.476",
+    "precio30": ""
+  },
+  {
+    "codigoSAP": 509703,
+    "precio24": "$36.575",
+    "precio28": "$31.804",
+    "precio29": "$36.575",
+    "precio30": ""
+  },
+  {
+    "codigoSAP": 509704,
+    "precio24": "$16.625",
+    "precio28": "$14.457",
+    "precio29": "$16.625",
+    "precio30": ""
+  },
+  {
+    "codigoSAP": 509705,
+    "precio24": "$46.550",
+    "precio28": "$40.478",
+    "precio29": "$46.550",
+    "precio30": ""
+  },
+  {
+    "codigoSAP": 509706,
+    "precio24": "$155.178",
+    "precio28": "$134.937",
+    "precio29": "$155.178",
+    "precio30": ""
+  },
+  {
+    "codigoSAP": 509707,
+    "precio24": "$23.042",
+    "precio28": "$20.037",
+    "precio29": "$23.042",
     "precio30": ""
   }
 ];
