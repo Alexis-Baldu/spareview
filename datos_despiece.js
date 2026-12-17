@@ -6294,10 +6294,34 @@ const datosDespiece = [
     "modelo": "BYM-102"
   },
   {
-    "codigoFabrica": "1203 0023",
+    "codigoFabrica": "2012030023",
+    "codigoSAP": 500564,
+    "cantidad": 1,
+    "modelo": "BYM-052"
+  },
+  {
+    "codigoFabrica": "2012030023",
+    "codigoSAP": 500564,
+    "cantidad": 1,
+    "modelo": "BYM-052T"
+  },
+  {
+    "codigoFabrica": "2012030023",
+    "codigoSAP": 500564,
+    "cantidad": 1,
+    "modelo": "BYM-052X"
+  },
+  {
+    "codigoFabrica": "2012030023",
     "codigoSAP": 500564,
     "cantidad": 1,
     "modelo": "BYM-102"
+  },
+  {
+    "codigoFabrica": "2012030023",
+    "codigoSAP": 500564,
+    "cantidad": 1,
+    "modelo": "BYM-102T"
   },
   {
     "codigoFabrica": "1207 1003",
@@ -6318,40 +6342,112 @@ const datosDespiece = [
     "modelo": "BYM-102"
   },
   {
-    "codigoFabrica": "1209 0009",
+    "codigoFabrica": "2012090009",
     "codigoSAP": 500568,
     "cantidad": 1,
     "modelo": "BYM-052"
   },
   {
-    "codigoFabrica": "1209 0009",
+    "codigoFabrica": "2012090009",
+    "codigoSAP": 500568,
+    "cantidad": 1,
+    "modelo": "BYM-052T"
+  },
+  {
+    "codigoFabrica": "2012090009",
+    "codigoSAP": 500568,
+    "cantidad": 1,
+    "modelo": "BYM-052X"
+  },
+  {
+    "codigoFabrica": "2012090009",
     "codigoSAP": 500568,
     "cantidad": 1,
     "modelo": "BYM-102"
   },
   {
-    "codigoFabrica": "1209 0012",
+    "codigoFabrica": "2012090009",
+    "codigoSAP": 500568,
+    "cantidad": 1,
+    "modelo": "BYM-102T"
+  },
+  {
+    "codigoFabrica": "2012090009",
+    "codigoSAP": 500568,
+    "cantidad": 1,
+    "modelo": "BYM-102X"
+  },
+  {
+    "codigoFabrica": "2012090012",
     "codigoSAP": 500569,
     "cantidad": 1,
     "modelo": "BYM-052"
   },
   {
-    "codigoFabrica": "1209 0012",
+    "codigoFabrica": "2012090012",
+    "codigoSAP": 500569,
+    "cantidad": 1,
+    "modelo": "BYM-052T"
+  },
+  {
+    "codigoFabrica": "2012090012",
+    "codigoSAP": 500569,
+    "cantidad": 1,
+    "modelo": "BYM-052X"
+  },
+  {
+    "codigoFabrica": "2012090012",
     "codigoSAP": 500569,
     "cantidad": 1,
     "modelo": "BYM-102"
   },
   {
-    "codigoFabrica": "1209 0013",
+    "codigoFabrica": "2012090012",
+    "codigoSAP": 500569,
+    "cantidad": 1,
+    "modelo": "BYM-102T"
+  },
+  {
+    "codigoFabrica": "2012090012",
+    "codigoSAP": 500569,
+    "cantidad": 1,
+    "modelo": "BYM-102X"
+  },
+  {
+    "codigoFabrica": "2012090013",
     "codigoSAP": 500570,
     "cantidad": 1,
     "modelo": "BYM-052"
   },
   {
-    "codigoFabrica": "1209 0013",
+    "codigoFabrica": "2012090013",
+    "codigoSAP": 500570,
+    "cantidad": 1,
+    "modelo": "BYM-052T"
+  },
+  {
+    "codigoFabrica": "2012090013",
+    "codigoSAP": 500570,
+    "cantidad": 1,
+    "modelo": "BYM-052X"
+  },
+  {
+    "codigoFabrica": "2012090013",
     "codigoSAP": 500570,
     "cantidad": 1,
     "modelo": "BYM-102"
+  },
+  {
+    "codigoFabrica": "2012090013",
+    "codigoSAP": 500570,
+    "cantidad": 1,
+    "modelo": "BYM-102T"
+  },
+  {
+    "codigoFabrica": "2012090013",
+    "codigoSAP": 500570,
+    "cantidad": 1,
+    "modelo": "BYM-102X"
   },
   {
     "codigoFabrica": "1209 0028",
@@ -6360,19 +6456,31 @@ const datosDespiece = [
     "modelo": "BYM-102"
   },
   {
-    "codigoFabrica": "1209 0039",
+    "codigoFabrica": "2012090039",
     "codigoSAP": 500572,
     "cantidad": 1,
     "modelo": "BYM-052"
   },
   {
-    "codigoFabrica": "1209 0039",
+    "codigoFabrica": "2012090039",
+    "codigoSAP": 500572,
+    "cantidad": 1,
+    "modelo": "BYM-052T"
+  },
+  {
+    "codigoFabrica": "2012090039",
+    "codigoSAP": 500572,
+    "cantidad": 1,
+    "modelo": "BYM-052X"
+  },
+  {
+    "codigoFabrica": "2012090039",
     "codigoSAP": 500572,
     "cantidad": 1,
     "modelo": "BYM-082"
   },
   {
-    "codigoFabrica": "1209 0039",
+    "codigoFabrica": "2012090039",
     "codigoSAP": 500572,
     "cantidad": 1,
     "modelo": "BYM-102"
@@ -6438,10 +6546,28 @@ const datosDespiece = [
     "modelo": "BYM-052"
   },
   {
-    "codigoFabrica": "2120 6139",
+    "codigoFabrica": "2021206139",
     "codigoSAP": 500584,
     "cantidad": 1,
     "modelo": "BYM-052"
+  },
+  {
+    "codigoFabrica": "2021206139",
+    "codigoSAP": 500584,
+    "cantidad": 1,
+    "modelo": "BYM-052T"
+  },
+  {
+    "codigoFabrica": "2021206139",
+    "codigoSAP": 500584,
+    "cantidad": 1,
+    "modelo": "BYM-052X"
+  },
+  {
+    "codigoFabrica": "2021206139",
+    "codigoSAP": 500584,
+    "cantidad": 1,
+    "modelo": "BYM-102X"
   },
   {
     "codigoFabrica": "2805 1211",
@@ -6846,6 +6972,18 @@ const datosDespiece = [
     "modelo": "W5250S"
   },
   {
+    "codigoFabrica": "2010010021",
+    "codigoSAP": 500740,
+    "cantidad": 1,
+    "modelo": "BYM-052X"
+  },
+  {
+    "codigoFabrica": "2010010021",
+    "codigoSAP": 500740,
+    "cantidad": 1,
+    "modelo": "BYM-102X"
+  },
+  {
     "codigoFabrica": "1001 0302",
     "codigoSAP": 500741,
     "cantidad": 1,
@@ -7140,10 +7278,28 @@ const datosDespiece = [
     "modelo": "9SG15"
   },
   {
-    "codigoFabrica": "1202 0004",
+    "codigoFabrica": "2012020004",
+    "codigoSAP": 500765,
+    "cantidad": 1,
+    "modelo": "BYM-052X"
+  },
+  {
+    "codigoFabrica": "2012020004",
     "codigoSAP": 500765,
     "cantidad": 1,
     "modelo": "BYM-102"
+  },
+  {
+    "codigoFabrica": "2012020004",
+    "codigoSAP": 500765,
+    "cantidad": 1,
+    "modelo": "BYM-102T"
+  },
+  {
+    "codigoFabrica": "2012020004",
+    "codigoSAP": 500765,
+    "cantidad": 1,
+    "modelo": "BYM-102X"
   },
   {
     "codigoFabrica": "1202 0102",
@@ -7182,16 +7338,40 @@ const datosDespiece = [
     "modelo": "BYM-102"
   },
   {
-    "codigoFabrica": "1209 0006",
+    "codigoFabrica": "2012090006",
     "codigoSAP": 500771,
     "cantidad": 1,
     "modelo": "BYM-052"
   },
   {
-    "codigoFabrica": "1209 0006",
+    "codigoFabrica": "2012090006",
+    "codigoSAP": 500771,
+    "cantidad": 1,
+    "modelo": "BYM-052T"
+  },
+  {
+    "codigoFabrica": "2012090006",
+    "codigoSAP": 500771,
+    "cantidad": 1,
+    "modelo": "BYM-052X"
+  },
+  {
+    "codigoFabrica": "2012090006",
     "codigoSAP": 500771,
     "cantidad": 1,
     "modelo": "BYM-102"
+  },
+  {
+    "codigoFabrica": "2012090006",
+    "codigoSAP": 500771,
+    "cantidad": 1,
+    "modelo": "BYM-102T"
+  },
+  {
+    "codigoFabrica": "2012090006",
+    "codigoSAP": 500771,
+    "cantidad": 1,
+    "modelo": "BYM-102X"
   },
   {
     "codigoFabrica": "0L4003",
@@ -7266,10 +7446,28 @@ const datosDespiece = [
     "modelo": "BYM-102"
   },
   {
-    "codigoFabrica": "1209 0072",
+    "codigoFabrica": "2012090072",
+    "codigoSAP": 500785,
+    "cantidad": 1,
+    "modelo": "BYM-052X"
+  },
+  {
+    "codigoFabrica": "2012090072",
     "codigoSAP": 500785,
     "cantidad": 1,
     "modelo": "BYM-102"
+  },
+  {
+    "codigoFabrica": "2012090072",
+    "codigoSAP": 500785,
+    "cantidad": 1,
+    "modelo": "BYM-102T"
+  },
+  {
+    "codigoFabrica": "2012090072",
+    "codigoSAP": 500785,
+    "cantidad": 1,
+    "modelo": "BYM-102X"
   },
   {
     "codigoFabrica": "2100 3340",
@@ -7296,10 +7494,22 @@ const datosDespiece = [
     "modelo": "BYM-102"
   },
   {
-    "codigoFabrica": "2100 7023",
+    "codigoFabrica": "2021007023",
     "codigoSAP": 500791,
     "cantidad": 1,
     "modelo": "BYM-052"
+  },
+  {
+    "codigoFabrica": "2021007023",
+    "codigoSAP": 500791,
+    "cantidad": 1,
+    "modelo": "BYM-052T"
+  },
+  {
+    "codigoFabrica": "2021007023",
+    "codigoSAP": 500791,
+    "cantidad": 1,
+    "modelo": "BYM-052X"
   },
   {
     "codigoFabrica": "2100 9302",
@@ -7308,10 +7518,40 @@ const datosDespiece = [
     "modelo": "BYM-102"
   },
   {
-    "codigoFabrica": "2120 6027",
+    "codigoFabrica": "2021206027",
+    "codigoSAP": 500794,
+    "cantidad": 1,
+    "modelo": "BYM-052"
+  },
+  {
+    "codigoFabrica": "2021206027",
+    "codigoSAP": 500794,
+    "cantidad": 1,
+    "modelo": "BYM-052T"
+  },
+  {
+    "codigoFabrica": "2021206027",
+    "codigoSAP": 500794,
+    "cantidad": 1,
+    "modelo": "BYM-052X"
+  },
+  {
+    "codigoFabrica": "2021206027",
     "codigoSAP": 500794,
     "cantidad": 1,
     "modelo": "BYM-102"
+  },
+  {
+    "codigoFabrica": "2021206027",
+    "codigoSAP": 500794,
+    "cantidad": 1,
+    "modelo": "BYM-102T"
+  },
+  {
+    "codigoFabrica": "2021206027",
+    "codigoSAP": 500794,
+    "cantidad": 1,
+    "modelo": "BYM-102X"
   },
   {
     "codigoFabrica": "2120 7036",
@@ -7910,6 +8150,36 @@ const datosDespiece = [
   {
     "codigoFabrica": "0C0069",
     "codigoSAP": 500859,
+    "cantidad": 1,
+    "modelo": "E9INEH4008"
+  },
+  {
+    "codigoFabrica": "0C0074",
+    "codigoSAP": 500860,
+    "cantidad": 1,
+    "modelo": "E7INEDW00P"
+  },
+  {
+    "codigoFabrica": "0C0074",
+    "codigoSAP": 500860,
+    "cantidad": 1,
+    "modelo": "E7INEH2F0P"
+  },
+  {
+    "codigoFabrica": "0C0074",
+    "codigoSAP": 500860,
+    "cantidad": 1,
+    "modelo": "E9INED2008"
+  },
+  {
+    "codigoFabrica": "0C0074",
+    "codigoSAP": 500860,
+    "cantidad": 1,
+    "modelo": "E9INEDW00P"
+  },
+  {
+    "codigoFabrica": "0C0074",
+    "codigoSAP": 500860,
     "cantidad": 1,
     "modelo": "E9INEH4008"
   },
@@ -11544,6 +11814,12 @@ const datosDespiece = [
     "modelo": "NERT20EL"
   },
   {
+    "codigoFabrica": "0L1870",
+    "codigoSAP": 501270,
+    "cantidad": 1,
+    "modelo": "WTU40ADP"
+  },
+  {
     "codigoFabrica": "0L1974",
     "codigoSAP": 501273,
     "cantidad": 1,
@@ -11602,6 +11878,42 @@ const datosDespiece = [
     "codigoSAP": 501281,
     "cantidad": 1,
     "modelo": "ECRT200LB"
+  },
+  {
+    "codigoFabrica": "0L2304",
+    "codigoSAP": 501281,
+    "cantidad": 1,
+    "modelo": "ECRT200RA"
+  },
+  {
+    "codigoFabrica": "0L2304",
+    "codigoSAP": 501281,
+    "cantidad": 1,
+    "modelo": "EMR25NERV"
+  },
+  {
+    "codigoFabrica": "0L2304",
+    "codigoSAP": 501281,
+    "cantidad": 1,
+    "modelo": "EUCAIDPJ"
+  },
+  {
+    "codigoFabrica": "0L2304",
+    "codigoSAP": 501281,
+    "cantidad": 1,
+    "modelo": "EUCAIDPJM"
+  },
+  {
+    "codigoFabrica": "0L2304",
+    "codigoSAP": 501281,
+    "cantidad": 1,
+    "modelo": "WTCS250ERB"
+  },
+  {
+    "codigoFabrica": "0L2304",
+    "codigoSAP": 501281,
+    "cantidad": 1,
+    "modelo": "WTU40ADP"
   },
   {
     "codigoFabrica": "0L2306",
@@ -25662,13 +25974,13 @@ const datosDespiece = [
     "modelo": "LFH-200"
   },
   {
-    "codigoFabrica": " 890037847",
+    "codigoFabrica": "890037847",
     "codigoSAP": 502601,
     "cantidad": 1,
     "modelo": "LFH-300"
   },
   {
-    "codigoFabrica": " 890182083",
+    "codigoFabrica": "890182083",
     "codigoSAP": 502602,
     "cantidad": 1,
     "modelo": "LFH-300"
@@ -34956,37 +35268,37 @@ const datosDespiece = [
     "modelo": "LQ.10"
   },
   {
-    "codigoFabrica": "CJT140 ",
+    "codigoFabrica": "CJT140",
     "codigoSAP": 503686,
     "cantidad": 1,
     "modelo": "LAR.4"
   },
   {
-    "codigoFabrica": "CJT140 ",
+    "codigoFabrica": "CJT140",
     "codigoSAP": 503686,
     "cantidad": 1,
     "modelo": "LQ.2"
   },
   {
-    "codigoFabrica": "CJT140 ",
+    "codigoFabrica": "CJT140",
     "codigoSAP": 503686,
     "cantidad": 1,
     "modelo": "LQ.4"
   },
   {
-    "codigoFabrica": "CJT140 ",
+    "codigoFabrica": "CJT140",
     "codigoSAP": 503686,
     "cantidad": 1,
     "modelo": "LQ.6"
   },
   {
-    "codigoFabrica": "CJT140 ",
+    "codigoFabrica": "CJT140",
     "codigoSAP": 503686,
     "cantidad": 1,
     "modelo": "LQ.8"
   },
   {
-    "codigoFabrica": "CJT140 ",
+    "codigoFabrica": "CJT140",
     "codigoSAP": 503686,
     "cantidad": 1,
     "modelo": "LQ.10"
@@ -42012,73 +42324,61 @@ const datosDespiece = [
     "modelo": "VMCD-2P"
   },
   {
-    "codigoFabrica": "103013700021R001",
+    "codigoFabrica": "30",
     "codigoSAP": 504446,
     "cantidad": 1,
     "modelo": "VMCD-3N"
   },
   {
-    "codigoFabrica": "103013700021R002",
+    "codigoFabrica": "1",
     "codigoSAP": 504447,
     "cantidad": 1,
     "modelo": "VMCD-3N"
   },
   {
-    "codigoFabrica": "103013700021R003",
-    "codigoSAP": 504448,
-    "cantidad": 1,
-    "modelo": "VMCD-3N"
-  },
-  {
-    "codigoFabrica": "103013700021R004",
+    "codigoFabrica": "4",
     "codigoSAP": 504449,
     "cantidad": 1,
     "modelo": "VMCD-3N"
   },
   {
-    "codigoFabrica": "103013700021R006",
+    "codigoFabrica": "6",
     "codigoSAP": 504450,
     "cantidad": 1,
     "modelo": "VMCD-3N"
   },
   {
-    "codigoFabrica": "103013700021R024",
+    "codigoFabrica": "24",
     "codigoSAP": 504451,
     "cantidad": 1,
     "modelo": "VMCD-3N"
   },
   {
-    "codigoFabrica": "103013700021R025",
+    "codigoFabrica": "25",
     "codigoSAP": 504452,
     "cantidad": 1,
     "modelo": "VMCD-3N"
   },
   {
-    "codigoFabrica": "103013700021R026",
+    "codigoFabrica": "26",
     "codigoSAP": 504453,
     "cantidad": 1,
     "modelo": "VMCD-3N"
   },
   {
-    "codigoFabrica": "103013700021R029",
+    "codigoFabrica": "31",
     "codigoSAP": 504454,
     "cantidad": 1,
     "modelo": "VMCD-3N"
   },
   {
-    "codigoFabrica": "103013700021R030",
-    "codigoSAP": 504455,
-    "cantidad": 1,
-    "modelo": "VMCD-3N"
-  },
-  {
-    "codigoFabrica": "103013700021R031",
+    "codigoFabrica": "29",
     "codigoSAP": 504456,
     "cantidad": 1,
     "modelo": "VMCD-3N"
   },
   {
-    "codigoFabrica": "103013700021R032",
+    "codigoFabrica": "32",
     "codigoSAP": 504457,
     "cantidad": 1,
     "modelo": "VMCD-3N"
@@ -47886,16 +48186,16 @@ const datosDespiece = [
     "modelo": "AOCP2028CR"
   },
   {
-    "codigoFabrica": "0W0604",
-    "codigoSAP": 505273,
-    "cantidad": 1,
-    "modelo": "T4530"
-  },
-  {
     "codigoFabrica": "092177",
     "codigoSAP": 505272,
     "cantidad": 1,
     "modelo": "TC671DEU"
+  },
+  {
+    "codigoFabrica": "0W0604",
+    "codigoSAP": 505273,
+    "cantidad": 1,
+    "modelo": "T4530"
   },
   {
     "codigoFabrica": "094013",
@@ -48012,10 +48312,40 @@ const datosDespiece = [
     "modelo": "RT-200"
   },
   {
-    "codigoFabrica": "1209 0053",
+    "codigoFabrica": "2012090053",
+    "codigoSAP": 505297,
+    "cantidad": 1,
+    "modelo": "BYM-052"
+  },
+  {
+    "codigoFabrica": "2012090053",
+    "codigoSAP": 505297,
+    "cantidad": 1,
+    "modelo": "BYM-052T"
+  },
+  {
+    "codigoFabrica": "2012090053",
+    "codigoSAP": 505297,
+    "cantidad": 1,
+    "modelo": "BYM-052X"
+  },
+  {
+    "codigoFabrica": "2012090053",
     "codigoSAP": 505297,
     "cantidad": 1,
     "modelo": "BYM-102"
+  },
+  {
+    "codigoFabrica": "2012090053",
+    "codigoSAP": 505297,
+    "cantidad": 1,
+    "modelo": "BYM-102T"
+  },
+  {
+    "codigoFabrica": "2012090053",
+    "codigoSAP": 505297,
+    "cantidad": 1,
+    "modelo": "BYM-102X"
   },
   {
     "codigoFabrica": "1314 0111",
@@ -50496,16 +50826,16 @@ const datosDespiece = [
     "modelo": "VAM-50"
   },
   {
-    "codigoFabrica": "007108",
-    "codigoSAP": 505645,
-    "cantidad": 1,
-    "modelo": "AOS201EBA2"
-  },
-  {
     "codigoFabrica": "0C4682",
     "codigoSAP": 505644,
     "cantidad": 1,
     "modelo": "AOS202ETA1"
+  },
+  {
+    "codigoFabrica": "007108",
+    "codigoSAP": 505645,
+    "cantidad": 1,
+    "modelo": "AOS201EBA2"
   },
   {
     "codigoFabrica": "083591",
@@ -51394,6 +51724,78 @@ const datosDespiece = [
     "codigoSAP": 505775,
     "cantidad": 1,
     "modelo": "VSV-400"
+  },
+  {
+    "codigoFabrica": "088313",
+    "codigoSAP": 505776,
+    "cantidad": 1,
+    "modelo": "E7INEDW00P"
+  },
+  {
+    "codigoFabrica": "088313",
+    "codigoSAP": 505776,
+    "cantidad": 1,
+    "modelo": "E7INEH2F0P"
+  },
+  {
+    "codigoFabrica": "088313",
+    "codigoSAP": 505776,
+    "cantidad": 1,
+    "modelo": "E9INED2000"
+  },
+  {
+    "codigoFabrica": "088313",
+    "codigoSAP": 505776,
+    "cantidad": 1,
+    "modelo": "E9INED2008"
+  },
+  {
+    "codigoFabrica": "088313",
+    "codigoSAP": 505776,
+    "cantidad": 1,
+    "modelo": "E9INEDW00P"
+  },
+  {
+    "codigoFabrica": "088313",
+    "codigoSAP": 505776,
+    "cantidad": 1,
+    "modelo": "E9INEH4008"
+  },
+  {
+    "codigoFabrica": "0S2680",
+    "codigoSAP": 505777,
+    "cantidad": 1,
+    "modelo": "E7INEDW00P"
+  },
+  {
+    "codigoFabrica": "0S2680",
+    "codigoSAP": 505777,
+    "cantidad": 1,
+    "modelo": "E7INEH2F0P"
+  },
+  {
+    "codigoFabrica": "0S2680",
+    "codigoSAP": 505777,
+    "cantidad": 1,
+    "modelo": "E9INED2000"
+  },
+  {
+    "codigoFabrica": "0S2680",
+    "codigoSAP": 505777,
+    "cantidad": 1,
+    "modelo": "E9INED2008"
+  },
+  {
+    "codigoFabrica": "0S2680",
+    "codigoSAP": 505777,
+    "cantidad": 1,
+    "modelo": "E9INEDW00P"
+  },
+  {
+    "codigoFabrica": "0S2680",
+    "codigoSAP": 505777,
+    "cantidad": 1,
+    "modelo": "E9INEH4008"
   },
   {
     "codigoFabrica": "103012200104R010",
@@ -53772,16 +54174,16 @@ const datosDespiece = [
     "modelo": "VC-400F"
   },
   {
-    "codigoFabrica": "0L0567",
-    "codigoSAP": 506091,
-    "cantidad": 1,
-    "modelo": "NHT"
-  },
-  {
     "codigoFabrica": "101013500037R014",
     "codigoSAP": 506090,
     "cantidad": 1,
     "modelo": "VC-800F"
+  },
+  {
+    "codigoFabrica": "0L0567",
+    "codigoSAP": 506091,
+    "cantidad": 1,
+    "modelo": "NHT"
   },
   {
     "codigoFabrica": "A0801",
@@ -54540,7 +54942,7 @@ const datosDespiece = [
     "modelo": "LRT-220NFI"
   },
   {
-    "codigoFabrica": " 890165799",
+    "codigoFabrica": "890165799",
     "codigoSAP": 506202,
     "cantidad": 1,
     "modelo": "LRT-220NFI"
@@ -67092,6 +67494,60 @@ const datosDespiece = [
     "modelo": "INSUMOS"
   },
   {
+    "codigoFabrica": "2021203104",
+    "codigoSAP": 507692,
+    "cantidad": 1,
+    "modelo": "BYM-052"
+  },
+  {
+    "codigoFabrica": "2021203104",
+    "codigoSAP": 507692,
+    "cantidad": 1,
+    "modelo": "BYM-052T"
+  },
+  {
+    "codigoFabrica": "2021203104",
+    "codigoSAP": 507692,
+    "cantidad": 1,
+    "modelo": "BYM-052X"
+  },
+  {
+    "codigoFabrica": "2021203103",
+    "codigoSAP": 507693,
+    "cantidad": 1,
+    "modelo": "BYM-052"
+  },
+  {
+    "codigoFabrica": "2021203103",
+    "codigoSAP": 507693,
+    "cantidad": 1,
+    "modelo": "BYM-052T"
+  },
+  {
+    "codigoFabrica": "2021203103",
+    "codigoSAP": 507693,
+    "cantidad": 1,
+    "modelo": "BYM-052X"
+  },
+  {
+    "codigoFabrica": "2021206143",
+    "codigoSAP": 507694,
+    "cantidad": 1,
+    "modelo": "BYM-052"
+  },
+  {
+    "codigoFabrica": "2021206143",
+    "codigoSAP": 507694,
+    "cantidad": 1,
+    "modelo": "BYM-052T"
+  },
+  {
+    "codigoFabrica": "2021206143",
+    "codigoSAP": 507694,
+    "cantidad": 1,
+    "modelo": "BYM-052X"
+  },
+  {
     "codigoFabrica": "0E5063",
     "codigoSAP": 507713,
     "cantidad": 1,
@@ -70008,7 +70464,7 @@ const datosDespiece = [
     "modelo": "ICP101E"
   },
   {
-    "codigoFabrica": "0CK006 ",
+    "codigoFabrica": "0CK006",
     "codigoSAP": 508039,
     "cantidad": 1,
     "modelo": "ECOG201K2H0"
@@ -75000,10 +75456,16 @@ const datosDespiece = [
     "modelo": "BYM-052"
   },
   {
-    "codigoFabrica": "1001 0010",
+    "codigoFabrica": "2010010010",
     "codigoSAP": 508639,
     "cantidad": 1,
     "modelo": "BYM-052"
+  },
+  {
+    "codigoFabrica": "2010010010",
+    "codigoSAP": 508639,
+    "cantidad": 1,
+    "modelo": "BYM-052X"
   },
   {
     "codigoFabrica": "2120 6210",
@@ -75732,16 +76194,16 @@ const datosDespiece = [
     "modelo": "LAR.4"
   },
   {
-    "codigoFabrica": "6",
-    "codigoSAP": 508728,
-    "cantidad": 1,
-    "modelo": "VSP-50MAX"
-  },
-  {
     "codigoFabrica": "CJT683",
     "codigoSAP": 508727,
     "cantidad": 1,
     "modelo": "LAR.4"
+  },
+  {
+    "codigoFabrica": "6",
+    "codigoSAP": 508728,
+    "cantidad": 1,
+    "modelo": "VSP-50MAX"
   },
   {
     "codigoFabrica": "2010010175",
@@ -76462,6 +76924,18 @@ const datosDespiece = [
     "codigoSAP": 508867,
     "cantidad": 1,
     "modelo": "EUCADDROW"
+  },
+  {
+    "codigoFabrica": "049878",
+    "codigoSAP": 508867,
+    "cantidad": 1,
+    "modelo": "EUCAIDPJ"
+  },
+  {
+    "codigoFabrica": "049878",
+    "codigoSAP": 508867,
+    "cantidad": 1,
+    "modelo": "EUCAIDPJM"
   },
   {
     "codigoFabrica": "049878",
@@ -78981,7 +79455,7 @@ const datosDespiece = [
     "codigoFabrica": "34102320",
     "codigoSAP": 509168,
     "cantidad": 2,
-    "modelo": "RRT101E  "
+    "modelo": "RRT101E"
   },
   {
     "codigoFabrica": "0C8182",
@@ -80517,7 +80991,7 @@ const datosDespiece = [
     "codigoFabrica": "35100500",
     "codigoSAP": 509287,
     "cantidad": 1,
-    "modelo": "RRFT22E "
+    "modelo": "RRFT22E"
   },
   {
     "codigoFabrica": "0CBCGG",
@@ -80802,12 +81276,6 @@ const datosDespiece = [
     "modelo": "MKF1111GTS"
   },
   {
-    "codigoFabrica": "20900530",
-    "codigoSAP": 509300,
-    "cantidad": 1,
-    "modelo": "MKF616TS"
-  },
-  {
     "codigoFabrica": "01001090",
     "codigoSAP": 509299,
     "cantidad": 1,
@@ -80824,6 +81292,12 @@ const datosDespiece = [
     "codigoSAP": 509299,
     "cantidad": 1,
     "modelo": "MKF1111GTS"
+  },
+  {
+    "codigoFabrica": "20900530",
+    "codigoSAP": 509300,
+    "cantidad": 1,
+    "modelo": "MKF616TS"
   },
   {
     "codigoFabrica": "20900530",
@@ -81844,6 +82318,18 @@ const datosDespiece = [
     "codigoSAP": 509416,
     "cantidad": 1,
     "modelo": "BYM-052"
+  },
+  {
+    "codigoFabrica": "2021206102",
+    "codigoSAP": 509416,
+    "cantidad": 1,
+    "modelo": "BYM-052T"
+  },
+  {
+    "codigoFabrica": "2021206102",
+    "codigoSAP": 509416,
+    "cantidad": 1,
+    "modelo": "BYM-052X"
   },
   {
     "codigoFabrica": "W0402572",
@@ -87226,5 +87712,473 @@ const datosDespiece = [
     "codigoSAP": 509862,
     "cantidad": 1,
     "modelo": "ICPXS6X2-3"
+  },
+  {
+    "codigoFabrica": "21101400",
+    "codigoSAP": 509863,
+    "cantidad": 1,
+    "modelo": "MKF1111TS"
+  },
+  {
+    "codigoFabrica": "21101400",
+    "codigoSAP": 509863,
+    "cantidad": 1,
+    "modelo": "MKF1111GTS"
+  },
+  {
+    "codigoFabrica": "21101400",
+    "codigoSAP": 509863,
+    "cantidad": 1,
+    "modelo": "MKF1111VTS"
+  },
+  {
+    "codigoFabrica": "26",
+    "codigoSAP": 509864,
+    "cantidad": 1,
+    "modelo": "V-LM650V"
+  },
+  {
+    "codigoFabrica": "26",
+    "codigoSAP": 509864,
+    "cantidad": 1,
+    "modelo": "V-OV350"
+  },
+  {
+    "codigoFabrica": "28",
+    "codigoSAP": 509865,
+    "cantidad": 1,
+    "modelo": "V-LM650V"
+  },
+  {
+    "codigoFabrica": "114",
+    "codigoSAP": 509866,
+    "cantidad": 1,
+    "modelo": "V-LM520V"
+  },
+  {
+    "codigoFabrica": "114",
+    "codigoSAP": 509866,
+    "cantidad": 1,
+    "modelo": "V-LM650V"
+  },
+  {
+    "codigoFabrica": "140",
+    "codigoSAP": 509867,
+    "cantidad": 1,
+    "modelo": "V-LM520V"
+  },
+  {
+    "codigoFabrica": "140",
+    "codigoSAP": 509867,
+    "cantidad": 1,
+    "modelo": "V-LM650V"
+  },
+  {
+    "codigoFabrica": "166",
+    "codigoSAP": 509868,
+    "cantidad": 1,
+    "modelo": "V-LM520V"
+  },
+  {
+    "codigoFabrica": "166",
+    "codigoSAP": 509868,
+    "cantidad": 1,
+    "modelo": "V-LM650V"
+  },
+  {
+    "codigoFabrica": "200",
+    "codigoSAP": 509869,
+    "cantidad": 1,
+    "modelo": "V-LM520V"
+  },
+  {
+    "codigoFabrica": "200",
+    "codigoSAP": 509869,
+    "cantidad": 1,
+    "modelo": "V-LM650V"
+  },
+  {
+    "codigoFabrica": "206",
+    "codigoSAP": 509870,
+    "cantidad": 1,
+    "modelo": "V-LM520V"
+  },
+  {
+    "codigoFabrica": "206",
+    "codigoSAP": 509870,
+    "cantidad": 1,
+    "modelo": "V-LM650V"
+  },
+  {
+    "codigoFabrica": "223",
+    "codigoSAP": 509871,
+    "cantidad": 1,
+    "modelo": "V-LM520V"
+  },
+  {
+    "codigoFabrica": "223",
+    "codigoSAP": 509871,
+    "cantidad": 1,
+    "modelo": "V-LM650V"
+  },
+  {
+    "codigoFabrica": "15",
+    "codigoSAP": 509872,
+    "cantidad": 1,
+    "modelo": "V-OV350"
+  },
+  {
+    "codigoFabrica": "21",
+    "codigoSAP": 509873,
+    "cantidad": 1,
+    "modelo": "V-OV350"
+  },
+  {
+    "codigoFabrica": "72",
+    "codigoSAP": 509874,
+    "cantidad": 1,
+    "modelo": "V-OV350"
+  },
+  {
+    "codigoFabrica": "73",
+    "codigoSAP": 509875,
+    "cantidad": 1,
+    "modelo": "V-OV350"
+  },
+  {
+    "codigoFabrica": "74",
+    "codigoSAP": 509876,
+    "cantidad": 1,
+    "modelo": "V-OV350"
+  },
+  {
+    "codigoFabrica": "75",
+    "codigoSAP": 509877,
+    "cantidad": 1,
+    "modelo": "V-OV350"
+  },
+  {
+    "codigoFabrica": "76",
+    "codigoSAP": 509878,
+    "cantidad": 1,
+    "modelo": "V-OV350"
+  },
+  {
+    "codigoFabrica": "0L3720",
+    "codigoSAP": 509879,
+    "cantidad": 1,
+    "modelo": "EUCADDROW"
+  },
+  {
+    "codigoFabrica": "0L3720",
+    "codigoSAP": 509879,
+    "cantidad": 1,
+    "modelo": "EUCAIDPJ"
+  },
+  {
+    "codigoFabrica": "0L3720",
+    "codigoSAP": 509879,
+    "cantidad": 1,
+    "modelo": "EUCAIDPJM"
+  },
+  {
+    "codigoFabrica": "21101380",
+    "codigoSAP": 509880,
+    "cantidad": 1,
+    "modelo": "MKF1064TS"
+  },
+  {
+    "codigoFabrica": "2021206123",
+    "codigoSAP": 509881,
+    "cantidad": 1,
+    "modelo": "VLBM-52"
+  },
+  {
+    "codigoFabrica": "2010170043",
+    "codigoSAP": 509882,
+    "cantidad": 1,
+    "modelo": "BYM-052X"
+  },
+  {
+    "codigoFabrica": "2010170043",
+    "codigoSAP": 509882,
+    "cantidad": 1,
+    "modelo": "BYM-102X"
+  },
+  {
+    "codigoFabrica": "2010170044",
+    "codigoSAP": 509883,
+    "cantidad": 1,
+    "modelo": "BYM-052X"
+  },
+  {
+    "codigoFabrica": "2010170044",
+    "codigoSAP": 509883,
+    "cantidad": 1,
+    "modelo": "BYM-102X"
+  },
+  {
+    "codigoFabrica": "2021003460",
+    "codigoSAP": 509886,
+    "cantidad": 1,
+    "modelo": "BYM-102X"
+  },
+  {
+    "codigoFabrica": "2021207045",
+    "codigoSAP": 509887,
+    "cantidad": 1,
+    "modelo": "BYM-052X"
+  },
+  {
+    "codigoFabrica": "2021207045",
+    "codigoSAP": 509887,
+    "cantidad": 1,
+    "modelo": "BYM-102X"
+  },
+  {
+    "codigoFabrica": "2021207046",
+    "codigoSAP": 509888,
+    "cantidad": 1,
+    "modelo": "BYM-052X"
+  },
+  {
+    "codigoFabrica": "2021408037",
+    "codigoSAP": 509891,
+    "cantidad": 1,
+    "modelo": "BYM-052X"
+  },
+  {
+    "codigoFabrica": "2021408037",
+    "codigoSAP": 509891,
+    "cantidad": 1,
+    "modelo": "BYM-102X"
+  },
+  {
+    "codigoFabrica": "2",
+    "codigoSAP": 509892,
+    "cantidad": 1,
+    "modelo": "VMC-1000C"
+  },
+  {
+    "codigoFabrica": "2",
+    "codigoSAP": 509892,
+    "cantidad": 1,
+    "modelo": "VMC-1500C"
+  },
+  {
+    "codigoFabrica": "4",
+    "codigoSAP": 509893,
+    "cantidad": 2,
+    "modelo": "VMC-1000C"
+  },
+  {
+    "codigoFabrica": "5",
+    "codigoSAP": 509894,
+    "cantidad": 1,
+    "modelo": "VMC-1000C"
+  },
+  {
+    "codigoFabrica": "6",
+    "codigoSAP": 509895,
+    "cantidad": 1,
+    "modelo": "VMC-1000C"
+  },
+  {
+    "codigoFabrica": "7",
+    "codigoSAP": 509896,
+    "cantidad": 1,
+    "modelo": "VMC-1000C"
+  },
+  {
+    "codigoFabrica": "7",
+    "codigoSAP": 509896,
+    "cantidad": 1,
+    "modelo": "VMC-1500C"
+  },
+  {
+    "codigoFabrica": "8",
+    "codigoSAP": 509897,
+    "cantidad": 1,
+    "modelo": "VMC-1000C"
+  },
+  {
+    "codigoFabrica": "9",
+    "codigoSAP": 509898,
+    "cantidad": 1,
+    "modelo": "VMC-1000C"
+  },
+  {
+    "codigoFabrica": "9",
+    "codigoSAP": 509898,
+    "cantidad": 1,
+    "modelo": "VMC-1500C"
+  },
+  {
+    "codigoFabrica": "13",
+    "codigoSAP": 509899,
+    "cantidad": 2,
+    "modelo": "VMC-1000C"
+  },
+  {
+    "codigoFabrica": "13",
+    "codigoSAP": 509899,
+    "cantidad": 4,
+    "modelo": "VMC-1500C"
+  },
+  {
+    "codigoFabrica": "14",
+    "codigoSAP": 509900,
+    "cantidad": 1,
+    "modelo": "VMC-1000C"
+  },
+  {
+    "codigoFabrica": "14",
+    "codigoSAP": 509900,
+    "cantidad": 3,
+    "modelo": "VMC-1500C"
+  },
+  {
+    "codigoFabrica": "15",
+    "codigoSAP": 509901,
+    "cantidad": 1,
+    "modelo": "VMC-1000C"
+  },
+  {
+    "codigoFabrica": "15",
+    "codigoSAP": 509901,
+    "cantidad": 1,
+    "modelo": "VMC-1500C"
+  },
+  {
+    "codigoFabrica": "19",
+    "codigoSAP": 509902,
+    "cantidad": 1,
+    "modelo": "VMC-1000C"
+  },
+  {
+    "codigoFabrica": "19",
+    "codigoSAP": 509902,
+    "cantidad": 1,
+    "modelo": "VMC-1500C"
+  },
+  {
+    "codigoFabrica": "20",
+    "codigoSAP": 509903,
+    "cantidad": 1,
+    "modelo": "VMC-1000C"
+  },
+  {
+    "codigoFabrica": "20",
+    "codigoSAP": 509903,
+    "cantidad": 1,
+    "modelo": "VMC-1500C"
+  },
+  {
+    "codigoFabrica": "23",
+    "codigoSAP": 509904,
+    "cantidad": 2,
+    "modelo": "VMC-1000C"
+  },
+  {
+    "codigoFabrica": "26",
+    "codigoSAP": 509905,
+    "cantidad": 2,
+    "modelo": "VMC-1000C"
+  },
+  {
+    "codigoFabrica": "27",
+    "codigoSAP": 509906,
+    "cantidad": 3,
+    "modelo": "VMC-1000C"
+  },
+  {
+    "codigoFabrica": "31",
+    "codigoSAP": 509907,
+    "cantidad": 1,
+    "modelo": "VMC-1000C"
+  },
+  {
+    "codigoFabrica": "4",
+    "codigoSAP": 509908,
+    "cantidad": 2,
+    "modelo": "VMC-1500C"
+  },
+  {
+    "codigoFabrica": "6",
+    "codigoSAP": 509909,
+    "cantidad": 1,
+    "modelo": "VMC-1500C"
+  },
+  {
+    "codigoFabrica": "8",
+    "codigoSAP": 509910,
+    "cantidad": 1,
+    "modelo": "VMC-1500C"
+  },
+  {
+    "codigoFabrica": "23",
+    "codigoSAP": 509911,
+    "cantidad": 2,
+    "modelo": "VMC-1500C"
+  },
+  {
+    "codigoFabrica": "26",
+    "codigoSAP": 509912,
+    "cantidad": 2,
+    "modelo": "VMC-1500C"
+  },
+  {
+    "codigoFabrica": "27",
+    "codigoSAP": 509913,
+    "cantidad": 3,
+    "modelo": "VMC-1500C"
+  },
+  {
+    "codigoFabrica": "31",
+    "codigoSAP": 509914,
+    "cantidad": 1,
+    "modelo": "VMC-1500C"
+  },
+  {
+    "codigoFabrica": "18",
+    "codigoSAP": 509915,
+    "cantidad": 1,
+    "modelo": "VMC-1000C"
+  },
+  {
+    "codigoFabrica": "18",
+    "codigoSAP": 509915,
+    "cantidad": 1,
+    "modelo": "VMC-1500C"
+  },
+  {
+    "codigoFabrica": "21",
+    "codigoSAP": 509916,
+    "cantidad": 1,
+    "modelo": "VMC-1000C"
+  },
+  {
+    "codigoFabrica": "21",
+    "codigoSAP": 509916,
+    "cantidad": 1,
+    "modelo": "VMC-1500C"
+  },
+  {
+    "codigoFabrica": "32",
+    "codigoSAP": 509917,
+    "cantidad": 1,
+    "modelo": "VMC-1000C"
+  },
+  {
+    "codigoFabrica": "32",
+    "codigoSAP": 509917,
+    "cantidad": 1,
+    "modelo": "VMC-1500C"
+  },
+  {
+    "codigoFabrica": "5",
+    "codigoSAP": 509918,
+    "cantidad": 1,
+    "modelo": "VMC-1500C"
   }
 ];

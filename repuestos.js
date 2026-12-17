@@ -2066,7 +2066,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 500288,
-    "descripcion": "SWITCH  INOKSAN BYM",
+    "descripcion": "SWITCH INOKSAN BYM",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640066"
@@ -3249,7 +3249,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 500457,
-    "descripcion": "LAMPARA VERDE  D 13.5A VITE",
+    "descripcion": "LAMPARA VERDE D 13.5A VITE",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640195"
@@ -4824,7 +4824,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 500682,
-    "descripcion": "DIAPHRAGM MODEL  E",
+    "descripcion": "DIAPHRAGM MODEL E",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640068"
@@ -4845,7 +4845,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 500685,
-    "descripcion": "PUMP 50HZ FINE FILTER MODEL  E",
+    "descripcion": "PUMP 50HZ FINE FILTER MODEL E",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640229"
@@ -4908,7 +4908,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 500694,
-    "descripcion": "LIFTER MODEL  E",
+    "descripcion": "LIFTER MODEL E",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640068"
@@ -5034,7 +5034,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 500712,
-    "descripcion": "PULLEY W, ARM COMPL Ø 451 MODEL  E",
+    "descripcion": "PULLEY W, ARM COMPL Ø 451 MODEL E",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640229"
@@ -5104,7 +5104,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 500722,
-    "descripcion": "FAN MOTOR MODEL  E",
+    "descripcion": "FAN MOTOR MODEL E",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640229"
@@ -5230,7 +5230,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 500740,
-    "descripcion": "SWITCH MAGNETIC E5301LD",
+    "descripcion": "INTERRUPTOR MAGNETICO 90°C E5301LDAT194",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640066"
@@ -5342,7 +5342,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 500756,
-    "descripcion": "TERMOSTATO HI-LIMIT 365°C 55  1A03",
+    "descripcion": "TERMOSTATO HI-LIMIT 365°C 55 1A03",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640066"
@@ -6063,14 +6063,14 @@ window.repuestos = [
   },
   {
     "codigoSAP": 500859,
-    "descripcion": "DISTANCIADOR (10 UNIDADES) 0C0069",
+    "descripcion": "KIT DISTANCIADORES (10 UNIDADES) 0C0069",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640068"
   },
   {
     "codigoSAP": 500860,
-    "descripcion": "PEGAMENTO ESPECIAL",
+    "descripcion": "ADHESIVO ENCIMERA PACTAN 310ML 0C0074",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640068"
@@ -6420,7 +6420,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 500910,
-    "descripcion": "MANDO OE=60MM  PIVOTE=6MM",
+    "descripcion": "MANDO OE=60MM PIVOTE=6MM",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640068"
@@ -6616,7 +6616,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 500938,
-    "descripcion": "PIPE FITTING PILOT LOWER     *",
+    "descripcion": "PIPE FITTING PILOT LOWER *",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640068"
@@ -6903,7 +6903,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 500979,
-    "descripcion": "SUCTION  WALL AOSQ 202 GAS",
+    "descripcion": "SUCTION WALL AOSQ 202 GAS",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640068"
@@ -8142,7 +8142,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 501156,
-    "descripcion": "TAPON 1F SURT.LAVADO 0E5016",
+    "descripcion": "TAPON 1 F SURT.LAVADO 0E5016",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640068"
@@ -8387,7 +8387,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 501191,
-    "descripcion": "TERMISTOR LN-PT 1000",
+    "descripcion": "TERMISTOR LN- PT 1000",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640068"
@@ -12636,7 +12636,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 501798,
-    "descripcion": "FILTRO AIREADOR  (VSP-25PRO/2.0/30S/35P)",
+    "descripcion": "FILTRO AIREADOR (VSP-25PRO/2.0/30S/35P)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640162"
@@ -13476,7 +13476,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 501918,
-    "descripcion": "COMPRESOR AE2430Z  (VR2PS-600)",
+    "descripcion": "COMPRESOR AE2430Z (VR2PS-600)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640047"
@@ -14918,7 +14918,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 502124,
-    "descripcion": "PARRILLA INTERIOR  51,5X51 (VC-420RF)",
+    "descripcion": "PARRILLA INTERIOR 51,5X51 (VC-420RF)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640042"
@@ -17662,7 +17662,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 502516,
-    "descripcion": "SOPORTE CURNEL PLASTICO DD  (VVB-7)",
+    "descripcion": "SOPORTE CURNEL PLASTICO DD (VVB-7)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640065"
@@ -20966,7 +20966,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 502988,
-    "descripcion": "DISCO CORTE BASTON  G010 (10MM)(VPV-65D)",
+    "descripcion": "DISCO CORTE BASTON G010 (10MM)(VPV-65D)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640044"
@@ -22989,7 +22989,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 503277,
-    "descripcion": "ENGRANAJE B Z =  29 (VB-10/15)",
+    "descripcion": "ENGRANAJE B Z = 29 (VB-10/15)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640014"
@@ -23934,7 +23934,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 503412,
-    "descripcion": "MANILLA POTENCIOMETRO-DICIPADOR  (VBP-5)",
+    "descripcion": "MANILLA POTENCIOMETRO-DICIPADOR (VBP-5)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640052"
@@ -24095,7 +24095,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 503435,
-    "descripcion": "HI-LIMIT 12A  220V (VSM-500)",
+    "descripcion": "HI-LIMIT 12A 220V (VSM-500)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640014"
@@ -24179,7 +24179,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 503447,
-    "descripcion": "KIT PERNO-GOLILLAS  G8 10X40MM (VSM-500)",
+    "descripcion": "KIT PERNO-GOLILLAS G8 10X40MM (VSM-500)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640014"
@@ -24529,7 +24529,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 503497,
-    "descripcion": "BANDEJA SUPERIOR  (VSS-500B)",
+    "descripcion": "BANDEJA SUPERIOR (VSS-500B)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640056"
@@ -25383,7 +25383,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 503619,
-    "descripcion": "RETEN 32-60-8  (ST-305-SH)",
+    "descripcion": "RETEN 32-60-8 (ST-305-SH)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640053"
@@ -27637,7 +27637,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 503941,
-    "descripcion": "PATA IZQUIERDA  TRASERA",
+    "descripcion": "PATA IZQUIERDA TRASERA",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640038"
@@ -28869,7 +28869,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 504117,
-    "descripcion": "KIT MOTOVENTILADOR-ASPA  (VHC-1A, VHC4A)",
+    "descripcion": "KIT MOTOVENTILADOR-ASPA (VHC-1A, VHC4A)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640021"
@@ -30766,7 +30766,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 504388,
-    "descripcion": "CODO DE ENTRADA  (GAIA-4SXL)",
+    "descripcion": "CODO DE ENTRADA (GAIA-4SXL)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640029"
@@ -31172,7 +31172,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 504446,
-    "descripcion": "PUERTA VIDRIO (VMCD-3N)",
+    "descripcion": "PUERTA VIDRIO 465X425 (VMCD-3N)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640010"
@@ -31180,13 +31180,6 @@ window.repuestos = [
   {
     "codigoSAP": 504447,
     "descripcion": "VIDRIO LATERAL (VMCD-3N)",
-    "tipoMaterial": "Repuesto",
-    "fechaCreacion": "23-12-2022",
-    "Proveedor": "640010"
-  },
-  {
-    "codigoSAP": 504448,
-    "descripcion": "CALEFACTOR (VMCD-3N)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640010"
@@ -31229,13 +31222,6 @@ window.repuestos = [
   {
     "codigoSAP": 504454,
     "descripcion": "REJILLA CHICA 875X26MM (VMCD-3N)",
-    "tipoMaterial": "Repuesto",
-    "fechaCreacion": "23-12-2022",
-    "Proveedor": "640010"
-  },
-  {
-    "codigoSAP": 504455,
-    "descripcion": "PUERTA VIDRIO 465X425 (VMCD-3N)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640010"
@@ -31298,7 +31284,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 504464,
-    "descripcion": "REJILLA CROMADA 5/8X13/16 (AF-35/50)",
+    "descripcion": "REJILLA CROMADA 5/8 X13/16 (AF-35/50)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "Descontinuado"
@@ -31767,7 +31753,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 504531,
-    "descripcion": "INYECTOR CIEGO  CHICO  (VHG)",
+    "descripcion": "INYECTOR CIEGO CHICO (VHG)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "768956006"
@@ -31872,7 +31858,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 504546,
-    "descripcion": "P871 - RUEDA SIN FRENO 312PP(1/2X13HPP) ",
+    "descripcion": "P871 - RUEDA SIN FRENO 312PP(1/2X13HPP)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640052"
@@ -31949,7 +31935,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 504557,
-    "descripcion": "P55 - PRISIONERO ALLEN S/C 1/4X 5/16",
+    "descripcion": "P55 - PRISIONERO ALLEN S/C 1/4 X 5/16",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640052"
@@ -34182,7 +34168,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 504876,
-    "descripcion": "BUSHING BRONCE 1HI X 3/4 HE",
+    "descripcion": "BUSHING BRONCE 1 HI X 3/4 HE",
     "tipoMaterial": "Insumo",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "769017909"
@@ -34553,7 +34539,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 504929,
-    "descripcion": "TUERCA HEXAGONAL GS NC ZN 1/4-20 ZN",
+    "descripcion": "TUERCA HEXAGONAL GS NC ZN 1/4 -20 ZN",
     "tipoMaterial": "Insumo",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "760607290"
@@ -34588,7 +34574,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 504934,
-    "descripcion": "PERNO 1/4X2",
+    "descripcion": "PERNO 1/4 X2",
     "tipoMaterial": "Insumo",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "762346532"
@@ -34882,35 +34868,35 @@ window.repuestos = [
   },
   {
     "codigoSAP": 504976,
-    "descripcion": "MANGUERA CAMION 2X20",
+    "descripcion": "MANGUERA CAMION 2 X20",
     "tipoMaterial": "Insumo",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "77549073K"
   },
   {
     "codigoSAP": 504977,
-    "descripcion": "CABLE ELECTRICO  1 X4MM2  VERDE",
+    "descripcion": "CABLE ELECTRICO 1 X4MM2 VERDE",
     "tipoMaterial": "Insumo",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "771446205"
   },
   {
     "codigoSAP": 504978,
-    "descripcion": "CABLE ELECTRICO  1 X4MM2  ROJO",
+    "descripcion": "CABLE ELECTRICO 1 X4MM2 ROJO",
     "tipoMaterial": "Insumo",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "771446205"
   },
   {
     "codigoSAP": 504979,
-    "descripcion": "CABLE ELECTRICO  1 X4MM2  AZUL",
+    "descripcion": "CABLE ELECTRICO 1 X4MM2 AZUL",
     "tipoMaterial": "Insumo",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "771446205"
   },
   {
     "codigoSAP": 504980,
-    "descripcion": "CABLE ELECTRICO  1 X4MM2  NEGRO",
+    "descripcion": "CABLE ELECTRICO 1 X4MM2 NEGRO",
     "tipoMaterial": "Insumo",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "771446205"
@@ -34931,7 +34917,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 504983,
-    "descripcion": "CODO PVC HIDRAULICO 2X90° HI-HI",
+    "descripcion": "CODO PVC HIDRAULICO 2 X90° HI-HI",
     "tipoMaterial": "Insumo",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "769017909"
@@ -35071,7 +35057,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 505003,
-    "descripcion": "PERNO HEXAGONAL INOX.A2 2X1/4",
+    "descripcion": "PERNO HEXAGONAL INOX.A2 2 X1/4",
     "tipoMaterial": "Insumo",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "762346532"
@@ -35225,7 +35211,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 505025,
-    "descripcion": "TARUGO AUTOPERFORANT VOLCANITA 1/2X11/2",
+    "descripcion": "TARUGO AUTOPERFORANT VOLCANITA 1/2X1 1/2",
     "tipoMaterial": "Insumo",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "969210606"
@@ -35295,7 +35281,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 505035,
-    "descripcion": "TORNILLO ROSCALATA 8X11/2",
+    "descripcion": "TORNILLO ROSCALATA 8X1 1/2",
     "tipoMaterial": "Insumo",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "774157107"
@@ -35365,7 +35351,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 505045,
-    "descripcion": "CANCAMO CERRADA  2 1/2",
+    "descripcion": "CANCAMO CERRADA 2 1/2",
     "tipoMaterial": "Insumo",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "201181070"
@@ -35421,14 +35407,14 @@ window.repuestos = [
   },
   {
     "codigoSAP": 505053,
-    "descripcion": "AMARRAS PLASTICAS 37CM  (X100)",
+    "descripcion": "AMARRAS PLASTICAS 37CM (X100)",
     "tipoMaterial": "Insumo",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "797484709"
   },
   {
     "codigoSAP": 505054,
-    "descripcion": "AMARRAS PLASTICAS 15CM  (X100)",
+    "descripcion": "AMARRAS PLASTICAS 15CM (X100)",
     "tipoMaterial": "Insumo",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "797484709"
@@ -35645,7 +35631,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 505085,
-    "descripcion": "CINTA PERMACE 2  x 40mt",
+    "descripcion": "CINTA PERMACE 2 x 40mt",
     "tipoMaterial": "Insumo",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "201181070"
@@ -36156,28 +36142,28 @@ window.repuestos = [
   },
   {
     "codigoSAP": 505158,
-    "descripcion": "CINTA CORTA HUESO CBT4223/4-108(SJ-295)",
+    "descripcion": "CINTA CORTA HUESO CBT4223/4-108 (SJ-295)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640053"
   },
   {
     "codigoSAP": 505159,
-    "descripcion": "CINTA CORTA HUESO CBT3223/4-116(SJ-295)",
+    "descripcion": "CINTA CORTA HUESO CBT3223/4-116 (SJ-295)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640053"
   },
   {
     "codigoSAP": 505160,
-    "descripcion": "CINTA CORTA HUESO CBT3225/8-120(ST-305)",
+    "descripcion": "CINTA CORTA HUESO CBT3225/8-120 (ST-305)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640053"
   },
   {
     "codigoSAP": 505161,
-    "descripcion": "CINTA CORTA HUESO CBT3225/8-116(SJ-295)",
+    "descripcion": "CINTA CORTA HUESO CBT3225/8-116 (SJ-295)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640053"
@@ -36401,7 +36387,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 505193,
-    "descripcion": "ASPA MOTOVENTILADOR  FSU-350R",
+    "descripcion": "ASPA MOTOVENTILADOR FSU-350R",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640033"
@@ -37598,7 +37584,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 505364,
-    "descripcion": "MOTOR YL801-4 650W  (VSPH-128)",
+    "descripcion": "MOTOR YL801-4 650W (VSPH-128)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "05-01-2023",
     "Proveedor": "640058"
@@ -37983,7 +37969,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 505419,
-    "descripcion": "PUERTA  (FRS-401RNP)",
+    "descripcion": "PUERTA (FRS-401RNP)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "05-01-2023",
     "Proveedor": "640033"
@@ -38291,7 +38277,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 505463,
-    "descripcion": "KIT EJE SALIDA  (VB-7)",
+    "descripcion": "KIT EJE SALIDA (VB-7)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "05-01-2023",
     "Proveedor": "640014"
@@ -38620,7 +38606,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 505510,
-    "descripcion": "TUERCA  HEX. 3/8 ZINCADA",
+    "descripcion": "TUERCA HEX. 3/8 ZINCADA",
     "tipoMaterial": "Insumo",
     "fechaCreacion": "05-01-2023",
     "Proveedor": "797484709"
@@ -39964,7 +39950,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 505702,
-    "descripcion": "REDUCING SLEEVE 11/4F-3/4M 0C3847",
+    "descripcion": "REDUCING SLEEVE 1 1/4F-3/4 M 0C3847",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "20-02-2023",
     "Proveedor": "640068"
@@ -39985,7 +39971,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 505705,
-    "descripcion": "PUERTA VIDRIO DERECHA  (VC-800F)",
+    "descripcion": "PUERTA VIDRIO DERECHA (VC-800F)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "21-02-2023",
     "Proveedor": "640042"
@@ -40384,7 +40370,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 505762,
-    "descripcion": "TORNILLO 3/16X1/2(PR-634/PR-623) P62",
+    "descripcion": "TORNILLO 3/16 X1/2 (PR-634/PR-623) P62",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "16-03-2023",
     "Proveedor": "640052"
@@ -40482,14 +40468,14 @@ window.repuestos = [
   },
   {
     "codigoSAP": 505776,
-    "descripcion": "CATALIZADOR 1015 PACTAN500ML 088313",
+    "descripcion": "CATALIZADOR 1015 PACTAN 500ML 088313",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "22-03-2023",
     "Proveedor": "640068"
   },
   {
     "codigoSAP": 505777,
-    "descripcion": "DETERGENTE LIMP.PLACA (1 LT) XP 0S2680",
+    "descripcion": "DETERGENTE LIMPIEZA PLACA 250ML 0S2680",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "22-03-2023",
     "Proveedor": "640068"
@@ -40748,7 +40734,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 505814,
-    "descripcion": "CUBIERTA RECIPIENTE (VMPC?8)",
+    "descripcion": "CUBIERTA RECIPIENTE (VMPC‐8)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "25-04-2023",
     "Proveedor": "640010"
@@ -41630,7 +41616,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 505940,
-    "descripcion": "CORREA  A1194 Li 1224 Ld (VSPH-128)",
+    "descripcion": "CORREA A1194 Li 1224 Ld (VSPH-128)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "21-04-2023",
     "Proveedor": "640058"
@@ -41721,7 +41707,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 505953,
-    "descripcion": "PERFIL SOPORTE REJILLA  (VC-940RF)",
+    "descripcion": "PERFIL SOPORTE REJILLA (VC-940RF)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "21-04-2023",
     "Proveedor": "640042"
@@ -42022,7 +42008,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 505996,
-    "descripcion": "CUBIERTA DE TARJETA MADRE LRB-340NFIW ",
+    "descripcion": "CUBIERTA DE TARJETA MADRE LRB-340NFIW",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "21-04-2023",
     "Proveedor": "640025"
@@ -42491,7 +42477,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 506063,
-    "descripcion": "PLACA INFERIOR  (LAR1,5, LAR2, LAR2MAX)",
+    "descripcion": "PLACA INFERIOR (LAR1,5, LAR2, LAR2MAX)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "21-04-2023",
     "Proveedor": "640062"
@@ -42547,7 +42533,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 506071,
-    "descripcion": "P39474 TERMOSTATO MONTADO  (PRP-004)",
+    "descripcion": "P39474 TERMOSTATO MONTADO (PRP-004)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "21-04-2023",
     "Proveedor": "640052"
@@ -42750,7 +42736,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 506100,
-    "descripcion": "COMPRESOR AE-2425 ZK  KHULTHORN",
+    "descripcion": "COMPRESOR AE-2425 ZK KHULTHORN",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "26-04-2023",
     "Proveedor": "799982307"
@@ -43849,7 +43835,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 506257,
-    "descripcion": "INTERRUPTOR MAGNETICO CPS-500 0,5A ",
+    "descripcion": "INTERRUPTOR MAGNETICO CPS-500 0,5A",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "26-04-2023",
     "Proveedor": "640118"
@@ -43926,7 +43912,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 506268,
-    "descripcion": "MANGUERA DESAGUE BANDEJA CONDENSADOR ",
+    "descripcion": "MANGUERA DESAGUE BANDEJA CONDENSADOR",
     "tipoMaterial": "Insumo",
     "fechaCreacion": "26-04-2023",
     "Proveedor": "Descontinuado"
@@ -44066,14 +44052,14 @@ window.repuestos = [
   },
   {
     "codigoSAP": 506288,
-    "descripcion": "CABLE ELECTRICO 1X1,5MM2 VERDE ",
+    "descripcion": "CABLE ELECTRICO 1X1,5MM2 VERDE",
     "tipoMaterial": "Insumo",
     "fechaCreacion": "26-04-2023",
     "Proveedor": "Descontinuado"
   },
   {
     "codigoSAP": 506289,
-    "descripcion": "CABLE ELECTRICO 1X2,5MM2 VERDE ",
+    "descripcion": "CABLE ELECTRICO 1X2,5MM2 VERDE",
     "tipoMaterial": "Insumo",
     "fechaCreacion": "26-04-2023",
     "Proveedor": "797484709"
@@ -44136,7 +44122,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 506298,
-    "descripcion": "CINTA CORTA HUESO CBT4223/4-116(SJ-295)",
+    "descripcion": "CINTA CORTA HUESO CBT4223/4-116 (SJ-295)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "26-04-2023",
     "Proveedor": "640053"
@@ -44444,7 +44430,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 506342,
-    "descripcion": "CONTACTOR 53A 24VAC CALEFACTOR ABB AF52 ",
+    "descripcion": "CONTACTOR 53A 24VAC CALEFACTOR ABB AF52",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-05-2023",
     "Proveedor": "640077"
@@ -45396,14 +45382,14 @@ window.repuestos = [
   },
   {
     "codigoSAP": 506478,
-    "descripcion": "FUSIBLE 5X20250V 1A 0L3432",
+    "descripcion": "FUSIBLE 5X20 250V 1A 0L3432",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "16-06-2023",
     "Proveedor": "640068"
   },
   {
     "codigoSAP": 506479,
-    "descripcion": "PINTURA SPRAY ROJO ALTA TEMPERATURA ",
+    "descripcion": "PINTURA SPRAY ROJO ALTA TEMPERATURA",
     "tipoMaterial": "Insumo",
     "fechaCreacion": "19-06-2023",
     "Proveedor": "760607290"
@@ -45893,7 +45879,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 506549,
-    "descripcion": "TUBO AGUA ?16X1500 (VHC-4A PRO)",
+    "descripcion": "TUBO AGUA Φ16X1500 (VHC-4A PRO)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-06-2023",
     "Proveedor": "640021"
@@ -46313,217 +46299,217 @@ window.repuestos = [
   },
   {
     "codigoSAP": 506609,
-    "descripcion": "CUBIERTA SUPERIOR (VMPC?8)",
+    "descripcion": "CUBIERTA SUPERIOR (VMPC‐8)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-06-2023",
     "Proveedor": "640010"
   },
   {
     "codigoSAP": 506610,
-    "descripcion": "TABLERO INTERRUPTORES (VMPC?8)",
+    "descripcion": "TABLERO INTERRUPTORES (VMPC‐8)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-06-2023",
     "Proveedor": "640010"
   },
   {
     "codigoSAP": 506611,
-    "descripcion": "TABLERO MEDIO (VMPC?8)",
+    "descripcion": "TABLERO MEDIO (VMPC‐8)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-06-2023",
     "Proveedor": "640010"
   },
   {
     "codigoSAP": 506612,
-    "descripcion": "SOPORTE BOMBA PEQUEÑA (VMPC?8)",
+    "descripcion": "SOPORTE BOMBA PEQUEÑA (VMPC‐8)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-06-2023",
     "Proveedor": "640010"
   },
   {
     "codigoSAP": 506613,
-    "descripcion": "LADO DERECHO CUBIERTA SUPERIOR (VMPC?8)",
+    "descripcion": "LADO DERECHO CUBIERTA SUPERIOR (VMPC‐8)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-06-2023",
     "Proveedor": "640010"
   },
   {
     "codigoSAP": 506614,
-    "descripcion": "COBERTOR IMAN (VMPC?8)",
+    "descripcion": "COBERTOR IMAN (VMPC‐8)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-06-2023",
     "Proveedor": "640010"
   },
   {
     "codigoSAP": 506615,
-    "descripcion": "PROTECCION EJE PLATO (VMPC?8)",
+    "descripcion": "PROTECCION EJE PLATO (VMPC‐8)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-06-2023",
     "Proveedor": "640010"
   },
   {
     "codigoSAP": 506616,
-    "descripcion": "ANILLO DE SELLADO (VMPC?8)",
+    "descripcion": "ANILLO DE SELLADO (VMPC‐8)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-06-2023",
     "Proveedor": "640010"
   },
   {
     "codigoSAP": 506617,
-    "descripcion": "DEPRESOR DEL CALENTADOR (VMPC?8)",
+    "descripcion": "DEPRESOR DEL CALENTADOR (VMPC‐8)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-06-2023",
     "Proveedor": "640010"
   },
   {
     "codigoSAP": 506618,
-    "descripcion": "SOPORTE PROTECTOR DERECHO (VMPC?8)",
+    "descripcion": "SOPORTE PROTECTOR DERECHO (VMPC‐8)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-06-2023",
     "Proveedor": "640010"
   },
   {
     "codigoSAP": 506619,
-    "descripcion": "REGILLA INFERIOR (VMPC?8)",
+    "descripcion": "REGILLA INFERIOR (VMPC‐8)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-06-2023",
     "Proveedor": "640010"
   },
   {
     "codigoSAP": 506620,
-    "descripcion": "ESQUINERO SUJETADOR VIDRIO (VMPC?8)",
+    "descripcion": "ESQUINERO SUJETADOR VIDRIO (VMPC‐8)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-06-2023",
     "Proveedor": "640010"
   },
   {
     "codigoSAP": 506621,
-    "descripcion": "PERILLA PUERTA VIDRIO (VMPC?8)",
+    "descripcion": "PERILLA PUERTA VIDRIO (VMPC‐8)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-06-2023",
     "Proveedor": "640010"
   },
   {
     "codigoSAP": 506622,
-    "descripcion": "ANCLAJE SOPORTE CALEFACTOR (VMPC?8)",
+    "descripcion": "ANCLAJE SOPORTE CALEFACTOR (VMPC‐8)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-06-2023",
     "Proveedor": "640010"
   },
   {
     "codigoSAP": 506623,
-    "descripcion": "CALEFACTOR BASE (VMPC?8)",
+    "descripcion": "CALEFACTOR BASE (VMPC‐8)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-06-2023",
     "Proveedor": "640010"
   },
   {
     "codigoSAP": 506624,
-    "descripcion": "TAPA CUBIERTA CAJA CONEXIONES (VMPC?8)",
+    "descripcion": "TAPA CUBIERTA CAJA CONEXIONES (VMPC‐8)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-06-2023",
     "Proveedor": "640010"
   },
   {
     "codigoSAP": 506625,
-    "descripcion": "CAJA CONEXIONES (VMPC?8)",
+    "descripcion": "CAJA CONEXIONES (VMPC‐8)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-06-2023",
     "Proveedor": "640010"
   },
   {
     "codigoSAP": 506626,
-    "descripcion": "BASE ESTRUCTURA (VMPC?8)",
+    "descripcion": "BASE ESTRUCTURA (VMPC‐8)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-06-2023",
     "Proveedor": "640010"
   },
   {
     "codigoSAP": 506627,
-    "descripcion": "TOPES BASE (VMPC?8)",
+    "descripcion": "TOPES BASE (VMPC‐8)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-06-2023",
     "Proveedor": "640010"
   },
   {
     "codigoSAP": 506628,
-    "descripcion": "SOPORTE CALEFACTOR BASE (VMPC?8)",
+    "descripcion": "SOPORTE CALEFACTOR BASE (VMPC‐8)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-06-2023",
     "Proveedor": "640010"
   },
   {
     "codigoSAP": 506629,
-    "descripcion": "RANURA TRASERA DE ALUMINIO (VMPC?8)",
+    "descripcion": "RANURA TRASERA DE ALUMINIO (VMPC‐8)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-06-2023",
     "Proveedor": "640010"
   },
   {
     "codigoSAP": 506630,
-    "descripcion": "PASADOR PIN (VMPC?8)",
+    "descripcion": "PASADOR PIN (VMPC‐8)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-06-2023",
     "Proveedor": "640010"
   },
   {
     "codigoSAP": 506631,
-    "descripcion": "TUBO LIMPIEZA (VMPC?8)",
+    "descripcion": "TUBO LIMPIEZA (VMPC‐8)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-06-2023",
     "Proveedor": "640010"
   },
   {
     "codigoSAP": 506632,
-    "descripcion": "FUSIBLE (VMPC?8)",
+    "descripcion": "FUSIBLE (VMPC‐8)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-06-2023",
     "Proveedor": "640010"
   },
   {
     "codigoSAP": 506633,
-    "descripcion": "TAPONES CONECTORES (VMPC?8)",
+    "descripcion": "TAPONES CONECTORES (VMPC‐8)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-06-2023",
     "Proveedor": "640010"
   },
   {
     "codigoSAP": 506634,
-    "descripcion": "PERFIL COLUMNA PARTE POSTERIOR (VMPC?8)",
+    "descripcion": "PERFIL COLUMNA PARTE POSTERIOR (VMPC‐8)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-06-2023",
     "Proveedor": "640010"
   },
   {
     "codigoSAP": 506635,
-    "descripcion": "PERFIL COLUMNA PARTE INTERIOR (VMPC?8)",
+    "descripcion": "PERFIL COLUMNA PARTE INTERIOR (VMPC‐8)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-06-2023",
     "Proveedor": "640010"
   },
   {
     "codigoSAP": 506636,
-    "descripcion": "CUBIERTA SUPERIOR TRASERA (VMPC?8)",
+    "descripcion": "CUBIERTA SUPERIOR TRASERA (VMPC‐8)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-06-2023",
     "Proveedor": "640010"
   },
   {
     "codigoSAP": 506637,
-    "descripcion": "SOPORTE AMPOLLETA GRANDE (VMPC?8)",
+    "descripcion": "SOPORTE AMPOLLETA GRANDE (VMPC‐8)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-06-2023",
     "Proveedor": "640010"
   },
   {
     "codigoSAP": 506638,
-    "descripcion": "ENCHUFE CONECTOR (VMPC?8)",
+    "descripcion": "ENCHUFE CONECTOR (VMPC‐8)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-06-2023",
     "Proveedor": "640010"
   },
   {
     "codigoSAP": 506639,
-    "descripcion": "SOPORTE TABLERO MEDIO (VMPC?8)",
+    "descripcion": "SOPORTE TABLERO MEDIO (VMPC‐8)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-06-2023",
     "Proveedor": "640010"
@@ -48175,7 +48161,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 506875,
-    "descripcion": "LUZ PILOTO CALEFACTOR VERDE  (VTS-450)",
+    "descripcion": "LUZ PILOTO CALEFACTOR VERDE (VTS-450)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-06-2023",
     "Proveedor": "640049"
@@ -48462,7 +48448,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 506916,
-    "descripcion": "BURLETE PUERTA 20.1875X19.125 0CK222",
+    "descripcion": "BURLETE PUERTA 20.1875 X19.125 0CK222",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-06-2023",
     "Proveedor": "640068"
@@ -49015,7 +49001,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 506995,
-    "descripcion": "TIMER DDFB-15H 250V ",
+    "descripcion": "TIMER DDFB-15H 250V",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "13-09-2023",
     "Proveedor": "640125"
@@ -49281,7 +49267,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 507033,
-    "descripcion": "FLANGE VASO (NUEVA DESDE MAR-22) ",
+    "descripcion": "FLANGE VASO (NUEVA DESDE MAR-22)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "13-09-2023",
     "Proveedor": "640102"
@@ -50366,7 +50352,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 507188,
-    "descripcion": "RODAMIENTO 6206 (VAM-50)  ",
+    "descripcion": "RODAMIENTO 6206 (VAM-50)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "11-10-2023",
     "Proveedor": "640014"
@@ -50639,7 +50625,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 507227,
-    "descripcion": "RUEDA DE CREMALLERA (VR-15K) ",
+    "descripcion": "RUEDA DE CREMALLERA (VR-15K)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "11-10-2023",
     "Proveedor": "640014"
@@ -51031,7 +51017,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 507283,
-    "descripcion": "MARCO INFERIOR PUERTA  (VERT-235L)",
+    "descripcion": "MARCO INFERIOR PUERTA (VERT-235L)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "11-10-2023",
     "Proveedor": "640002"
@@ -51157,7 +51143,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 507301,
-    "descripcion": "PASADOR PUERTA   (VERT-235L)",
+    "descripcion": "PASADOR PUERTA (VERT-235L)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "11-10-2023",
     "Proveedor": "640002"
@@ -51605,7 +51591,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 507365,
-    "descripcion": "CLIP CABLE  (VERTS-103L)",
+    "descripcion": "CLIP CABLE (VERTS-103L)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "11-10-2023",
     "Proveedor": "640002"
@@ -51633,7 +51619,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 507369,
-    "descripcion": "TARJETA CIRCUITO  (VERTS-103L)",
+    "descripcion": "TARJETA CIRCUITO (VERTS-103L)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "11-10-2023",
     "Proveedor": "640002"
@@ -51962,7 +51948,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 507416,
-    "descripcion": "RUEDA BASE  FIJA (TR-102) ",
+    "descripcion": "RUEDA BASE FIJA (TR-102)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "02-11-2023",
     "Proveedor": "640052"
@@ -53761,7 +53747,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 507673,
-    "descripcion": "COLECTOR DESAGUE 22COMPACT NEWRT 0L1589",
+    "descripcion": "COLECTOR DESAGUE 22 COMPACT NEWRT 0L1589",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "22-05-2024",
     "Proveedor": "640068"
@@ -53894,21 +53880,21 @@ window.repuestos = [
   },
   {
     "codigoSAP": 507692,
-    "descripcion": "PERFORATED NUT",
+    "descripcion": "TUERCA EJE PULVERIZADOR Ø20x4 M5",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "26-06-2024",
     "Proveedor": "640066"
   },
   {
     "codigoSAP": 507693,
-    "descripcion": "JET ROTARY",
+    "descripcion": "COJINETE BRAZO LAVADO",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "26-06-2024",
     "Proveedor": "640066"
   },
   {
     "codigoSAP": 507694,
-    "descripcion": "JET SHAFT TEFLON Ø13/5,5X1mm",
+    "descripcion": "TUERCA PULVERIZADOR TEFLON Ø13 5,5X1MM",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "26-06-2024",
     "Proveedor": "640066"
@@ -54076,14 +54062,14 @@ window.repuestos = [
   },
   {
     "codigoSAP": 507718,
-    "descripcion": "CINTA CORTA HUESO CBT3255/8-120(ST-305)",
+    "descripcion": "CINTA CORTA HUESO CBT3255/8-120 (ST-305)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "01-07-2024",
     "Proveedor": "640053"
   },
   {
     "codigoSAP": 507719,
-    "descripcion": "CINTA CORTA HUESO CBT3255/8-116(SJ-295)",
+    "descripcion": "CINTA CORTA HUESO CBT3255/8-116 (SJ-295)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "01-07-2024",
     "Proveedor": "640053"
@@ -54097,14 +54083,14 @@ window.repuestos = [
   },
   {
     "codigoSAP": 507721,
-    "descripcion": "MANGUERA CAMION 2X18",
+    "descripcion": "MANGUERA CAMION 2 X18",
     "tipoMaterial": "Insumo",
     "fechaCreacion": "01-07-2024",
     "Proveedor": "77549073K"
   },
   {
     "codigoSAP": 507722,
-    "descripcion": "MANGUERA CAMION 2X22",
+    "descripcion": "MANGUERA CAMION 2 X22",
     "tipoMaterial": "Insumo",
     "fechaCreacion": "01-07-2024",
     "Proveedor": "77549073K"
@@ -54328,7 +54314,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 507754,
-    "descripcion": "GUIA 11/2 094257",
+    "descripcion": "GUIA 1 1/2 094257",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-07-2024",
     "Proveedor": "640068"
@@ -54391,7 +54377,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 507763,
-    "descripcion": "BISAGRA SUPERIOR DER/IZQ 1/4X6",
+    "descripcion": "BISAGRA SUPERIOR DER/IZQ 1/4 X6",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-07-2024",
     "Proveedor": "640118"
@@ -54552,7 +54538,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 507786,
-    "descripcion": "ABRAZADERA FE ZN. 13-20  H=9",
+    "descripcion": "ABRAZADERA FE ZN. 13-20 H=9",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-07-2024",
     "Proveedor": "640077"
@@ -54636,7 +54622,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 507798,
-    "descripcion": "AISLACION  3/8 X 3/8 (9X10)",
+    "descripcion": "AISLACION 3/8 X 3/8 (9X10)",
     "tipoMaterial": "Insumo",
     "fechaCreacion": "30-07-2024",
     "Proveedor": "799982307"
@@ -55770,7 +55756,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 507960,
-    "descripcion": "TERMOSTATO HI-LIMIT  110°C LS18025",
+    "descripcion": "TERMOSTATO HI-LIMIT 110°C LS18025",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-10-2024",
     "Proveedor": "640077"
@@ -56323,7 +56309,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 508039,
-    "descripcion": "VALVULA VENTILACION 0CK006 ",
+    "descripcion": "VALVULA VENTILACION 0CK006",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "14-01-2025",
     "Proveedor": "640068"
@@ -56855,42 +56841,42 @@ window.repuestos = [
   },
   {
     "codigoSAP": 508115,
-    "descripcion": "JUNTA BASE BASTIDOR ",
+    "descripcion": "JUNTA BASE BASTIDOR",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508116,
-    "descripcion": "JUNTA TUBO AIREACION ",
+    "descripcion": "JUNTA TUBO AIREACION",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508117,
-    "descripcion": "DIAL GENERADOR PULSOS ",
+    "descripcion": "DIAL GENERADOR PULSOS",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508118,
-    "descripcion": "DIAL GENERADOR PULSOS ",
+    "descripcion": "DIAL GENERADOR PULSOS",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508119,
-    "descripcion": "BURLETE PUERTA 201 ",
+    "descripcion": "BURLETE PUERTA 201",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508120,
-    "descripcion": "BURLETE PUERTA 202 ",
+    "descripcion": "BURLETE PUERTA 202",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
@@ -56911,21 +56897,21 @@ window.repuestos = [
   },
   {
     "codigoSAP": 508123,
-    "descripcion": "TAPON VALVULA CUBA CON JUNTA ",
+    "descripcion": "TAPON VALVULA CUBA CON JUNTA",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508124,
-    "descripcion": "BURLETE PUERTA 61 ",
+    "descripcion": "BURLETE PUERTA 61",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508125,
-    "descripcion": "BURLETE PUERTA 101 ",
+    "descripcion": "BURLETE PUERTA 101",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
@@ -56939,105 +56925,105 @@ window.repuestos = [
   },
   {
     "codigoSAP": 508127,
-    "descripcion": "SELLO EJE MOTOR D15 ",
+    "descripcion": "SELLO EJE MOTOR D15",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508128,
-    "descripcion": "TURBINA ",
+    "descripcion": "TURBINA",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508129,
-    "descripcion": "TURBINA ",
+    "descripcion": "TURBINA",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508130,
-    "descripcion": "VALVULA CONTROL CLIMA CPL ",
+    "descripcion": "VALVULA CONTROL CLIMA CPL",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508131,
-    "descripcion": "GOZNE RETENCION ",
+    "descripcion": "GOZNE RETENCION",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508132,
-    "descripcion": "GOZNE RETENCION ",
+    "descripcion": "GOZNE RETENCION",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508133,
-    "descripcion": "CERRADURA PUERTA CPL ",
+    "descripcion": "CERRADURA PUERTA CPL",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508134,
-    "descripcion": "MANIJA PUERTA ",
+    "descripcion": "MANIJA PUERTA",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508135,
-    "descripcion": "MANIJA PUERTA ",
+    "descripcion": "MANIJA PUERTA",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508136,
-    "descripcion": "MANIJA PUERTA ",
+    "descripcion": "MANIJA PUERTA",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508137,
-    "descripcion": "MANIJA PUERTA ",
+    "descripcion": "MANIJA PUERTA",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508138,
-    "descripcion": "CERRADURA PUERTA ",
+    "descripcion": "CERRADURA PUERTA",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508139,
-    "descripcion": "CRISTAL INTERIOR CPL ",
+    "descripcion": "CRISTAL INTERIOR CPL",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508140,
-    "descripcion": "CRISTAL INTERIOR CPL ",
+    "descripcion": "CRISTAL INTERIOR CPL",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508141,
-    "descripcion": "CRISTAL INTERIOR CPL ",
+    "descripcion": "CRISTAL INTERIOR CPL",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
@@ -57058,70 +57044,70 @@ window.repuestos = [
   },
   {
     "codigoSAP": 508144,
-    "descripcion": "CRISTAL INTERIOR CPL ",
+    "descripcion": "CRISTAL INTERIOR CPL",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508145,
-    "descripcion": "CRISTAL INTERIOR CPL ",
+    "descripcion": "CRISTAL INTERIOR CPL",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508146,
-    "descripcion": "CRISTAL INTERIOR CPL ",
+    "descripcion": "CRISTAL INTERIOR CPL",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508147,
-    "descripcion": "JUNTA TAPA CUBA ",
+    "descripcion": "JUNTA TAPA CUBA",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508148,
-    "descripcion": "JUNTA TAPA CUBA ",
+    "descripcion": "JUNTA TAPA CUBA",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508149,
-    "descripcion": "BANDEJA RECOGE GOTAS ",
+    "descripcion": "BANDEJA RECOGE GOTAS",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508150,
-    "descripcion": "JUNTA CARRO TRANSPORTE ",
+    "descripcion": "JUNTA CARRO TRANSPORTE",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508151,
-    "descripcion": "JUNTA CARRO TRANSPORTE ",
+    "descripcion": "JUNTA CARRO TRANSPORTE",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508152,
-    "descripcion": "SENSOR PRESION P1 ",
+    "descripcion": "SENSOR PRESION P1",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508153,
-    "descripcion": "RELE ESTADO SOLIDO ",
+    "descripcion": "RELE ESTADO SOLIDO",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
@@ -57156,14 +57142,14 @@ window.repuestos = [
   },
   {
     "codigoSAP": 508158,
-    "descripcion": "TERMOSTATO SEGURIDAD CALENTADOR ",
+    "descripcion": "TERMOSTATO SEGURIDAD CALENTADOR",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508159,
-    "descripcion": "TERMOSTATO SEGURIDAD 130° ",
+    "descripcion": "TERMOSTATO SEGURIDAD 130°",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
@@ -57177,238 +57163,238 @@ window.repuestos = [
   },
   {
     "codigoSAP": 508161,
-    "descripcion": "MICROINTERRUPTOR ",
+    "descripcion": "MICROINTERRUPTOR",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508162,
-    "descripcion": "FILTRO ENTRADA AIRE ",
+    "descripcion": "FILTRO ENTRADA AIRE",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508163,
-    "descripcion": "FILTRO ENTRADA AIRE ",
+    "descripcion": "FILTRO ENTRADA AIRE",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508164,
-    "descripcion": "RELE ESTADO SOLIDO ",
+    "descripcion": "RELE ESTADO SOLIDO",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508165,
-    "descripcion": "RELE ESTADO SOLIDO ",
+    "descripcion": "RELE ESTADO SOLIDO",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508166,
-    "descripcion": "MODULO I/O ",
+    "descripcion": "MODULO I/O",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508167,
-    "descripcion": "COOLER ",
+    "descripcion": "COOLER",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508168,
-    "descripcion": "COOLER 11938MB ",
+    "descripcion": "COOLER 11938MB",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508169,
-    "descripcion": "GENERADOR PULSOS ",
+    "descripcion": "GENERADOR PULSOS",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508170,
-    "descripcion": "TOMA USB CON CABLE ",
+    "descripcion": "TOMA USB CON CABLE",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508171,
-    "descripcion": "SENSOR TEMPERATURA ESTB PT1000 ",
+    "descripcion": "SENSOR TEMPERATURA ESTB PT1000",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508172,
-    "descripcion": "SENSOR TEMPERATURA ESTB 240MM ",
+    "descripcion": "SENSOR TEMPERATURA ESTB 240MM",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508173,
-    "descripcion": "SENSOR TEMPERATURA ESTB 140MM ",
+    "descripcion": "SENSOR TEMPERATURA ESTB 140MM",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508174,
-    "descripcion": "SENSOR TEMPERATURA ESTB 100MM  ",
+    "descripcion": "SENSOR TEMPERATURA ESTB 100MM",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508175,
-    "descripcion": "TAPA VALVULA CONTROL CLIMA ",
+    "descripcion": "TAPA VALVULA CONTROL CLIMA",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508176,
-    "descripcion": "TERMOCUPLA B5 GEN. VAPOR ",
+    "descripcion": "TERMOCUPLA B5 GEN. VAPOR",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508177,
-    "descripcion": "TERMOCUPLA B5 GEN. VAPOR ",
+    "descripcion": "TERMOCUPLA B5 GEN. VAPOR",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508178,
-    "descripcion": "TERMOCUPLA B5 GEN. VAPOR ",
+    "descripcion": "TERMOCUPLA B5 GEN. VAPOR",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508179,
-    "descripcion": "COOLER ",
+    "descripcion": "COOLER",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508180,
-    "descripcion": "CONTACTO PUERTA ",
+    "descripcion": "CONTACTO PUERTA",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508181,
-    "descripcion": "CONTACTOR K3-10ND10 190R T B01 AZ ",
+    "descripcion": "CONTACTOR K3-10ND10 190R T B01 AZ",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508182,
-    "descripcion": "CONTACTOR K3-10NBV10 190R T B01 AZ ",
+    "descripcion": "CONTACTOR K3-10NBV10 190R T B01 AZ",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508183,
-    "descripcion": "CONTACTOR K3-40B00 190R T AZ ",
+    "descripcion": "CONTACTOR K3-40B00 190R T AZ",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508184,
-    "descripcion": "CONTACTOR B&J K3-74B00 190R T AZ ",
+    "descripcion": "CONTACTOR B&J K3-74B00 190R T AZ",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508185,
-    "descripcion": "CONTACTO MAGNETICO ",
+    "descripcion": "CONTACTO MAGNETICO",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508186,
-    "descripcion": "CABLE CPU-TFT ",
+    "descripcion": "CABLE CPU-TFT",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508187,
-    "descripcion": "HI-LIMIT ESTL ",
+    "descripcion": "HI-LIMIT ESTL",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508188,
-    "descripcion": "TERMOSTATO SEGURIDAD BILIMITE ",
+    "descripcion": "TERMOSTATO SEGURIDAD BILIMITE",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508189,
-    "descripcion": "TERMOSTATO SEGURIDAD BILIMITE ",
+    "descripcion": "TERMOSTATO SEGURIDAD BILIMITE",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508190,
-    "descripcion": "TERMOSTATO SEGURIDAD BILIMITE ",
+    "descripcion": "TERMOSTATO SEGURIDAD BILIMITE",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508191,
-    "descripcion": "FUENTE ALIMENTACION ",
+    "descripcion": "FUENTE ALIMENTACION",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508192,
-    "descripcion": "FUENTE ALIMENTACION ",
+    "descripcion": "FUENTE ALIMENTACION",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508193,
-    "descripcion": "TERMOCUPLA B5 GEN. VAPOR ",
+    "descripcion": "TERMOCUPLA B5 GEN. VAPOR",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508194,
-    "descripcion": "TERMOCUPLA B5 GEN. VAPOR ",
+    "descripcion": "TERMOCUPLA B5 GEN. VAPOR",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
@@ -57422,49 +57408,49 @@ window.repuestos = [
   },
   {
     "codigoSAP": 508196,
-    "descripcion": "TERMOPAR HUMEDAD *B4* ",
+    "descripcion": "TERMOPAR HUMEDAD *B4*",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508197,
-    "descripcion": "SENSOR PRESION P1 ",
+    "descripcion": "SENSOR PRESION P1",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508198,
-    "descripcion": "TERMOCUPLA INTERIOR CABINA B1 ",
+    "descripcion": "TERMOCUPLA INTERIOR CABINA B1",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508199,
-    "descripcion": "COOLER ",
+    "descripcion": "COOLER",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508200,
-    "descripcion": "SONDA NUCLEO ",
+    "descripcion": "SONDA NUCLEO",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508201,
-    "descripcion": "SONDA NUCLEO ",
+    "descripcion": "SONDA NUCLEO",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508202,
-    "descripcion": "SONDA NUCLEO ",
+    "descripcion": "SONDA NUCLEO",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
@@ -57478,77 +57464,77 @@ window.repuestos = [
   },
   {
     "codigoSAP": 508204,
-    "descripcion": "TERMOCUPLA CUBA ",
+    "descripcion": "TERMOCUPLA CUBA",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508205,
-    "descripcion": "TERMOCUPLA CUBA ",
+    "descripcion": "TERMOCUPLA CUBA",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508206,
-    "descripcion": "TERMOCUPLA INTERIOR CABINA B9 ",
+    "descripcion": "TERMOCUPLA INTERIOR CABINA B9",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508207,
-    "descripcion": "TERMOCUPLA INTERIOR CABINA B9 ",
+    "descripcion": "TERMOCUPLA INTERIOR CABINA B9",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508208,
-    "descripcion": "SONDA NUCLEO CUBA DERECHA ",
+    "descripcion": "SONDA NUCLEO CUBA DERECHA",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508209,
-    "descripcion": "SONDA NUCLEO ",
+    "descripcion": "SONDA NUCLEO",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508210,
-    "descripcion": "ALTAVOZ ",
+    "descripcion": "ALTAVOZ",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508211,
-    "descripcion": "CONTACTOR K3-18NBV10 190R T B01 AZ ",
+    "descripcion": "CONTACTOR K3-18NBV10 190R T B01 AZ",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508212,
-    "descripcion": "GENERADOR PULSOS ",
+    "descripcion": "GENERADOR PULSOS",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508213,
-    "descripcion": "ALTAVOZ ",
+    "descripcion": "ALTAVOZ",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508214,
-    "descripcion": "CONTACTO PUERTA ",
+    "descripcion": "CONTACTO PUERTA",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
@@ -57562,126 +57548,126 @@ window.repuestos = [
   },
   {
     "codigoSAP": 508216,
-    "descripcion": "CONTROL PCB (SIN TARJETA SD) ",
+    "descripcion": "CONTROL PCB (SIN TARJETA SD)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508217,
-    "descripcion": "PCB BOMBA LIMPIEZA ",
+    "descripcion": "PCB BOMBA LIMPIEZA",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508218,
-    "descripcion": "CONTROL MOTOR TURBINA ",
+    "descripcion": "CONTROL MOTOR TURBINA",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508219,
-    "descripcion": "CONTROL MOTOR TURBINA ",
+    "descripcion": "CONTROL MOTOR TURBINA",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508220,
-    "descripcion": "CONTROL MOTOR TURBINA ",
+    "descripcion": "CONTROL MOTOR TURBINA",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508221,
-    "descripcion": "MODULO I/O ",
+    "descripcion": "MODULO I/O",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508222,
-    "descripcion": "PLACA PRINCIPAL SIN EEPROM (PANEL) ",
+    "descripcion": "PLACA PRINCIPAL SIN EEPROM (PANEL)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508223,
-    "descripcion": "MEMORIA EXTERNA EEPROM ",
+    "descripcion": "MEMORIA EXTERNA EEPROM",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508224,
-    "descripcion": "DISPLAY TFT ",
+    "descripcion": "DISPLAY TFT",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508225,
-    "descripcion": "PCB BOMBA LIMPIEZA ",
+    "descripcion": "PCB BOMBA LIMPIEZA",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508226,
-    "descripcion": "FILTRO ANTIPARASITARIO ",
+    "descripcion": "FILTRO ANTIPARASITARIO",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508227,
-    "descripcion": "FUENTE ALIMENTACION ",
+    "descripcion": "FUENTE ALIMENTACION",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508228,
-    "descripcion": "SENSOR ON/OFF ",
+    "descripcion": "SENSOR ON/OFF",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508229,
-    "descripcion": "DISPLAY ",
+    "descripcion": "DISPLAY",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508230,
-    "descripcion": "JUNTA RESISTENCIA GEN. VAPOR ",
+    "descripcion": "JUNTA RESISTENCIA GEN. VAPOR",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508231,
-    "descripcion": "RESISTENCIA GEN. VAPOR CON JUNTA ",
+    "descripcion": "RESISTENCIA GEN. VAPOR CON JUNTA",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508232,
-    "descripcion": "JUNTA BOMBA SC ",
+    "descripcion": "JUNTA BOMBA SC",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508233,
-    "descripcion": "MANGUERA VACIADO GEN. VAPOR ",
+    "descripcion": "MANGUERA VACIADO GEN. VAPOR",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
@@ -57723,14 +57709,14 @@ window.repuestos = [
   },
   {
     "codigoSAP": 508239,
-    "descripcion": "RESISTENCIA GEN. VAPOR CON JUNTA ",
+    "descripcion": "RESISTENCIA GEN. VAPOR CON JUNTA",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508240,
-    "descripcion": "RESISTENCIA GEN. VAPOR CON JUNTA ",
+    "descripcion": "RESISTENCIA GEN. VAPOR CON JUNTA",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
@@ -57779,49 +57765,49 @@ window.repuestos = [
   },
   {
     "codigoSAP": 508247,
-    "descripcion": "JUNTA RESISTENCIA GEN. VAPOR ",
+    "descripcion": "JUNTA RESISTENCIA GEN. VAPOR",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508248,
-    "descripcion": "JUNTA RESISTENCIA AIRE CALIENTE ",
+    "descripcion": "JUNTA RESISTENCIA AIRE CALIENTE",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508249,
-    "descripcion": "JUNTA RESISTENCIA AIRE CALIENTE ",
+    "descripcion": "JUNTA RESISTENCIA AIRE CALIENTE",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508250,
-    "descripcion": "JUNTA RESISTENCIA AIRE CALIENTE ",
+    "descripcion": "JUNTA RESISTENCIA AIRE CALIENTE",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508251,
-    "descripcion": "JUNTA RESISTENCIA AIRE CALIENTE ",
+    "descripcion": "JUNTA RESISTENCIA AIRE CALIENTE",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508252,
-    "descripcion": "CLIP BLOQUEO ",
+    "descripcion": "CLIP BLOQUEO",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508253,
-    "descripcion": "INYECTOR ROCIADO ",
+    "descripcion": "INYECTOR ROCIADO",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
@@ -57842,7 +57828,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 508256,
-    "descripcion": "BLOQUE VALVULA TRIPLE CON CAUDALIMETRO ",
+    "descripcion": "BLOQUE VALVULA TRIPLE CON CAUDALIMETRO",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
@@ -57856,42 +57842,42 @@ window.repuestos = [
   },
   {
     "codigoSAP": 508258,
-    "descripcion": "ELECTROVALVULA TRIPLE CON CAUDALIMETRO ",
+    "descripcion": "ELECTROVALVULA TRIPLE CON CAUDALIMETRO",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508259,
-    "descripcion": "ELECTROVALVULA TRIPLE CON CAUDALIMETRO ",
+    "descripcion": "ELECTROVALVULA TRIPLE CON CAUDALIMETRO",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508260,
-    "descripcion": "MANGUERA HUMIDIFICACION ",
+    "descripcion": "MANGUERA HUMIDIFICACION",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508261,
-    "descripcion": "MANGUERA HUMIDIFICACION ",
+    "descripcion": "MANGUERA HUMIDIFICACION",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508262,
-    "descripcion": "MANGUERA ALIMENTACION HUMEDECER ",
+    "descripcion": "MANGUERA ALIMENTACION HUMEDECER",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508263,
-    "descripcion": "MANGUERA AGUA ROLLO DUCHA ",
+    "descripcion": "MANGUERA AGUA ROLLO DUCHA",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
@@ -57905,63 +57891,63 @@ window.repuestos = [
   },
   {
     "codigoSAP": 508265,
-    "descripcion": "JUNTA TAPA INSPECCION B2 ",
+    "descripcion": "JUNTA TAPA INSPECCION B2",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508266,
-    "descripcion": "MANGUERA SILICONA TUBO VENTILACION ",
+    "descripcion": "MANGUERA SILICONA TUBO VENTILACION",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508267,
-    "descripcion": "MANGUERA SILICONA TUBO VENTILACION ",
+    "descripcion": "MANGUERA SILICONA TUBO VENTILACION",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508268,
-    "descripcion": "PRESOSTATO 20 MBAR ",
+    "descripcion": "PRESOSTATO 20 MBAR",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508269,
-    "descripcion": "PRESOSTATO 350 MBAR ",
+    "descripcion": "PRESOSTATO 350 MBAR",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508270,
-    "descripcion": "CAJON CARE ",
+    "descripcion": "CAJON CARE",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508271,
-    "descripcion": "BOMBA DESAGUE CAJA LIMPIEZA ",
+    "descripcion": "BOMBA DESAGUE CAJA LIMPIEZA",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508272,
-    "descripcion": "BOMBA RECIRCULACION CLEANJET ",
+    "descripcion": "BOMBA RECIRCULACION CLEANJET",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508273,
-    "descripcion": "BOMBA VACIADO GEN. VAPOR ",
+    "descripcion": "BOMBA VACIADO GEN. VAPOR",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
@@ -57975,42 +57961,42 @@ window.repuestos = [
   },
   {
     "codigoSAP": 508275,
-    "descripcion": "CAJON LIMPIEZA 2,5L ",
+    "descripcion": "CAJON LIMPIEZA 2,5L",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508276,
-    "descripcion": "DESCARGA EMERGEN. REBALSE CAJA LIMPIEZA ",
+    "descripcion": "DESCARGA EMERGEN. REBALSE CAJA LIMPIEZA",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508277,
-    "descripcion": "JUNTA DN60 CAJA LIMPIEZA ",
+    "descripcion": "JUNTA DN60 CAJA LIMPIEZA",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508278,
-    "descripcion": "CAJA LIMPIEZA 2,2L ",
+    "descripcion": "CAJA LIMPIEZA 2,2L",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508279,
-    "descripcion": "TAMIZ DESAGUE ",
+    "descripcion": "TAMIZ DESAGUE",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508280,
-    "descripcion": "MANGUERA CARE ",
+    "descripcion": "MANGUERA CARE",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
@@ -58045,28 +58031,28 @@ window.repuestos = [
   },
   {
     "codigoSAP": 508285,
-    "descripcion": "MANGUERA DRENAJE RECOGE GOTAS ",
+    "descripcion": "MANGUERA DRENAJE RECOGE GOTAS",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508286,
-    "descripcion": "JUNTA MOTOR SOPLADOR ",
+    "descripcion": "JUNTA MOTOR SOPLADOR",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508287,
-    "descripcion": "KIT SOPLADOR GAS/VALVULA GAS, VAPOR ",
+    "descripcion": "KIT SOPLADOR GAS/VALVULA GAS, VAPOR",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508288,
-    "descripcion": "MODULO ENCENDIDO GAS ",
+    "descripcion": "MODULO ENCENDIDO GAS",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
@@ -58094,7 +58080,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 508292,
-    "descripcion": "KIT SOPLADOR GAS/VALVULA GAS VAPOR ",
+    "descripcion": "KIT SOPLADOR GAS/VALVULA GAS VAPOR",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
@@ -58108,35 +58094,35 @@ window.repuestos = [
   },
   {
     "codigoSAP": 508294,
-    "descripcion": "ABRAZADERA EN V 70MM DERECHA ",
+    "descripcion": "ABRAZADERA EN V 70MM DERECHA",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508295,
-    "descripcion": "ABRAZADERA EN V 50MM DERECHA ",
+    "descripcion": "ABRAZADERA EN V 50MM DERECHA",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508296,
-    "descripcion": "JUNTA ELECTRODO AIRE CALIENTE ",
+    "descripcion": "JUNTA ELECTRODO AIRE CALIENTE",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508297,
-    "descripcion": "JUNTA INTERCAMBIADOR CALOR, INFERIOR ",
+    "descripcion": "JUNTA INTERCAMBIADOR CALOR, INFERIOR",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508298,
-    "descripcion": "CODO FIJACION BOMBA DESAGUE GEN. VAPOR ",
+    "descripcion": "CODO FIJACION BOMBA DESAGUE GEN. VAPOR",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
@@ -58150,49 +58136,49 @@ window.repuestos = [
   },
   {
     "codigoSAP": 508300,
-    "descripcion": "KIT ADAPTACION CALENTADOR 2287W 230V ",
+    "descripcion": "KIT ADAPTACION CALENTADOR 2287W 230V",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508301,
-    "descripcion": "KIT ESPACIADORES CRISTAL INTERIOR ",
+    "descripcion": "KIT ESPACIADORES CRISTAL INTERIOR",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508302,
-    "descripcion": "DISPLAY TOUCH TFT ",
+    "descripcion": "DISPLAY TOUCH TFT",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508303,
-    "descripcion": "CAMARA PRE-LLENADO GENERADOR VAPOR ",
+    "descripcion": "CAMARA PRE-LLENADO GENERADOR VAPOR",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508304,
-    "descripcion": "CAMARA PRE-LLENADO GENERADOR VAPOR ",
+    "descripcion": "CAMARA PRE-LLENADO GENERADOR VAPOR",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508305,
-    "descripcion": "GENERADOR VAPOR ",
+    "descripcion": "GENERADOR VAPOR",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508306,
-    "descripcion": "GENERADOR VAPOR ",
+    "descripcion": "GENERADOR VAPOR",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
@@ -58206,63 +58192,63 @@ window.repuestos = [
   },
   {
     "codigoSAP": 508308,
-    "descripcion": "RESISTENCIA AIRE CALIENTE CON JUNTA ",
+    "descripcion": "RESISTENCIA AIRE CALIENTE CON JUNTA",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508309,
-    "descripcion": "RESISTENCIA AIRE CALIENTE CON JUNTA ",
+    "descripcion": "RESISTENCIA AIRE CALIENTE CON JUNTA",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508310,
-    "descripcion": "RESISTENCIA AIRE CALIENTE CON JUNTA ",
+    "descripcion": "RESISTENCIA AIRE CALIENTE CON JUNTA",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508311,
-    "descripcion": "MOTOR TURBINA ",
+    "descripcion": "MOTOR TURBINA",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508312,
-    "descripcion": "MOTOR TURBINA INFERIOR ",
+    "descripcion": "MOTOR TURBINA INFERIOR",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508313,
-    "descripcion": "BARRA LED ",
+    "descripcion": "BARRA LED",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508314,
-    "descripcion": "BARRA LED ",
+    "descripcion": "BARRA LED",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508315,
-    "descripcion": "BARRA LED ",
+    "descripcion": "BARRA LED",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508316,
-    "descripcion": "RESISTENCIA AIRE CALIENTE CON JUNTA ",
+    "descripcion": "RESISTENCIA AIRE CALIENTE CON JUNTA",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
@@ -58276,70 +58262,70 @@ window.repuestos = [
   },
   {
     "codigoSAP": 508318,
-    "descripcion": "VALVULA BOLA CONTROL PRESION ",
+    "descripcion": "VALVULA BOLA CONTROL PRESION",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508319,
-    "descripcion": "VALVULA BOLA CONTROL PRESION ",
+    "descripcion": "VALVULA BOLA CONTROL PRESION",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508320,
-    "descripcion": "VALVULA GAS LK1 ",
+    "descripcion": "VALVULA GAS LK1",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508321,
-    "descripcion": "VALVULA GAS LK2 ",
+    "descripcion": "VALVULA GAS LK2",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508322,
-    "descripcion": "PLACA I/O A10 (TI_2126) ",
+    "descripcion": "PLACA I/O A10 (TI_2126)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508323,
-    "descripcion": "SENSOR PRESION CON CABLE ",
+    "descripcion": "SENSOR PRESION CON CABLE",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508324,
-    "descripcion": "ELECTRODO ENCENDIDO AIRE CAL. 200MM ",
+    "descripcion": "ELECTRODO ENCENDIDO AIRE CAL. 200MM",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508325,
-    "descripcion": "ELECTRODO ENCENDIDO AIRE CAL. 350MM ",
+    "descripcion": "ELECTRODO ENCENDIDO AIRE CAL. 350MM",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508326,
-    "descripcion": "ELECTRODO ENCENDIDO AIRE CAL. 960MM ",
+    "descripcion": "ELECTRODO ENCENDIDO AIRE CAL. 960MM",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
   },
   {
     "codigoSAP": 508327,
-    "descripcion": "ELECTRODO TIERRA AIRE CALIENTE ",
+    "descripcion": "ELECTRODO TIERRA AIRE CALIENTE",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "12-03-2025",
     "Proveedor": "640188"
@@ -58549,7 +58535,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 508357,
-    "descripcion": "\"CONTACTOR K3-10NA00-40 230V 50HZ 0C7622\t\"",
+    "descripcion": "CONTACTOR K3-10NA00-40 230V 50HZ 0C7622",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "21-03-2025",
     "Proveedor": "640068"
@@ -58962,7 +58948,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 508416,
-    "descripcion": "PORTALAMPARA COMPLETO ",
+    "descripcion": "PORTALAMPARA COMPLETO",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-04-2025",
     "Proveedor": "640133"
@@ -59081,7 +59067,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 508433,
-    "descripcion": "CAPACITOR 6,3MF ",
+    "descripcion": "CAPACITOR 6,3MF",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-04-2025",
     "Proveedor": "640133"
@@ -59116,7 +59102,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 508438,
-    "descripcion": "PLACA ALIMENTACION PANTALL TACTIL  4,3''",
+    "descripcion": "PLACA ALIMENTACION PANTALL TACTIL 4,3''",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-04-2025",
     "Proveedor": "640133"
@@ -59277,7 +59263,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 508461,
-    "descripcion": "VENTURI QUEMADOR 60MM 6000W 0C0125 ",
+    "descripcion": "VENTURI QUEMADOR 60MM 6000W 0C0125",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-05-2025",
     "Proveedor": "640068"
@@ -59655,7 +59641,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 508515,
-    "descripcion": "VALVULA DRENAJE AGUA 1 0CA490",
+    "descripcion": "VALVULA DRENAJE AGUA 1 0CA490",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "24-06-2025",
     "Proveedor": "640068"
@@ -59753,7 +59739,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 508529,
-    "descripcion": "CONTROL TEMPERATURA CUBA  0VT761",
+    "descripcion": "CONTROL TEMPERATURA CUBA 0VT761",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "30-06-2025",
     "Proveedor": "640068"
@@ -60411,7 +60397,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 508623,
-    "descripcion": "RELE   ",
+    "descripcion": "RELE",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "26-05-2025",
     "Proveedor": "640077"
@@ -60733,7 +60719,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 508669,
-    "descripcion": "0W1NBL MOTOR COMPLETO 55012390 ",
+    "descripcion": "0W1NBL MOTOR COMPLETO 55012390",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "06-08-2025",
     "Proveedor": "640229"
@@ -61412,7 +61398,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 508766,
-    "descripcion": "KIT RUEDA C/FRENO Ø125MM (2 UNIDADES) ",
+    "descripcion": "KIT RUEDA C/FRENO Ø125MM (2 UNIDADES)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "07-07-2025",
     "Proveedor": "640188"
@@ -61454,7 +61440,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 508772,
-    "descripcion": "KIT MANGUERA VAPOR  Ø40X50MM",
+    "descripcion": "KIT MANGUERA VAPOR Ø40X50MM",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "07-07-2025",
     "Proveedor": "640188"
@@ -62196,7 +62182,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 508878,
-    "descripcion": "RESISTENCIA MANGUERA DRENAJE 150°C 600V ",
+    "descripcion": "RESISTENCIA MANGUERA DRENAJE 150°C 600V",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "03-11-2025",
     "Proveedor": "640047"
@@ -62434,7 +62420,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 508912,
-    "descripcion": "CUBIERTA LAT PORTA FLEJE  (VP LINEA C)",
+    "descripcion": "CUBIERTA LAT PORTA FLEJE (VP LINEA C)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "03-12-2025",
     "Proveedor": "640181"
@@ -62553,7 +62539,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 508929,
-    "descripcion": "KIT CONVERSION A GN (SSH60W?1FD)",
+    "descripcion": "KIT CONVERSION A GN (SSH60W‐1FD)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "17-12-2025",
     "Proveedor": "640186"
@@ -62602,7 +62588,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 508936,
-    "descripcion": "TUBO SONDA 0VT565 ",
+    "descripcion": "TUBO SONDA 0VT565",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "26-12-2025",
     "Proveedor": "640068"
@@ -64002,7 +63988,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 509136,
-    "descripcion": "CASQUILLO PALA  IQ6",
+    "descripcion": "CASQUILLO PALA IQ6",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "08-01-2026",
     "Proveedor": "640261"
@@ -64317,7 +64303,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 509181,
-    "descripcion": "CINTA CORTA HUESO 0CBT4225/8-65(SJ-295)",
+    "descripcion": "CINTA CORTA HUESO 0CBT4225/8-65 (SJ-295)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-01-2026",
     "Proveedor": "640053"
@@ -65822,7 +65808,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 509396,
-    "descripcion": "ELECTRODO DE NIVEL  AGUA, RELLENO, 90 MM",
+    "descripcion": "ELECTRODO DE NIVEL AGUA, RELLENO, 90 MM",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "22-06-2026",
     "Proveedor": "640188"
@@ -65850,7 +65836,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 509400,
-    "descripcion": "TENSOR CON RESORTE  0L2797",
+    "descripcion": "TENSOR CON RESORTE 0L2797",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "22-06-2026",
     "Proveedor": "640068"
@@ -66522,7 +66508,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 509496,
-    "descripcion": "MANGUERA I=12MM E=19,5MM  L=1MT 048531",
+    "descripcion": "MANGUERA I=12MM E=19,5MM L=1MT 048531",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "25-08-2026",
     "Proveedor": "640068"
@@ -69095,5 +69081,390 @@ window.repuestos = [
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "09-12-2026",
     "Proveedor": "640133"
+  },
+  {
+    "codigoSAP": 509864,
+    "descripcion": "INTERRUPTOR ON-OFF GLD11-25A (V-LM650V)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "11-12-2026",
+    "Proveedor": "642613"
+  },
+  {
+    "codigoSAP": 509865,
+    "descripcion": "INTERRUPTOR SOBRECARGA 5A (V-LM650V)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "11-12-2026",
+    "Proveedor": "642613"
+  },
+  {
+    "codigoSAP": 509866,
+    "descripcion": "INTERRUPTOR LIMITE XY-155-1C25(V-LM520V)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "11-12-2026",
+    "Proveedor": "642613"
+  },
+  {
+    "codigoSAP": 509867,
+    "descripcion": "EJE LARGO POSICIONAMIENTO ROD (V-LM520V)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "11-12-2026",
+    "Proveedor": "642613"
+  },
+  {
+    "codigoSAP": 509868,
+    "descripcion": "MICROINTERRUPTOR XZ-15GW22-B (V-LM520V)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "11-12-2026",
+    "Proveedor": "642613"
+  },
+  {
+    "codigoSAP": 509869,
+    "descripcion": "MANGUITO DERECHO RODILLO (V-LM520V)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "11-12-2026",
+    "Proveedor": "642613"
+  },
+  {
+    "codigoSAP": 509870,
+    "descripcion": "MANGUITO IZQUIERDO RODILLO (V-LM520V)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "11-12-2026",
+    "Proveedor": "642613"
+  },
+  {
+    "codigoSAP": 509871,
+    "descripcion": "MANGO GOMA RODILLO SL300 (V-LM520V)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "11-12-2026",
+    "Proveedor": "642613"
+  },
+  {
+    "codigoSAP": 509872,
+    "descripcion": "CORREA MULTICUÑA Z10 (V-OV350)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "11-12-2026",
+    "Proveedor": "642613"
+  },
+  {
+    "codigoSAP": 509873,
+    "descripcion": "INTERRUPTOR LIMITE 15A (V-OV350)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "11-12-2026",
+    "Proveedor": "642613"
+  },
+  {
+    "codigoSAP": 509874,
+    "descripcion": "INTERRUPTOR ROJO (V-OV350)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "11-12-2026",
+    "Proveedor": "642613"
+  },
+  {
+    "codigoSAP": 509875,
+    "descripcion": "TAPA PERILLA ALEACION ALUMINIO (V-OV350)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "11-12-2026",
+    "Proveedor": "642613"
+  },
+  {
+    "codigoSAP": 509876,
+    "descripcion": "INTERRUPTOR VERDE (V-OV350)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "11-12-2026",
+    "Proveedor": "642613"
+  },
+  {
+    "codigoSAP": 509877,
+    "descripcion": "INTERRUPTOR AMARILLO (V-OV350)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "11-12-2026",
+    "Proveedor": "642613"
+  },
+  {
+    "codigoSAP": 509878,
+    "descripcion": "INTERRUPTOR EMERGENCIA 22 MM (V-OV350)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "11-12-2026",
+    "Proveedor": "642613"
+  },
+  {
+    "codigoSAP": 509879,
+    "descripcion": "TARJETA ELECTRONICA 673611Q09 0L3720",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "11-12-2026",
+    "Proveedor": "640068"
+  },
+  {
+    "codigoSAP": 509880,
+    "descripcion": "VIDRIO INTERIOR PUERTA APERTURA DERECHA",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "11-12-2026",
+    "Proveedor": "640133"
+  },
+  {
+    "codigoSAP": 509881,
+    "descripcion": "BOQUILLA ENJUAGUE PP30GF-1603 (VLBM-52)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "11-12-2026",
+    "Proveedor": "640066"
+  },
+  {
+    "codigoSAP": 509882,
+    "descripcion": "TARJETA TECLADO OKIDA (BYM-052X/102X)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "16-12-2026",
+    "Proveedor": "640066"
+  },
+  {
+    "codigoSAP": 509883,
+    "descripcion": "TARJETA CONTROL OKIDA (BYM-052X/102X)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "16-12-2026",
+    "Proveedor": "640066"
+  },
+  {
+    "codigoSAP": 509884,
+    "descripcion": "CABLE DATOS TARJETA CONTROL",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "16-12-2026",
+    "Proveedor": "640066"
+  },
+  {
+    "codigoSAP": 509885,
+    "descripcion": "BOMBA LAVADO 0,7kW 230V 50Hz ABIERTA/B",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "16-12-2026",
+    "Proveedor": "640066"
+  },
+  {
+    "codigoSAP": 509886,
+    "descripcion": "CALDERA COMPLETA 8100W 230V (BYM102X)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "16-12-2026",
+    "Proveedor": "640066"
+  },
+  {
+    "codigoSAP": 509887,
+    "descripcion": "SONDA CALDERA NTC CABLE GRIS 30CM OKIDA",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "16-12-2026",
+    "Proveedor": "640066"
+  },
+  {
+    "codigoSAP": 509888,
+    "descripcion": "SONDA DEPOSITO NTC CABLE NEGRO 30CM OKID",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "16-12-2026",
+    "Proveedor": "640066"
+  },
+  {
+    "codigoSAP": 509889,
+    "descripcion": "SONDA NTC CABLE 195CM CONECTOR OKIDA",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "16-12-2026",
+    "Proveedor": "640066"
+  },
+  {
+    "codigoSAP": 509890,
+    "descripcion": "SERIGRAFIA TARJETA TECLADO VENTUS",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "16-12-2026",
+    "Proveedor": "640066"
+  },
+  {
+    "codigoSAP": 509891,
+    "descripcion": "BOMBA ABRILLANTADOR NEST 230V (BYM-052X)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "16-12-2026",
+    "Proveedor": "640066"
+  },
+  {
+    "codigoSAP": 509892,
+    "descripcion": "VIDRIO LATERAL DERECHO 1011X700MM (VMC)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "16-12-2026",
+    "Proveedor": "640181"
+  },
+  {
+    "codigoSAP": 509893,
+    "descripcion": "PUERTA CORREDERA 435X583,5MM (VMC-1000C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "16-12-2026",
+    "Proveedor": "640181"
+  },
+  {
+    "codigoSAP": 509894,
+    "descripcion": "GUIA MARCO PUERTA CORREDERA (VMC-1000C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "16-12-2026",
+    "Proveedor": "640181"
+  },
+  {
+    "codigoSAP": 509895,
+    "descripcion": "VIDRIO CUBIERTA SUPERIOR (VMC-1000C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "16-12-2026",
+    "Proveedor": "640181"
+  },
+  {
+    "codigoSAP": 509896,
+    "descripcion": "VIDRIO LATERAL IZQUIERDO 1011X700MM (VMC",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "16-12-2026",
+    "Proveedor": "640181"
+  },
+  {
+    "codigoSAP": 509897,
+    "descripcion": "VIDRIO FRONTAL 959X680MM (VMC-1000C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "16-12-2026",
+    "Proveedor": "640181"
+  },
+  {
+    "codigoSAP": 509898,
+    "descripcion": "PROTECTOR TERMICO 85°C (VMC-1000C/1500C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "16-12-2026",
+    "Proveedor": "640181"
+  },
+  {
+    "codigoSAP": 509899,
+    "descripcion": "MOTOVENTILADOR EVAPORADOR YDK-2A (VMC)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "16-12-2026",
+    "Proveedor": "640181"
+  },
+  {
+    "codigoSAP": 509900,
+    "descripcion": "RELE HF92F-220A5-2A22S (VMC-1000C/1500C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "16-12-2026",
+    "Proveedor": "640181"
+  },
+  {
+    "codigoSAP": 509901,
+    "descripcion": "TRANSFORMADOR 12V 60W (VMC-1000C/1500C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "16-12-2026",
+    "Proveedor": "640181"
+  },
+  {
+    "codigoSAP": 509902,
+    "descripcion": "TERMOMETRO DIGITAL 120°C (VMC-1000C/1500",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "16-12-2026",
+    "Proveedor": "640181"
+  },
+  {
+    "codigoSAP": 509903,
+    "descripcion": "CONTROLADOR TEMPERATURA 85°C (VMC)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "16-12-2026",
+    "Proveedor": "640181"
+  },
+  {
+    "codigoSAP": 509904,
+    "descripcion": "VIDRIO ESTANTE 442X298X4MM (VMC-1000C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "16-12-2026",
+    "Proveedor": "640181"
+  },
+  {
+    "codigoSAP": 509905,
+    "descripcion": "VIDRIO ESTANTE 442X348X4MM (VMC-1000C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "16-12-2026",
+    "Proveedor": "640181"
+  },
+  {
+    "codigoSAP": 509906,
+    "descripcion": "LUZ LED 12V 750MM CALIDA (VMC-1000C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "16-12-2026",
+    "Proveedor": "640181"
+  },
+  {
+    "codigoSAP": 509907,
+    "descripcion": "RESISTENCIA 1000W 780MM (VMC-1000C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "16-12-2026",
+    "Proveedor": "640181"
+  },
+  {
+    "codigoSAP": 509908,
+    "descripcion": "PUERTA CORREDERA 685X583,5MM (VMC-1500C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "16-12-2026",
+    "Proveedor": "640181"
+  },
+  {
+    "codigoSAP": 509909,
+    "descripcion": "VIDRIO CUBIERTA SUPERIOR (VMC-1500C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "16-12-2026",
+    "Proveedor": "640181"
+  },
+  {
+    "codigoSAP": 509910,
+    "descripcion": "VIDRIO FRONTAL 1459X680MM (VMC-1500C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "16-12-2026",
+    "Proveedor": "640181"
+  },
+  {
+    "codigoSAP": 509911,
+    "descripcion": "VIDRIO ESTANTE 692X298X4MM (VMC-1500C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "16-12-2026",
+    "Proveedor": "640181"
+  },
+  {
+    "codigoSAP": 509912,
+    "descripcion": "VIDRIO ESTANTE 692X348X4MM (VMC-1500C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "16-12-2026",
+    "Proveedor": "640181"
+  },
+  {
+    "codigoSAP": 509913,
+    "descripcion": "LUZ LED 12V 1200MM CALIDA (VMC-1500C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "16-12-2026",
+    "Proveedor": "640181"
+  },
+  {
+    "codigoSAP": 509914,
+    "descripcion": "RESISTENCIA 1300W 780MM (VMC-1500C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "16-12-2026",
+    "Proveedor": "640181"
+  },
+  {
+    "codigoSAP": 509915,
+    "descripcion": "INTERRUPTOR ON-OFF VERDE KCD4 16A (VMC)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "16-12-2026",
+    "Proveedor": "640181"
+  },
+  {
+    "codigoSAP": 509916,
+    "descripcion": "INTERRUPTOR ON-OFF ROJO KCD4 16A (VMC)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "16-12-2026",
+    "Proveedor": "640181"
+  },
+  {
+    "codigoSAP": 509917,
+    "descripcion": "SENSOR TEMPERATURA CONTROLADOR (VMC)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "16-12-2026",
+    "Proveedor": "640181"
+  },
+  {
+    "codigoSAP": 509918,
+    "descripcion": "GUIA MARCO PUERTA CORREDERA (VMC-1500C)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "16-12-2026",
+    "Proveedor": "640181"
   }
 ];

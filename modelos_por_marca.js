@@ -389,10 +389,13 @@ const modelosPorMarca = {
     "BYM-051",
     "BYM-052",
     "BYM-052T",
+    "BYM-052X",
+    "BYM-052XTP",
     "BYM-081",
     "BYM-082",
     "BYM-102",
     "BYM-102T",
+    "BYM-102X",
     "FBG040",
     "INO-9SG15"
   ],
@@ -441,8 +444,7 @@ const modelosPorMarca = {
     "LRT-280DFNR",
     "LRT-280DFRR",
     "LRT-350",
-    "LSBS-560NFIW",
-    "LFB-52HVB"
+    "LSBS-560NFIW"
   ],
   "LUMEN": [
     "",
@@ -1084,6 +1086,8 @@ const modelosPorMarca = {
     "VMAPC-140",
     "VMAS-1",
     "VMB-01",
+    "VMC-1000C",
+    "VMC-1500C",
     "VMCAI-12",
     "VMCAI-22",
     "VMCD-1A",
