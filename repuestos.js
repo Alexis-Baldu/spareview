@@ -54349,10 +54349,10 @@ window.repuestos = [
   },
   {
     "codigoSAP": 507759,
-    "descripcion": "INTERRUPTOR ON-OFF (BAC-75)",
+    "descripcion": "TAMIZ (CSE)",
     "tipoMaterial": "Repuesto",
-    "fechaCreacion": "30-07-2024",
-    "Proveedor": "640067"
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
   },
   {
     "codigoSAP": 507760,
@@ -69466,5 +69466,1223 @@ window.repuestos = [
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "16-12-2026",
     "Proveedor": "640181"
+  },
+  {
+    "codigoSAP": 509919,
+    "descripcion": "TERMOPAN IZQ. TEMPLADO 5+8+5 COST. AMBAR",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509920,
+    "descripcion": "COMPRESOR MESON REF 27-52 PULG",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509921,
+    "descripcion": "COMPRESOR MESON REF 58-72 PULG",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509922,
+    "descripcion": "COMPRESOR VERT REF 1P MBF8505",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509923,
+    "descripcion": "COMPRESOR VERT CONG 3P MBF8504",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509924,
+    "descripcion": "COMPRESOR VERT CONG 2P MBF8502/8503",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509925,
+    "descripcion": "COMPRESOR MESON CONG 27 PULG MGF8405/12",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509926,
+    "descripcion": "COMPRESOR VERT REF 2P MBF8507",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509927,
+    "descripcion": "COMPRESOR VERT REF 3P MBF8508",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509928,
+    "descripcion": "COMPRESOR ABATIDOR EBF-05B/EBF-010B",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509929,
+    "descripcion": "COMPRESOR CONG MBF8501/MGF8406-07-13",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509930,
+    "descripcion": "COMPRESOR VERT REF 2P MBF8506",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509931,
+    "descripcion": "RELE ARRANQUE COMPRESOR EBF-010B",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509932,
+    "descripcion": "CAPACITOR MARCHA COMPRESOR EBF-010B",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509933,
+    "descripcion": "FILTRO DESHIDRATADOR MGF8407-13/MSF/EBF",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509934,
+    "descripcion": "FILTRO DESHIDRATADOR MBF/MGF8401-06/MPF",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509935,
+    "descripcion": "ASPA VENT EVAP VERTICAL/BASE/PIZZERO",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509936,
+    "descripcion": "ASPA VENT CONDENSADOR MESONES",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509937,
+    "descripcion": "ASPA VENT CONDENSADOR VERTICAL/ABATIDOR",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509938,
+    "descripcion": "MOTOR VENT EVAP MESON MGF8401-8406",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509939,
+    "descripcion": "MOTOR VENT EVAP VERTICAL MBF/MKC/MPF",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509940,
+    "descripcion": "MOTOR VENT CONDENSADOR REFRIG ATOSA",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509941,
+    "descripcion": "MOTOR VENT EVAP ABATIDOR EBF-010B",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509942,
+    "descripcion": "MOTOR VENT EVAP MGF8407-13/MSF/BASE",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509943,
+    "descripcion": "SONDA EVAPORADOR MESON CONG 60 PULG",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509944,
+    "descripcion": "CONTROLADOR DIGITAL VERT CONG MBF8501-04",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509945,
+    "descripcion": "CONTROLADOR DIGITAL BASE REF/PIZZERO",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509946,
+    "descripcion": "CONTROLADOR DIGITAL VERT REF MBF8506-08",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509947,
+    "descripcion": "CONTROLADOR DIGITAL VERT REF MBF8505",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509948,
+    "descripcion": "CONTROLADOR DIGITAL MESON REF MGF/MSF",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509949,
+    "descripcion": "CONTROLADOR DIGITAL MESON CONG MGF",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509950,
+    "descripcion": "TERMOSTATO FREIDORA GAS ATFS-50",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509951,
+    "descripcion": "TERMOSTATO PLANCHA ELECTRICA CR7E",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509952,
+    "descripcion": "CONTROLADOR TEMPERATURA ABATIDOR EBF-05B",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509953,
+    "descripcion": "LUZ LED INTERIOR VERTICAL MBF",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509954,
+    "descripcion": "CABLE PODER MESON REF/CONG ATOSA",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509955,
+    "descripcion": "RELE CALEFACCION FREIDORA AEFF-50",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509956,
+    "descripcion": "RELE BOMBA FREIDORA AEFF-50",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509957,
+    "descripcion": "RELE ABATIDOR EBF-010B",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509958,
+    "descripcion": "CONTACTOR FREIDORA ELEC AEFF-50",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509959,
+    "descripcion": "ABRAZADERA CONEXION MANGUERA MKY-0081",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640066"
+  },
+  {
+    "codigoSAP": 509960,
+    "descripcion": "MANGUERA TRANSPARENTE 200MM Ø5-8",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "17-12-2026",
+    "Proveedor": "640066"
+  },
+  {
+    "codigoSAP": 509961,
+    "descripcion": "INTERRUPTOR ON-OFF (CSE)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 509962,
+    "descripcion": "RESISTENCIA MANGUERA DESAGUE VERT CONG",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509963,
+    "descripcion": "RESISTENCIA PLANCHA ELECTRICA CR7E",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509964,
+    "descripcion": "CONTROLADOR YD1027 FREIDORA AEFF-50",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509965,
+    "descripcion": "LIMITADOR TEMPERATURA FREIDORA ATFS-50",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509966,
+    "descripcion": "LIMITADOR ALTA TEMP FREIDORA AT7G4F",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509967,
+    "descripcion": "LIMITADOR TEMPERATURA PLANCHA ELEC CR7E",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509968,
+    "descripcion": "TERMOSTATO SEGURIDAD FREIDORA AEFF-50",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509969,
+    "descripcion": "INTERRUPTOR AUTOMATICO BOMBA AEFF-50",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509970,
+    "descripcion": "DISPLAY CONTROLADOR MESON MGF/MSF",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509971,
+    "descripcion": "SONDA AMBIENTE BASE REF MGF8448-51",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509972,
+    "descripcion": "SONDA AMBIENTE VERTICAL MBF",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509973,
+    "descripcion": "SONDA EVAPORADOR VERT CONG MBF8501-04",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509974,
+    "descripcion": "SONDA AMBIENTE MESON 72 PULG",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509975,
+    "descripcion": "SONDA AMBIENTE MESON 60 PULG",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509976,
+    "descripcion": "SONDA AMBIENTE MESON 36-48 PULG",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509977,
+    "descripcion": "SONDA AMBIENTE MESON 27 PULG",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509978,
+    "descripcion": "SONDA EVAPORADOR MESON CONG 48 PULG",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509979,
+    "descripcion": "SONDA DESCARCHE MESON CONG 27 PULG",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509980,
+    "descripcion": "SENSOR TEMPERATURA ABATIDOR EBF",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509981,
+    "descripcion": "SONDA TEMPERATURA ABATIDOR EBF",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509982,
+    "descripcion": "FUENTE PODER LED VERTICAL MBF",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509983,
+    "descripcion": "FUENTE CONMUTADA FREIDORA AEFF-50",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509984,
+    "descripcion": "BOMBA ACEITE FILTRADO FREIDORA AEFF-50",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509985,
+    "descripcion": "ACTUADOR LINEAL ELEVADOR AEFF-50-1B",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509986,
+    "descripcion": "CONTROLADOR LED VERTICAL MBF",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509987,
+    "descripcion": "SENSOR Y ACTIVADOR (CSE)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 509988,
+    "descripcion": "RETEN (CSE)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 509989,
+    "descripcion": "BURLETE PUERTA MESON 27 PULG",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509990,
+    "descripcion": "BURLETE PUERTA MESON 60 PULG",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509991,
+    "descripcion": "BURLETE PUERTA MESON 48-72 PULG",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509992,
+    "descripcion": "BURLETE PUERTA VERTICAL 27/54/81 PULG",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509993,
+    "descripcion": "BUJE BISAGRA INFERIOR VERTICAL MBF",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509994,
+    "descripcion": "VENTANA (VFP-400)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 509995,
+    "descripcion": "MOTOR (VFP-400)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 509996,
+    "descripcion": "REDUCTOR (VFP-400)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 509997,
+    "descripcion": "PAPEL ABSORBENTE MESON SALADETTE/PIZZERO",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509998,
+    "descripcion": "RUEDA 5 PULG SIN FRENO BASE/PIZZERO",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 509999,
+    "descripcion": "RUEDA 5 PULG CON FRENO BASE/PIZZERO",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 510000,
+    "descripcion": "RUEDA 4 PULG SIN FRENO VERTICAL MBF",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 510001,
+    "descripcion": "RUEDA 4 PULG CON FRENO VERTICAL MBF",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 510002,
+    "descripcion": "RUEDA 2 PULG SIN FRENO MESON",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 510003,
+    "descripcion": "RUEDA 2 PULG CON FRENO MESON",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 510004,
+    "descripcion": "CHAPA CON LLAVE PUERTA REFRIG ATOSA",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 510005,
+    "descripcion": "PARRILLA MESON REF/CONG 48-72 PULG",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 510006,
+    "descripcion": "PARRILLA VERTICAL 54-89 PULG MBF",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 510007,
+    "descripcion": "BISAGRA SUP DERECHA PUERTA VERTICAL MBF",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 510008,
+    "descripcion": "BISAGRA SUP IZQ PUERTA VERTICAL MBF",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 510009,
+    "descripcion": "BISAGRA INF DERECHA PUERTA VERTICAL MBF",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 510010,
+    "descripcion": "BISAGRA INF IZQ PUERTA VERTICAL MBF",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 510011,
+    "descripcion": "BISAGRA SUP DERECHA PUERTA MESON",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 510012,
+    "descripcion": "BISAGRA SUP IZQUIERDA PUERTA MESON",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 510013,
+    "descripcion": "BISAGRA INF DERECHA PUERTA MESON",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 510014,
+    "descripcion": "BISAGRA INF IZQUIERDA PUERTA MESON",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 510015,
+    "descripcion": "BARRA RESORTE PUERTA VERTICAL MBF",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 510016,
+    "descripcion": "VARILLA RESORTE PUERTA MESON",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 510017,
+    "descripcion": "INTERRUPTOR ON-OFF (VFP-400)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510018,
+    "descripcion": "MICROINTERRUPTOR (VFP-400)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510019,
+    "descripcion": "BISAGRA CON TOPE PUERTA VERTICAL MBF",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 510020,
+    "descripcion": "DISCO ABRASIVO 100 (DC-06)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510021,
+    "descripcion": "RETEN NBR (DC-06)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510022,
+    "descripcion": "RETEN GOMA (DC-06)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510023,
+    "descripcion": "ANILLO RETENCION (DC-06)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510024,
+    "descripcion": "PASADOR ELASTICO (DC-06)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510025,
+    "descripcion": "CABEZA PILOTO PLANCHA GAS ATMG-36",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 510026,
+    "descripcion": "CORREA (DC-06)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510027,
+    "descripcion": "QUEMADOR TIPO U PLANCHA GAS ATMG",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 510028,
+    "descripcion": "QUEMADOR FREIDORA GAS ATFS-50",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 510029,
+    "descripcion": "QUEMADOR FREIDORA AT7G4F",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 510030,
+    "descripcion": "VALVULA CONTROL PILOTO PLANCHA ATMG-36",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 510031,
+    "descripcion": "VALVULA MANUAL GAS PLANCHA ATMG-36",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 510032,
+    "descripcion": "VALVULA GAS A60 C/PROT LLAMA ATMG",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 510033,
+    "descripcion": "VALVULA SEGURIDAD GAS GLP FREIDORA ATFS",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 510034,
+    "descripcion": "VALVULA TERMOSTATICA GAS FREIDORA AT7G4F",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 510035,
+    "descripcion": "TERMOCUPLA FREIDORA AT7G4F",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 510036,
+    "descripcion": "TERMOCUPLA FREIDORA GAS ATFS-50",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 510037,
+    "descripcion": "TERMOCUPLA FREIDORA ELEC AEFF-50",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 510038,
+    "descripcion": "TERMOCUPLA PLANCHA GAS ATMG",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 510039,
+    "descripcion": "PILOTO FREIDORA AT7G4F",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 510040,
+    "descripcion": "REGULADOR PRESION GAS ATMG-36 ALT",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 510041,
+    "descripcion": "REGULADOR PRESION GAS ATMG-36/48",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 510042,
+    "descripcion": "MOTOR (DC-06)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510043,
+    "descripcion": "INTERRUPTOR AUTOMATICO FREIDORA AT7G4F",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": "640047"
+  },
+  {
+    "codigoSAP": 510044,
+    "descripcion": "JUEGO COST. DCH. SVT CHA",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": ""
+  },
+  {
+    "codigoSAP": 510045,
+    "descripcion": "JUEGO COST. IZQ. SVT CHA",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "18-12-2026",
+    "Proveedor": ""
+  },
+  {
+    "codigoSAP": 510046,
+    "descripcion": "KIT PLACA CALEFACTORA TEFLON (VPF-18R2)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "642613"
+  },
+  {
+    "codigoSAP": 510047,
+    "descripcion": "KIT MANILLA (VPF-18R2)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "642613"
+  },
+  {
+    "codigoSAP": 510048,
+    "descripcion": "KIT BASE CON PLACA INFERIOR (VPF-18R2)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "642613"
+  },
+  {
+    "codigoSAP": 510049,
+    "descripcion": "KIT AJUSTE ALTURA (VPF-18R2)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "642613"
+  },
+  {
+    "codigoSAP": 510050,
+    "descripcion": "KIT CAJA ELECTRICA (VPF-18R2)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "642613"
+  },
+  {
+    "codigoSAP": 510051,
+    "descripcion": "BASE MONTAJE PLACA SUPERIOR (VPF-18R2)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "642613"
+  },
+  {
+    "codigoSAP": 510052,
+    "descripcion": "TERMOCUPLA 300°C TIPO K (VPF-18R2)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "642613"
+  },
+  {
+    "codigoSAP": 510053,
+    "descripcion": "RESISTENCIA 1,2KW 240V (VPF-18R2)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "642613"
+  },
+  {
+    "codigoSAP": 510054,
+    "descripcion": "INTERRUPTOR ON-OFF KID32D (VPF-18R2)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "642613"
+  },
+  {
+    "codigoSAP": 510055,
+    "descripcion": "PORTAFUSIBLE 30A (VPF-18R2)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "642613"
+  },
+  {
+    "codigoSAP": 510056,
+    "descripcion": "TARJETA CONTROL (VPF-18R2)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "642613"
+  },
+  {
+    "codigoSAP": 510057,
+    "descripcion": "FUSIBLE 20A (VPF-18R2)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "642613"
+  },
+  {
+    "codigoSAP": 510058,
+    "descripcion": "TARJETA CALEFACCION (VPF-18R2)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "642613"
+  },
+  {
+    "codigoSAP": 510059,
+    "descripcion": "KIT CUCHILLA MANCAL (V-L2/V-L3)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510060,
+    "descripcion": "KIT CUCHILLA MANCAL (V-L4/V-L6/V-L8)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510061,
+    "descripcion": "MOTOR 0,5CV 50HZ 220V (V-L2/L3/L4/L6/L8)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510062,
+    "descripcion": "MOTOR 0,25CV 220V (V-ESL)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510063,
+    "descripcion": "INTERRUPTOR ON-OFF (V-ESL)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510064,
+    "descripcion": "MOTOR 2CV 50HZ W (11050081) (SFL-315HD)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510065,
+    "descripcion": "INTERRUPTOR ON-OFF (SFL-315HD)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510066,
+    "descripcion": "CONTACTOR (SFL-315HD)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510067,
+    "descripcion": "BOTON EMERGENCIA (SFL-315HD)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510068,
+    "descripcion": "BOTON ON-OFF (SFL-315HD)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510069,
+    "descripcion": "SENSOR (SFL-315HD)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510070,
+    "descripcion": "ACTIVADOR (SFL-315HD)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510071,
+    "descripcion": "VOLANTE COMPLETO (SFL-315HD)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510072,
+    "descripcion": "SOPORTE FRONTAL (SFL-315HD)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510073,
+    "descripcion": "SOPORTE TRASERO (SFL-315HD)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510074,
+    "descripcion": "CORREA (SFL-315HD)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510075,
+    "descripcion": "CINTA CORTA HUESO (SFL-315HD)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510076,
+    "descripcion": "CALZO MESA (SFL-315HD)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510077,
+    "descripcion": "LIMPIADOR VOLANTE (SFL-315HD)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510078,
+    "descripcion": "LIMPIADOR CINTA CORTA HUESO (SFL-315HD)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510079,
+    "descripcion": "PIEDRA REFRACTARIA (FLP-400D)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510080,
+    "descripcion": "RESORTE PUERTA (FLP-400D)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510081,
+    "descripcion": "VIDRIO (FLP-400D)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510082,
+    "descripcion": "RESISTENCIA SUPERIOR (FLP-400D)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510083,
+    "descripcion": "RESISTENCIA INFERIOR (FLP-400D)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510084,
+    "descripcion": "DISYUNTOR (FLP-400D)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510085,
+    "descripcion": "CONTROLADOR (FLP-400D)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510086,
+    "descripcion": "VENTILADOR (FLP-400D)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510087,
+    "descripcion": "LAMPARA (FLP-400D)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510088,
+    "descripcion": "RELE (FLP-400D)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510089,
+    "descripcion": "TERMOCUPLA (FLP-400D)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510090,
+    "descripcion": "CONTACTOR (FLP-400D)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510091,
+    "descripcion": "TEMPORIZADOR (DC-06)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510092,
+    "descripcion": "PULSADOR (DC-06)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "19-12-2026",
+    "Proveedor": "640102"
   }
 ];
