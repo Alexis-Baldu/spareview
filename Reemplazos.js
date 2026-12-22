@@ -382,5 +382,9 @@ const reemplazosData = [
   {
     "codigoSAP": 500226,
     "reemplazo": 500232
+  },
+  {
+    "codigoSAP": 506649,
+    "reemplazo": 504884
   }
 ];

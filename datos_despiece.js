@@ -11502,6 +11502,18 @@ const datosDespiece = [
     "modelo": "ECOG201K2H0"
   },
   {
+    "codigoFabrica": "0CK614",
+    "codigoSAP": 501140,
+    "cantidad": 1,
+    "modelo": "ECOE201K2A0"
+  },
+  {
+    "codigoFabrica": "0CK614",
+    "codigoSAP": 501140,
+    "cantidad": 1,
+    "modelo": "ECOG201K2H0"
+  },
+  {
     "codigoFabrica": "0E3080",
     "codigoSAP": 501153,
     "cantidad": 1,
@@ -50550,6 +50562,30 @@ const datosDespiece = [
     "modelo": "NHT"
   },
   {
+    "codigoFabrica": "0CK036",
+    "codigoSAP": 505605,
+    "cantidad": 1,
+    "modelo": "ECOE101K2A0"
+  },
+  {
+    "codigoFabrica": "0CK036",
+    "codigoSAP": 505605,
+    "cantidad": 1,
+    "modelo": "ECOE201K2A0"
+  },
+  {
+    "codigoFabrica": "0CK036",
+    "codigoSAP": 505605,
+    "cantidad": 1,
+    "modelo": "ECOG101K2H0"
+  },
+  {
+    "codigoFabrica": "0CK036",
+    "codigoSAP": 505605,
+    "cantidad": 1,
+    "modelo": "ECOG201K2H0"
+  },
+  {
     "codigoFabrica": "0CK208",
     "codigoSAP": 505610,
     "cantidad": 1,
@@ -50588,6 +50624,18 @@ const datosDespiece = [
   {
     "codigoFabrica": "0CK857",
     "codigoSAP": 505613,
+    "cantidad": 1,
+    "modelo": "ECOE202C2A0"
+  },
+  {
+    "codigoFabrica": "0CK602",
+    "codigoSAP": 505616,
+    "cantidad": 1,
+    "modelo": "ECOE201K2A0"
+  },
+  {
+    "codigoFabrica": "0CK602",
+    "codigoSAP": 505616,
     "cantidad": 1,
     "modelo": "ECOE202C2A0"
   },

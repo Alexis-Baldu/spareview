@@ -7358,7 +7358,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 501044,
-    "descripcion": "CONJUNTO VENTOLA AOS/LW 2/1",
+    "descripcion": "CONJUNTO VENTOLA 0C6464",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640068"
@@ -7918,7 +7918,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 501124,
-    "descripcion": "LAMPARA HALOGENA (0CB661/0C9877)",
+    "descripcion": "LAMPARA HALOGENA 0CB661",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640068"
@@ -8030,7 +8030,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 501140,
-    "descripcion": "GASKET 0CK614",
+    "descripcion": "BURLETE PUERTA INF CARRO 560MM 0CK614",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "23-12-2022",
     "Proveedor": "640068"
@@ -39271,7 +39271,7 @@ window.repuestos = [
   },
   {
     "codigoSAP": 505605,
-    "descripcion": "BRIDGE BOARD CKM 0CK036",
+    "descripcion": "PLACA PUENTE CKM 0CK036",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "06-02-2023",
     "Proveedor": "640068"

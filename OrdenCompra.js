@@ -1,5 +1,709 @@
 const datosComex = [
   {
+    "OrdenCompra": 5500010463,
+    "Posicion": 10,
+    "codigoSAP": 509708,
+    "Almacen": 1506,
+    "Cantidad": 2,
+    "ETA": "14-02-2027",
+    "Solicitante": "STOCK INI",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010463,
+    "Posicion": 20,
+    "codigoSAP": 509709,
+    "Almacen": 1506,
+    "Cantidad": 2,
+    "ETA": "14-02-2027",
+    "Solicitante": "STOCK INI",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010463,
+    "Posicion": 30,
+    "codigoSAP": 509710,
+    "Almacen": 1506,
+    "Cantidad": 2,
+    "ETA": "14-02-2027",
+    "Solicitante": "STOCK INI",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010463,
+    "Posicion": 40,
+    "codigoSAP": 509713,
+    "Almacen": 1506,
+    "Cantidad": 3,
+    "ETA": "14-02-2027",
+    "Solicitante": "STOCK INI",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010463,
+    "Posicion": 50,
+    "codigoSAP": 509714,
+    "Almacen": 1506,
+    "Cantidad": 2,
+    "ETA": "14-02-2027",
+    "Solicitante": "STOCK INI",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010463,
+    "Posicion": 60,
+    "codigoSAP": 509715,
+    "Almacen": 1506,
+    "Cantidad": 2,
+    "ETA": "14-02-2027",
+    "Solicitante": "STOCK INI",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010463,
+    "Posicion": 70,
+    "codigoSAP": 509716,
+    "Almacen": 1506,
+    "Cantidad": 2,
+    "ETA": "14-02-2027",
+    "Solicitante": "STOCK INI",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010463,
+    "Posicion": 80,
+    "codigoSAP": 509717,
+    "Almacen": 1506,
+    "Cantidad": 2,
+    "ETA": "14-02-2027",
+    "Solicitante": "STOCK INI",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010463,
+    "Posicion": 90,
+    "codigoSAP": 509249,
+    "Almacen": 1506,
+    "Cantidad": 2,
+    "ETA": "14-02-2027",
+    "Solicitante": "STOCK INI",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010463,
+    "Posicion": 100,
+    "codigoSAP": 509718,
+    "Almacen": 1506,
+    "Cantidad": 2,
+    "ETA": "14-02-2027",
+    "Solicitante": "STOCK INI",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010463,
+    "Posicion": 110,
+    "codigoSAP": 509719,
+    "Almacen": 1506,
+    "Cantidad": 3,
+    "ETA": "14-02-2027",
+    "Solicitante": "STOCK INI",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010463,
+    "Posicion": 120,
+    "codigoSAP": 509720,
+    "Almacen": 1506,
+    "Cantidad": 2,
+    "ETA": "14-02-2027",
+    "Solicitante": "STOCK INI",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010463,
+    "Posicion": 130,
+    "codigoSAP": 509721,
+    "Almacen": 1506,
+    "Cantidad": 2,
+    "ETA": "14-02-2027",
+    "Solicitante": "STOCK INI",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010463,
+    "Posicion": 140,
+    "codigoSAP": 509722,
+    "Almacen": 1506,
+    "Cantidad": 2,
+    "ETA": "14-02-2027",
+    "Solicitante": "STOCK INI",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010463,
+    "Posicion": 150,
+    "codigoSAP": 509723,
+    "Almacen": 1506,
+    "Cantidad": 2,
+    "ETA": "14-02-2027",
+    "Solicitante": "STOCK INI",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010463,
+    "Posicion": 160,
+    "codigoSAP": 509724,
+    "Almacen": 1506,
+    "Cantidad": 2,
+    "ETA": "14-02-2027",
+    "Solicitante": "STOCK INI",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010463,
+    "Posicion": 170,
+    "codigoSAP": 509725,
+    "Almacen": 1506,
+    "Cantidad": 3,
+    "ETA": "14-02-2027",
+    "Solicitante": "STOCK INI",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010463,
+    "Posicion": 180,
+    "codigoSAP": 509726,
+    "Almacen": 1506,
+    "Cantidad": 2,
+    "ETA": "14-02-2027",
+    "Solicitante": "STOCK INI",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010463,
+    "Posicion": 190,
+    "codigoSAP": 509250,
+    "Almacen": 1506,
+    "Cantidad": 3,
+    "ETA": "14-02-2027",
+    "Solicitante": "STOCK INI",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010463,
+    "Posicion": 200,
+    "codigoSAP": 509727,
+    "Almacen": 1506,
+    "Cantidad": 3,
+    "ETA": "14-02-2027",
+    "Solicitante": "STOCK INI",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010463,
+    "Posicion": 210,
+    "codigoSAP": 509728,
+    "Almacen": 1506,
+    "Cantidad": 2,
+    "ETA": "14-02-2027",
+    "Solicitante": "STOCK INI",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010463,
+    "Posicion": 220,
+    "codigoSAP": 509729,
+    "Almacen": 1506,
+    "Cantidad": 2,
+    "ETA": "14-02-2027",
+    "Solicitante": "STOCK INI",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010463,
+    "Posicion": 230,
+    "codigoSAP": 509730,
+    "Almacen": 1506,
+    "Cantidad": 3,
+    "ETA": "14-02-2027",
+    "Solicitante": "STOCK INI",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010463,
+    "Posicion": 240,
+    "codigoSAP": 509731,
+    "Almacen": 1506,
+    "Cantidad": 2,
+    "ETA": "14-02-2027",
+    "Solicitante": "STOCK INI",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010463,
+    "Posicion": 250,
+    "codigoSAP": 509732,
+    "Almacen": 1506,
+    "Cantidad": 3,
+    "ETA": "14-02-2027",
+    "Solicitante": "STOCK INI",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010463,
+    "Posicion": 260,
+    "codigoSAP": 509733,
+    "Almacen": 1506,
+    "Cantidad": 4,
+    "ETA": "14-02-2027",
+    "Solicitante": "STOCK INI",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010464,
+    "Posicion": 10,
+    "codigoSAP": 509880,
+    "Almacen": 1506,
+    "Cantidad": 1,
+    "ETA": "04-01-2027",
+    "Solicitante": "RENTAL",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010465,
+    "Posicion": 10,
+    "codigoSAP": 508035,
+    "Almacen": 1506,
+    "Cantidad": 1,
+    "ETA": "04-01-2027",
+    "Solicitante": "4000022564",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010465,
+    "Posicion": 20,
+    "codigoSAP": 508035,
+    "Almacen": 1506,
+    "Cantidad": 1,
+    "ETA": "04-01-2027",
+    "Solicitante": "CRITICO",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010465,
+    "Posicion": 30,
+    "codigoSAP": 508034,
+    "Almacen": 1506,
+    "Cantidad": 1,
+    "ETA": "04-01-2027",
+    "Solicitante": "4000022564",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010465,
+    "Posicion": 40,
+    "codigoSAP": 509527,
+    "Almacen": 1506,
+    "Cantidad": 1,
+    "ETA": "04-01-2027",
+    "Solicitante": "4000022564",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010465,
+    "Posicion": 50,
+    "codigoSAP": 509527,
+    "Almacen": 1506,
+    "Cantidad": 1,
+    "ETA": "04-01-2027",
+    "Solicitante": "CRITICO",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010465,
+    "Posicion": 60,
+    "codigoSAP": 500860,
+    "Almacen": 1506,
+    "Cantidad": 1,
+    "ETA": "04-01-2027",
+    "Solicitante": "1000006423",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010465,
+    "Posicion": 70,
+    "codigoSAP": 500859,
+    "Almacen": 1506,
+    "Cantidad": 1,
+    "ETA": "04-01-2027",
+    "Solicitante": "1000006423",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010465,
+    "Posicion": 80,
+    "codigoSAP": 501025,
+    "Almacen": 1506,
+    "Cantidad": 1,
+    "ETA": "04-01-2027",
+    "Solicitante": "STOCK",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010465,
+    "Posicion": 90,
+    "codigoSAP": 500058,
+    "Almacen": 1506,
+    "Cantidad": 3,
+    "ETA": "04-01-2027",
+    "Solicitante": "STOCK",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010465,
+    "Posicion": 100,
+    "codigoSAP": 500894,
+    "Almacen": 1506,
+    "Cantidad": 1,
+    "ETA": "04-01-2027",
+    "Solicitante": "STOCK",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010465,
+    "Posicion": 110,
+    "codigoSAP": 505678,
+    "Almacen": 1506,
+    "Cantidad": 2,
+    "ETA": "04-01-2027",
+    "Solicitante": "STOCK",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010465,
+    "Posicion": 120,
+    "codigoSAP": 500030,
+    "Almacen": 1506,
+    "Cantidad": 1,
+    "ETA": "04-01-2027",
+    "Solicitante": "CRITICO",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010465,
+    "Posicion": 130,
+    "codigoSAP": 500892,
+    "Almacen": 1506,
+    "Cantidad": 1,
+    "ETA": "04-01-2027",
+    "Solicitante": "CRITICO",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010465,
+    "Posicion": 140,
+    "codigoSAP": 501047,
+    "Almacen": 1506,
+    "Cantidad": 2,
+    "ETA": "04-01-2027",
+    "Solicitante": "CRITICO",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010465,
+    "Posicion": 150,
+    "codigoSAP": 508697,
+    "Almacen": 1506,
+    "Cantidad": 1,
+    "ETA": "04-01-2027",
+    "Solicitante": "CRITICO",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010465,
+    "Posicion": 160,
+    "codigoSAP": 501113,
+    "Almacen": 1506,
+    "Cantidad": 3,
+    "ETA": "04-01-2027",
+    "Solicitante": "CRITICO",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010465,
+    "Posicion": 170,
+    "codigoSAP": 501112,
+    "Almacen": 1506,
+    "Cantidad": 3,
+    "ETA": "04-01-2027",
+    "Solicitante": "CRITICO",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010465,
+    "Posicion": 180,
+    "codigoSAP": 501081,
+    "Almacen": 1506,
+    "Cantidad": 2,
+    "ETA": "04-01-2027",
+    "Solicitante": "CRITICO",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010465,
+    "Posicion": 190,
+    "codigoSAP": 508037,
+    "Almacen": 1506,
+    "Cantidad": 1,
+    "ETA": "04-01-2027",
+    "Solicitante": "CRITICO",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010466,
+    "Posicion": 10,
+    "codigoSAP": 507500,
+    "Almacen": 1506,
+    "Cantidad": 1,
+    "ETA": "04-01-2027",
+    "Solicitante": "2000036783",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010466,
+    "Posicion": 20,
+    "codigoSAP": 507500,
+    "Almacen": 1506,
+    "Cantidad": 2,
+    "ETA": "04-01-2027",
+    "Solicitante": "STOCK",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010466,
+    "Posicion": 30,
+    "codigoSAP": 507507,
+    "Almacen": 1506,
+    "Cantidad": 3,
+    "ETA": "04-01-2027",
+    "Solicitante": "STOCK",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010466,
+    "Posicion": 40,
+    "codigoSAP": 507535,
+    "Almacen": 1506,
+    "Cantidad": 4,
+    "ETA": "04-01-2027",
+    "Solicitante": "STOCK",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010467,
+    "Posicion": 10,
+    "codigoSAP": 509466,
+    "Almacen": 1506,
+    "Cantidad": 94,
+    "ETA": "14-02-2027",
+    "Solicitante": "EL VOLCAN",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5500010467,
+    "Posicion": 20,
+    "codigoSAP": 509468,
+    "Almacen": 1506,
+    "Cantidad": 94,
+    "ETA": "14-02-2027",
+    "Solicitante": "EL VOLCAN",
+    "FechaLlegada": "",
+    "Seguimiento": ""
+  },
+  {
+    "OrdenCompra": 5600004012,
+    "Posicion": 10,
+    "codigoSAP": 500846,
+    "Almacen": 1506,
+    "Cantidad": 150,
+    "ETA": "31-12-2026",
+    "Solicitante": "STOCK",
+    "FechaLlegada": "",
+    "Seguimiento": "Local"
+  },
+  {
+    "OrdenCompra": 5600004014,
+    "Posicion": 10,
+    "codigoSAP": 504488,
+    "Almacen": 1506,
+    "Cantidad": 150,
+    "ETA": "28-12-2026",
+    "Solicitante": "STOCK",
+    "FechaLlegada": "",
+    "Seguimiento": "Local"
+  },
+  {
+    "OrdenCompra": 5600004015,
+    "Posicion": 10,
+    "codigoSAP": 504723,
+    "Almacen": 1506,
+    "Cantidad": 30,
+    "ETA": "28-12-2026",
+    "Solicitante": "STOCK",
+    "FechaLlegada": "",
+    "Seguimiento": "Local"
+  },
+  {
+    "OrdenCompra": 5600004015,
+    "Posicion": 20,
+    "codigoSAP": 504948,
+    "Almacen": 1506,
+    "Cantidad": 20,
+    "ETA": "26-12-2026",
+    "Solicitante": "STOCK",
+    "FechaLlegada": "",
+    "Seguimiento": "Local"
+  },
+  {
+    "OrdenCompra": 5600004015,
+    "Posicion": 30,
+    "codigoSAP": 504949,
+    "Almacen": 1506,
+    "Cantidad": 20,
+    "ETA": "26-12-2026",
+    "Solicitante": "STOCK",
+    "FechaLlegada": "",
+    "Seguimiento": "Local"
+  },
+  {
+    "OrdenCompra": 5600004015,
+    "Posicion": 40,
+    "codigoSAP": 504953,
+    "Almacen": 1506,
+    "Cantidad": 20,
+    "ETA": "26-12-2026",
+    "Solicitante": "STOCK",
+    "FechaLlegada": "",
+    "Seguimiento": "Local"
+  },
+  {
+    "OrdenCompra": 5600004015,
+    "Posicion": 50,
+    "codigoSAP": 504735,
+    "Almacen": 1506,
+    "Cantidad": 20,
+    "ETA": "26-12-2026",
+    "Solicitante": "STOCK",
+    "FechaLlegada": "",
+    "Seguimiento": "Local"
+  },
+  {
+    "OrdenCompra": 5600004015,
+    "Posicion": 60,
+    "codigoSAP": 504992,
+    "Almacen": 1506,
+    "Cantidad": 10,
+    "ETA": "27-12-2026",
+    "Solicitante": "STOCK",
+    "FechaLlegada": "",
+    "Seguimiento": "Local"
+  },
+  {
+    "OrdenCompra": 5600004016,
+    "Posicion": 10,
+    "codigoSAP": 504994,
+    "Almacen": 1506,
+    "Cantidad": 20,
+    "ETA": "28-12-2026",
+    "Solicitante": "STOCK",
+    "FechaLlegada": "",
+    "Seguimiento": "Local"
+  },
+  {
+    "OrdenCompra": 5600004016,
+    "Posicion": 20,
+    "codigoSAP": 504997,
+    "Almacen": 1506,
+    "Cantidad": 5,
+    "ETA": "27-12-2026",
+    "Solicitante": "STOCK",
+    "FechaLlegada": "",
+    "Seguimiento": "Local"
+  },
+  {
+    "OrdenCompra": 5600004016,
+    "Posicion": 30,
+    "codigoSAP": 504821,
+    "Almacen": 1506,
+    "Cantidad": 5,
+    "ETA": "28-12-2026",
+    "Solicitante": "STOCK",
+    "FechaLlegada": "",
+    "Seguimiento": "Local"
+  },
+  {
+    "OrdenCompra": 5600004016,
+    "Posicion": 40,
+    "codigoSAP": 504909,
+    "Almacen": 1506,
+    "Cantidad": 4,
+    "ETA": "26-12-2026",
+    "Solicitante": "STOCK",
+    "FechaLlegada": "",
+    "Seguimiento": "Local"
+  },
+  {
     "OrdenCompra": 5500010460,
     "Posicion": 10,
     "codigoSAP": 510044,
@@ -227,7 +931,7 @@ const datosComex = [
     "Cantidad": 4,
     "ETA": "29-12-2026",
     "Solicitante": "1000005046",
-    "FechaLlegada": "24-12-2026",
+    "FechaLlegada": "21-12-2026",
     "Seguimiento": "1606215995"
   },
   {
@@ -238,7 +942,7 @@ const datosComex = [
     "Cantidad": 1,
     "ETA": "29-12-2026",
     "Solicitante": "1000006668",
-    "FechaLlegada": "24-12-2026",
+    "FechaLlegada": "21-12-2026",
     "Seguimiento": "1606215995"
   },
   {
@@ -249,7 +953,7 @@ const datosComex = [
     "Cantidad": 2,
     "ETA": "29-12-2026",
     "Solicitante": "1000006671",
-    "FechaLlegada": "24-12-2026",
+    "FechaLlegada": "21-12-2026",
     "Seguimiento": "1606215995"
   },
   {
@@ -260,7 +964,7 @@ const datosComex = [
     "Cantidad": 2,
     "ETA": "29-12-2026",
     "Solicitante": "1000006668",
-    "FechaLlegada": "24-12-2026",
+    "FechaLlegada": "21-12-2026",
     "Seguimiento": "1606215995"
   },
   {
@@ -271,7 +975,7 @@ const datosComex = [
     "Cantidad": 13,
     "ETA": "29-12-2026",
     "Solicitante": "1000006671",
-    "FechaLlegada": "24-12-2026",
+    "FechaLlegada": "21-12-2026",
     "Seguimiento": "1606215995"
   },
   {
@@ -282,7 +986,7 @@ const datosComex = [
     "Cantidad": 8,
     "ETA": "29-12-2026",
     "Solicitante": "1000006668",
-    "FechaLlegada": "24-12-2026",
+    "FechaLlegada": "21-12-2026",
     "Seguimiento": "1606215995"
   },
   {
@@ -293,7 +997,7 @@ const datosComex = [
     "Cantidad": 4,
     "ETA": "29-12-2026",
     "Solicitante": "1000006671",
-    "FechaLlegada": "24-12-2026",
+    "FechaLlegada": "21-12-2026",
     "Seguimiento": "1606215995"
   },
   {
@@ -304,7 +1008,7 @@ const datosComex = [
     "Cantidad": 8,
     "ETA": "29-12-2026",
     "Solicitante": "1000006668",
-    "FechaLlegada": "24-12-2026",
+    "FechaLlegada": "21-12-2026",
     "Seguimiento": "1606215995"
   },
   {
@@ -315,7 +1019,7 @@ const datosComex = [
     "Cantidad": 1,
     "ETA": "29-12-2026",
     "Solicitante": "1000006671",
-    "FechaLlegada": "24-12-2026",
+    "FechaLlegada": "21-12-2026",
     "Seguimiento": "1606215995"
   },
   {
@@ -326,7 +1030,7 @@ const datosComex = [
     "Cantidad": 1,
     "ETA": "29-12-2026",
     "Solicitante": "1000006668",
-    "FechaLlegada": "24-12-2026",
+    "FechaLlegada": "21-12-2026",
     "Seguimiento": "1606215995"
   },
   {
@@ -337,7 +1041,7 @@ const datosComex = [
     "Cantidad": 2,
     "ETA": "29-12-2026",
     "Solicitante": "1000006671",
-    "FechaLlegada": "24-12-2026",
+    "FechaLlegada": "21-12-2026",
     "Seguimiento": "1606215995"
   },
   {
@@ -348,7 +1052,7 @@ const datosComex = [
     "Cantidad": 2,
     "ETA": "29-12-2026",
     "Solicitante": "1000006668",
-    "FechaLlegada": "24-12-2026",
+    "FechaLlegada": "21-12-2026",
     "Seguimiento": "1606215995"
   },
   {
@@ -359,7 +1063,7 @@ const datosComex = [
     "Cantidad": 1,
     "ETA": "29-12-2026",
     "Solicitante": "1000006671",
-    "FechaLlegada": "24-12-2026",
+    "FechaLlegada": "21-12-2026",
     "Seguimiento": "1606215995"
   },
   {
@@ -370,7 +1074,7 @@ const datosComex = [
     "Cantidad": 1,
     "ETA": "29-12-2026",
     "Solicitante": "1000006668",
-    "FechaLlegada": "24-12-2026",
+    "FechaLlegada": "21-12-2026",
     "Seguimiento": "1606215995"
   },
   {
@@ -381,7 +1085,7 @@ const datosComex = [
     "Cantidad": 2,
     "ETA": "29-12-2026",
     "Solicitante": "1000006668",
-    "FechaLlegada": "24-12-2026",
+    "FechaLlegada": "21-12-2026",
     "Seguimiento": "1606215995"
   },
   {
@@ -392,7 +1096,7 @@ const datosComex = [
     "Cantidad": 1,
     "ETA": "29-12-2026",
     "Solicitante": "1000006668",
-    "FechaLlegada": "24-12-2026",
+    "FechaLlegada": "21-12-2026",
     "Seguimiento": "1606215995"
   },
   {
@@ -403,7 +1107,7 @@ const datosComex = [
     "Cantidad": 1,
     "ETA": "29-12-2026",
     "Solicitante": "1000006668",
-    "FechaLlegada": "24-12-2026",
+    "FechaLlegada": "21-12-2026",
     "Seguimiento": "1606215995"
   },
   {
@@ -414,7 +1118,7 @@ const datosComex = [
     "Cantidad": 1,
     "ETA": "29-12-2026",
     "Solicitante": "1000006189",
-    "FechaLlegada": "24-12-2026",
+    "FechaLlegada": "21-12-2026",
     "Seguimiento": "1606215995"
   },
   {
@@ -425,7 +1129,7 @@ const datosComex = [
     "Cantidad": 1,
     "ETA": "29-12-2026",
     "Solicitante": "1000006189",
-    "FechaLlegada": "24-12-2026",
+    "FechaLlegada": "21-12-2026",
     "Seguimiento": "1606215995"
   },
   {
@@ -436,7 +1140,7 @@ const datosComex = [
     "Cantidad": 1,
     "ETA": "29-12-2026",
     "Solicitante": "1000006189",
-    "FechaLlegada": "24-12-2026",
+    "FechaLlegada": "21-12-2026",
     "Seguimiento": "1606215995"
   },
   {
@@ -492,7 +1196,7 @@ const datosComex = [
     "ETA": "20-12-2026",
     "Solicitante": "LUIS MUÑOZ",
     "FechaLlegada": "",
-    "Seguimiento": ""
+    "Seguimiento": "Local"
   },
   {
     "OrdenCompra": 5500010419,
@@ -502,7 +1206,7 @@ const datosComex = [
     "Cantidad": 2,
     "ETA": "27-12-2026",
     "Solicitante": "BKING",
-    "FechaLlegada": "18-12-2026",
+    "FechaLlegada": "21-12-2026",
     "Seguimiento": "BR525228874"
   },
   {
@@ -514,7 +1218,7 @@ const datosComex = [
     "ETA": "14-12-2026",
     "Solicitante": "STOCK",
     "FechaLlegada": "",
-    "Seguimiento": ""
+    "Seguimiento": "Local"
   },
   {
     "OrdenCompra": 5500010401,
@@ -1437,7 +2141,7 @@ const datosComex = [
     "Cantidad": 17,
     "ETA": "15-01-2027",
     "Solicitante": "STOCK",
-    "FechaLlegada": "",
+    "FechaLlegada": "22-02-2027",
     "Seguimiento": ""
   },
   {
@@ -1448,7 +2152,7 @@ const datosComex = [
     "Cantidad": 2,
     "ETA": "19-01-2027",
     "Solicitante": "STOCK",
-    "FechaLlegada": "",
+    "FechaLlegada": "22-02-2027",
     "Seguimiento": ""
   },
   {
@@ -1459,7 +2163,7 @@ const datosComex = [
     "Cantidad": 2,
     "ETA": "25-01-2027",
     "Solicitante": "STOCK",
-    "FechaLlegada": "",
+    "FechaLlegada": "22-02-2027",
     "Seguimiento": ""
   },
   {
@@ -1470,7 +2174,7 @@ const datosComex = [
     "Cantidad": 4,
     "ETA": "18-01-2027",
     "Solicitante": "STOCK",
-    "FechaLlegada": "",
+    "FechaLlegada": "22-02-2027",
     "Seguimiento": ""
   },
   {
@@ -1481,7 +2185,7 @@ const datosComex = [
     "Cantidad": 12,
     "ETA": "18-01-2027",
     "Solicitante": "STOCK",
-    "FechaLlegada": "",
+    "FechaLlegada": "22-02-2027",
     "Seguimiento": ""
   },
   {
@@ -1492,7 +2196,7 @@ const datosComex = [
     "Cantidad": 5,
     "ETA": "08-01-2027",
     "Solicitante": "STOCK",
-    "FechaLlegada": "",
+    "FechaLlegada": "22-02-2027",
     "Seguimiento": ""
   },
   {
@@ -1503,7 +2207,7 @@ const datosComex = [
     "Cantidad": 2,
     "ETA": "17-01-2027",
     "Solicitante": "STOCK",
-    "FechaLlegada": "",
+    "FechaLlegada": "22-02-2027",
     "Seguimiento": ""
   },
   {
@@ -1514,7 +2218,7 @@ const datosComex = [
     "Cantidad": 17,
     "ETA": "18-01-2027",
     "Solicitante": "STOCK",
-    "FechaLlegada": "",
+    "FechaLlegada": "22-02-2027",
     "Seguimiento": ""
   },
   {
@@ -1525,7 +2229,7 @@ const datosComex = [
     "Cantidad": 3,
     "ETA": "31-12-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "",
+    "FechaLlegada": "22-02-2027",
     "Seguimiento": ""
   },
   {
@@ -1536,7 +2240,7 @@ const datosComex = [
     "Cantidad": 11,
     "ETA": "14-01-2027",
     "Solicitante": "STOCK",
-    "FechaLlegada": "",
+    "FechaLlegada": "22-02-2027",
     "Seguimiento": ""
   },
   {
@@ -1547,7 +2251,7 @@ const datosComex = [
     "Cantidad": 4,
     "ETA": "14-01-2027",
     "Solicitante": "STOCK",
-    "FechaLlegada": "",
+    "FechaLlegada": "22-02-2027",
     "Seguimiento": ""
   },
   {
@@ -1558,7 +2262,7 @@ const datosComex = [
     "Cantidad": 5,
     "ETA": "15-01-2027",
     "Solicitante": "STOCK",
-    "FechaLlegada": "",
+    "FechaLlegada": "22-02-2027",
     "Seguimiento": ""
   },
   {
@@ -1569,7 +2273,7 @@ const datosComex = [
     "Cantidad": 2,
     "ETA": "17-01-2027",
     "Solicitante": "STOCK",
-    "FechaLlegada": "",
+    "FechaLlegada": "22-02-2027",
     "Seguimiento": ""
   },
   {
@@ -1580,7 +2284,7 @@ const datosComex = [
     "Cantidad": 2,
     "ETA": "14-01-2027",
     "Solicitante": "STOCK",
-    "FechaLlegada": "",
+    "FechaLlegada": "22-02-2027",
     "Seguimiento": ""
   },
   {
@@ -1591,7 +2295,7 @@ const datosComex = [
     "Cantidad": 3,
     "ETA": "17-01-2027",
     "Solicitante": "STOCK",
-    "FechaLlegada": "",
+    "FechaLlegada": "22-02-2027",
     "Seguimiento": ""
   },
   {
@@ -2438,7 +3142,7 @@ const datosComex = [
     "Cantidad": 8,
     "ETA": "25-12-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "18-12-2026",
+    "FechaLlegada": "21-12-2026",
     "Seguimiento": "BR525228874"
   },
   {
@@ -2449,7 +3153,7 @@ const datosComex = [
     "Cantidad": 10,
     "ETA": "15-12-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "18-12-2026",
+    "FechaLlegada": "21-12-2026",
     "Seguimiento": "BR525228874"
   },
   {
@@ -2460,7 +3164,7 @@ const datosComex = [
     "Cantidad": 17,
     "ETA": "25-12-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "18-12-2026",
+    "FechaLlegada": "21-12-2026",
     "Seguimiento": "BR525228874"
   },
   {
@@ -2471,7 +3175,7 @@ const datosComex = [
     "Cantidad": 10,
     "ETA": "25-12-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "18-12-2026",
+    "FechaLlegada": "21-12-2026",
     "Seguimiento": "BR525228874"
   },
   {
@@ -2493,7 +3197,7 @@ const datosComex = [
     "Cantidad": 3,
     "ETA": "15-12-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "18-12-2026",
+    "FechaLlegada": "21-12-2026",
     "Seguimiento": "BR525228874"
   },
   {
@@ -2504,7 +3208,7 @@ const datosComex = [
     "Cantidad": 3,
     "ETA": "23-12-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "18-12-2026",
+    "FechaLlegada": "21-12-2026",
     "Seguimiento": "BR525228874"
   },
   {
@@ -2515,7 +3219,7 @@ const datosComex = [
     "Cantidad": 3,
     "ETA": "15-12-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "18-12-2026",
+    "FechaLlegada": "21-12-2026",
     "Seguimiento": "BR525228874"
   },
   {
@@ -5815,8 +6519,8 @@ const datosComex = [
     "Cantidad": 56,
     "ETA": "03-12-2026",
     "Solicitante": "4000020949",
-    "FechaLlegada": "",
-    "Seguimiento": ""
+    "FechaLlegada": "02-01-2027",
+    "Seguimiento": "HMMU2352675"
   },
   {
     "OrdenCompra": 5500009967,
@@ -5826,8 +6530,8 @@ const datosComex = [
     "Cantidad": 244,
     "ETA": "03-12-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "",
-    "Seguimiento": ""
+    "FechaLlegada": "02-01-2027",
+    "Seguimiento": "HMMU2352675"
   },
   {
     "OrdenCompra": 5500009967,
@@ -5837,8 +6541,8 @@ const datosComex = [
     "Cantidad": 1,
     "ETA": "03-12-2026",
     "Solicitante": "2000035136",
-    "FechaLlegada": "",
-    "Seguimiento": ""
+    "FechaLlegada": "02-01-2027",
+    "Seguimiento": "HMMU2352675"
   },
   {
     "OrdenCompra": 5500009967,
@@ -5848,8 +6552,8 @@ const datosComex = [
     "Cantidad": 1,
     "ETA": "03-12-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "",
-    "Seguimiento": ""
+    "FechaLlegada": "02-01-2027",
+    "Seguimiento": "HMMU2352675"
   },
   {
     "OrdenCompra": 5500009967,
@@ -5859,8 +6563,8 @@ const datosComex = [
     "Cantidad": 59,
     "ETA": "03-12-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "",
-    "Seguimiento": ""
+    "FechaLlegada": "02-01-2027",
+    "Seguimiento": "HMMU2352675"
   },
   {
     "OrdenCompra": 5500009967,
@@ -5870,8 +6574,8 @@ const datosComex = [
     "Cantidad": 32,
     "ETA": "03-12-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "",
-    "Seguimiento": ""
+    "FechaLlegada": "02-01-2027",
+    "Seguimiento": "HMMU2352675"
   },
   {
     "OrdenCompra": 5500009967,
@@ -5881,8 +6585,8 @@ const datosComex = [
     "Cantidad": 11,
     "ETA": "03-12-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "",
-    "Seguimiento": ""
+    "FechaLlegada": "02-01-2027",
+    "Seguimiento": "HMMU2352675"
   },
   {
     "OrdenCompra": 5500009967,
@@ -5892,8 +6596,8 @@ const datosComex = [
     "Cantidad": 18,
     "ETA": "03-12-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "",
-    "Seguimiento": ""
+    "FechaLlegada": "02-01-2027",
+    "Seguimiento": "HMMU2352675"
   },
   {
     "OrdenCompra": 5500009967,
@@ -5903,8 +6607,8 @@ const datosComex = [
     "Cantidad": 35,
     "ETA": "03-12-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "",
-    "Seguimiento": ""
+    "FechaLlegada": "02-01-2027",
+    "Seguimiento": "HMMU2352675"
   },
   {
     "OrdenCompra": 5500009967,
@@ -5914,8 +6618,8 @@ const datosComex = [
     "Cantidad": 15,
     "ETA": "03-12-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "",
-    "Seguimiento": ""
+    "FechaLlegada": "02-01-2027",
+    "Seguimiento": "HMMU2352675"
   },
   {
     "OrdenCompra": 5500009967,
@@ -5925,8 +6629,8 @@ const datosComex = [
     "Cantidad": 24,
     "ETA": "03-12-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "",
-    "Seguimiento": ""
+    "FechaLlegada": "02-01-2027",
+    "Seguimiento": "HMMU2352675"
   },
   {
     "OrdenCompra": 5500009967,
@@ -5936,8 +6640,8 @@ const datosComex = [
     "Cantidad": 57,
     "ETA": "03-12-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "",
-    "Seguimiento": ""
+    "FechaLlegada": "02-01-2027",
+    "Seguimiento": "HMMU2352675"
   },
   {
     "OrdenCompra": 5500009967,
@@ -5947,8 +6651,8 @@ const datosComex = [
     "Cantidad": 52,
     "ETA": "03-12-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "",
-    "Seguimiento": ""
+    "FechaLlegada": "02-01-2027",
+    "Seguimiento": "HMMU2352675"
   },
   {
     "OrdenCompra": 5500009967,
@@ -5958,8 +6662,8 @@ const datosComex = [
     "Cantidad": 15,
     "ETA": "03-12-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "",
-    "Seguimiento": ""
+    "FechaLlegada": "02-01-2027",
+    "Seguimiento": "HMMU2352675"
   },
   {
     "OrdenCompra": 5500009967,
@@ -5969,8 +6673,8 @@ const datosComex = [
     "Cantidad": 3,
     "ETA": "03-12-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "",
-    "Seguimiento": ""
+    "FechaLlegada": "02-01-2027",
+    "Seguimiento": "HMMU2352675"
   },
   {
     "OrdenCompra": 5500009967,
@@ -5980,8 +6684,8 @@ const datosComex = [
     "Cantidad": 12,
     "ETA": "03-12-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "",
-    "Seguimiento": ""
+    "FechaLlegada": "02-01-2027",
+    "Seguimiento": "HMMU2352675"
   },
   {
     "OrdenCompra": 5500009967,
@@ -5991,8 +6695,8 @@ const datosComex = [
     "Cantidad": 2,
     "ETA": "03-12-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "",
-    "Seguimiento": ""
+    "FechaLlegada": "02-01-2027",
+    "Seguimiento": "HMMU2352675"
   },
   {
     "OrdenCompra": 5500009967,
@@ -6002,8 +6706,8 @@ const datosComex = [
     "Cantidad": 18,
     "ETA": "03-12-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "",
-    "Seguimiento": ""
+    "FechaLlegada": "02-01-2027",
+    "Seguimiento": "HMMU2352675"
   },
   {
     "OrdenCompra": 5500009967,
@@ -6013,8 +6717,8 @@ const datosComex = [
     "Cantidad": 34,
     "ETA": "03-12-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "",
-    "Seguimiento": ""
+    "FechaLlegada": "02-01-2027",
+    "Seguimiento": "HMMU2352675"
   },
   {
     "OrdenCompra": 5500009967,
@@ -6024,8 +6728,8 @@ const datosComex = [
     "Cantidad": 2,
     "ETA": "03-12-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "",
-    "Seguimiento": ""
+    "FechaLlegada": "02-01-2027",
+    "Seguimiento": "HMMU2352675"
   },
   {
     "OrdenCompra": 5500009967,
@@ -6035,8 +6739,8 @@ const datosComex = [
     "Cantidad": 30,
     "ETA": "03-12-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "",
-    "Seguimiento": ""
+    "FechaLlegada": "02-01-2027",
+    "Seguimiento": "HMMU2352675"
   },
   {
     "OrdenCompra": 5500009967,
@@ -6046,8 +6750,8 @@ const datosComex = [
     "Cantidad": 24,
     "ETA": "03-12-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "",
-    "Seguimiento": ""
+    "FechaLlegada": "02-01-2027",
+    "Seguimiento": "HMMU2352675"
   },
   {
     "OrdenCompra": 5500009967,
@@ -6057,8 +6761,8 @@ const datosComex = [
     "Cantidad": 11,
     "ETA": "03-12-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "",
-    "Seguimiento": ""
+    "FechaLlegada": "02-01-2027",
+    "Seguimiento": "HMMU2352675"
   },
   {
     "OrdenCompra": 5500009967,
@@ -6068,8 +6772,8 @@ const datosComex = [
     "Cantidad": 3,
     "ETA": "03-12-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "",
-    "Seguimiento": ""
+    "FechaLlegada": "02-01-2027",
+    "Seguimiento": "HMMU2352675"
   },
   {
     "OrdenCompra": 5500009958,
@@ -8026,7 +8730,7 @@ const datosComex = [
     "Cantidad": 1,
     "ETA": "28-09-2026",
     "Solicitante": "2000032747",
-    "FechaLlegada": "24-12-2026",
+    "FechaLlegada": "31-12-2026",
     "Seguimiento": "CANB39982"
   },
   {
@@ -8037,7 +8741,7 @@ const datosComex = [
     "Cantidad": 11,
     "ETA": "28-09-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "24-12-2026",
+    "FechaLlegada": "31-12-2026",
     "Seguimiento": "CANB39982"
   },
   {
@@ -8048,7 +8752,7 @@ const datosComex = [
     "Cantidad": 2,
     "ETA": "28-09-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "24-12-2026",
+    "FechaLlegada": "31-12-2026",
     "Seguimiento": "CANB39982"
   },
   {
@@ -8059,7 +8763,7 @@ const datosComex = [
     "Cantidad": 2,
     "ETA": "28-09-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "24-12-2026",
+    "FechaLlegada": "31-12-2026",
     "Seguimiento": "CANB39982"
   },
   {
@@ -8070,7 +8774,7 @@ const datosComex = [
     "Cantidad": 2,
     "ETA": "28-09-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "24-12-2026",
+    "FechaLlegada": "31-12-2026",
     "Seguimiento": "CANB39982"
   },
   {
@@ -8081,7 +8785,7 @@ const datosComex = [
     "Cantidad": 2,
     "ETA": "28-09-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "24-12-2026",
+    "FechaLlegada": "31-12-2026",
     "Seguimiento": "CANB39982"
   },
   {
@@ -8092,7 +8796,7 @@ const datosComex = [
     "Cantidad": 9,
     "ETA": "28-09-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "24-12-2026",
+    "FechaLlegada": "31-12-2026",
     "Seguimiento": "CANB39982"
   },
   {
@@ -8103,7 +8807,7 @@ const datosComex = [
     "Cantidad": 1,
     "ETA": "28-09-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "24-12-2026",
+    "FechaLlegada": "31-12-2026",
     "Seguimiento": "CANB39982"
   },
   {
@@ -8114,7 +8818,7 @@ const datosComex = [
     "Cantidad": 7,
     "ETA": "28-09-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "24-12-2026",
+    "FechaLlegada": "31-12-2026",
     "Seguimiento": "CANB39982"
   },
   {
@@ -8125,7 +8829,7 @@ const datosComex = [
     "Cantidad": 4,
     "ETA": "28-09-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "24-12-2026",
+    "FechaLlegada": "31-12-2026",
     "Seguimiento": "CANB39982"
   },
   {
@@ -8136,7 +8840,7 @@ const datosComex = [
     "Cantidad": 4,
     "ETA": "28-09-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "24-12-2026",
+    "FechaLlegada": "31-12-2026",
     "Seguimiento": "CANB39982"
   },
   {
@@ -8147,7 +8851,7 @@ const datosComex = [
     "Cantidad": 2,
     "ETA": "28-09-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "24-12-2026",
+    "FechaLlegada": "31-12-2026",
     "Seguimiento": "CANB39982"
   },
   {
@@ -8158,7 +8862,7 @@ const datosComex = [
     "Cantidad": 8,
     "ETA": "28-09-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "24-12-2026",
+    "FechaLlegada": "31-12-2026",
     "Seguimiento": "CANB39982"
   },
   {
@@ -8169,8 +8873,8 @@ const datosComex = [
     "Cantidad": 10,
     "ETA": "28-09-2026",
     "Solicitante": "CRITICO",
-    "FechaLlegada": "01-01-2027",
-    "Seguimiento": "1078344635"
+    "FechaLlegada": "08-01-2027",
+    "Seguimiento": "CMAU7480457"
   },
   {
     "OrdenCompra": 5500009294,
@@ -8180,8 +8884,8 @@ const datosComex = [
     "Cantidad": 75,
     "ETA": "28-09-2026",
     "Solicitante": "CRITICO",
-    "FechaLlegada": "01-01-2027",
-    "Seguimiento": "1078344635"
+    "FechaLlegada": "08-01-2027",
+    "Seguimiento": "CMAU7480457"
   },
   {
     "OrdenCompra": 5500009294,
@@ -8191,8 +8895,8 @@ const datosComex = [
     "Cantidad": 10,
     "ETA": "28-09-2026",
     "Solicitante": "CRITICO",
-    "FechaLlegada": "01-01-2027",
-    "Seguimiento": "1078344635"
+    "FechaLlegada": "08-01-2027",
+    "Seguimiento": "CMAU7480457"
   },
   {
     "OrdenCompra": 5500009294,
@@ -8202,8 +8906,8 @@ const datosComex = [
     "Cantidad": 10,
     "ETA": "28-09-2026",
     "Solicitante": "CRITICO",
-    "FechaLlegada": "01-01-2027",
-    "Seguimiento": "1078344635"
+    "FechaLlegada": "08-01-2027",
+    "Seguimiento": "CMAU7480457"
   },
   {
     "OrdenCompra": 5500009294,
@@ -8213,8 +8917,8 @@ const datosComex = [
     "Cantidad": 30,
     "ETA": "28-09-2026",
     "Solicitante": "CRITICO",
-    "FechaLlegada": "01-01-2027",
-    "Seguimiento": "1078344635"
+    "FechaLlegada": "08-01-2027",
+    "Seguimiento": "CMAU7480457"
   },
   {
     "OrdenCompra": 5500009294,
@@ -8224,8 +8928,8 @@ const datosComex = [
     "Cantidad": 30,
     "ETA": "28-09-2026",
     "Solicitante": "CRITICO",
-    "FechaLlegada": "01-01-2027",
-    "Seguimiento": "1078344635"
+    "FechaLlegada": "08-01-2027",
+    "Seguimiento": "CMAU7480457"
   },
   {
     "OrdenCompra": 5500009294,
@@ -8235,8 +8939,8 @@ const datosComex = [
     "Cantidad": 90,
     "ETA": "28-09-2026",
     "Solicitante": "CRITICO",
-    "FechaLlegada": "01-01-2027",
-    "Seguimiento": "1078344635"
+    "FechaLlegada": "08-01-2027",
+    "Seguimiento": "CMAU7480457"
   },
   {
     "OrdenCompra": 5500009294,
@@ -8246,8 +8950,8 @@ const datosComex = [
     "Cantidad": 20,
     "ETA": "28-09-2026",
     "Solicitante": "CRITICO",
-    "FechaLlegada": "01-01-2027",
-    "Seguimiento": "1078344635"
+    "FechaLlegada": "08-01-2027",
+    "Seguimiento": "CMAU7480457"
   },
   {
     "OrdenCompra": 5500009294,
@@ -8257,8 +8961,8 @@ const datosComex = [
     "Cantidad": 20,
     "ETA": "28-09-2026",
     "Solicitante": "CRITICO",
-    "FechaLlegada": "01-01-2027",
-    "Seguimiento": "1078344635"
+    "FechaLlegada": "08-01-2027",
+    "Seguimiento": "CMAU7480457"
   },
   {
     "OrdenCompra": 5500009294,
@@ -8268,8 +8972,8 @@ const datosComex = [
     "Cantidad": 2,
     "ETA": "28-09-2026",
     "Solicitante": "CRITICO",
-    "FechaLlegada": "01-01-2027",
-    "Seguimiento": "1078344635"
+    "FechaLlegada": "08-01-2027",
+    "Seguimiento": "CMAU7480457"
   },
   {
     "OrdenCompra": 5500009294,
@@ -8279,8 +8983,8 @@ const datosComex = [
     "Cantidad": 1,
     "ETA": "28-09-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "01-01-2027",
-    "Seguimiento": "1078344635"
+    "FechaLlegada": "08-01-2027",
+    "Seguimiento": "CMAU7480457"
   },
   {
     "OrdenCompra": 5500009294,
@@ -8290,8 +8994,8 @@ const datosComex = [
     "Cantidad": 1,
     "ETA": "28-09-2026",
     "Solicitante": "CRITICO",
-    "FechaLlegada": "01-01-2027",
-    "Seguimiento": "1078344635"
+    "FechaLlegada": "08-01-2027",
+    "Seguimiento": "CMAU7480457"
   },
   {
     "OrdenCompra": 5500009294,
@@ -8301,8 +9005,8 @@ const datosComex = [
     "Cantidad": 4,
     "ETA": "28-09-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "01-01-2027",
-    "Seguimiento": "1078344635"
+    "FechaLlegada": "08-01-2027",
+    "Seguimiento": "CMAU7480457"
   },
   {
     "OrdenCompra": 5500009294,
@@ -8312,8 +9016,8 @@ const datosComex = [
     "Cantidad": 10,
     "ETA": "28-09-2026",
     "Solicitante": "CRITICO",
-    "FechaLlegada": "01-01-2027",
-    "Seguimiento": "1078344635"
+    "FechaLlegada": "08-01-2027",
+    "Seguimiento": "CMAU7480457"
   },
   {
     "OrdenCompra": 5500009294,
@@ -8323,8 +9027,8 @@ const datosComex = [
     "Cantidad": 500,
     "ETA": "28-09-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "01-01-2027",
-    "Seguimiento": "1078344635"
+    "FechaLlegada": "08-01-2027",
+    "Seguimiento": "CMAU7480457"
   },
   {
     "OrdenCompra": 5500009294,
@@ -8334,8 +9038,8 @@ const datosComex = [
     "Cantidad": 3,
     "ETA": "28-09-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "01-01-2027",
-    "Seguimiento": "1078344635"
+    "FechaLlegada": "08-01-2027",
+    "Seguimiento": "CMAU7480457"
   },
   {
     "OrdenCompra": 5500009294,
@@ -8345,8 +9049,8 @@ const datosComex = [
     "Cantidad": 20,
     "ETA": "28-09-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "01-01-2027",
-    "Seguimiento": "1078344635"
+    "FechaLlegada": "08-01-2027",
+    "Seguimiento": "CMAU7480457"
   },
   {
     "OrdenCompra": 5500009294,
@@ -8356,8 +9060,8 @@ const datosComex = [
     "Cantidad": 8,
     "ETA": "28-09-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "01-01-2027",
-    "Seguimiento": "1078344635"
+    "FechaLlegada": "08-01-2027",
+    "Seguimiento": "CMAU7480457"
   },
   {
     "OrdenCompra": 5500009294,
@@ -8367,8 +9071,8 @@ const datosComex = [
     "Cantidad": 6,
     "ETA": "28-09-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "01-01-2027",
-    "Seguimiento": "1078344635"
+    "FechaLlegada": "08-01-2027",
+    "Seguimiento": "CMAU7480457"
   },
   {
     "OrdenCompra": 5500009294,
@@ -8378,8 +9082,8 @@ const datosComex = [
     "Cantidad": 25,
     "ETA": "28-09-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "01-01-2027",
-    "Seguimiento": "1078344635"
+    "FechaLlegada": "08-01-2027",
+    "Seguimiento": "CMAU7480457"
   },
   {
     "OrdenCompra": 5500009190,
@@ -8434,7 +9138,7 @@ const datosComex = [
     "ETA": "10-09-2026",
     "Solicitante": "STOCK",
     "FechaLlegada": "04-02-2027",
-    "Seguimiento": "CANB45379"
+    "Seguimiento": "HMMU4418920"
   },
   {
     "OrdenCompra": 5500009098,
@@ -8445,7 +9149,7 @@ const datosComex = [
     "ETA": "10-09-2026",
     "Solicitante": "STOCK",
     "FechaLlegada": "04-02-2027",
-    "Seguimiento": "CANB45379"
+    "Seguimiento": "HMMU4418920"
   },
   {
     "OrdenCompra": 5500009098,
@@ -8456,7 +9160,7 @@ const datosComex = [
     "ETA": "10-09-2026",
     "Solicitante": "STOCK",
     "FechaLlegada": "04-02-2027",
-    "Seguimiento": "CANB45379"
+    "Seguimiento": "HMMU4418920"
   },
   {
     "OrdenCompra": 5500009098,
@@ -8467,7 +9171,7 @@ const datosComex = [
     "ETA": "10-09-2026",
     "Solicitante": "STOCK",
     "FechaLlegada": "04-02-2027",
-    "Seguimiento": "CANB45379"
+    "Seguimiento": "HMMU4418920"
   },
   {
     "OrdenCompra": 5500009098,
@@ -8478,7 +9182,7 @@ const datosComex = [
     "ETA": "10-09-2026",
     "Solicitante": "STOCK",
     "FechaLlegada": "04-02-2027",
-    "Seguimiento": "CANB45379"
+    "Seguimiento": "HMMU4418920"
   },
   {
     "OrdenCompra": 5500009098,
@@ -8489,7 +9193,7 @@ const datosComex = [
     "ETA": "10-09-2026",
     "Solicitante": "STOCK",
     "FechaLlegada": "04-02-2027",
-    "Seguimiento": "CANB45379"
+    "Seguimiento": "HMMU4418920"
   },
   {
     "OrdenCompra": 5500009098,
@@ -8500,7 +9204,7 @@ const datosComex = [
     "ETA": "10-09-2026",
     "Solicitante": "STOCK",
     "FechaLlegada": "04-02-2027",
-    "Seguimiento": "CANB45379"
+    "Seguimiento": "HMMU4418920"
   },
   {
     "OrdenCompra": 5500009098,
@@ -8511,7 +9215,7 @@ const datosComex = [
     "ETA": "10-09-2026",
     "Solicitante": "STOCK",
     "FechaLlegada": "04-02-2027",
-    "Seguimiento": "CANB45379"
+    "Seguimiento": "HMMU4418920"
   },
   {
     "OrdenCompra": 5500009098,
@@ -8522,7 +9226,7 @@ const datosComex = [
     "ETA": "10-09-2026",
     "Solicitante": "STOCK",
     "FechaLlegada": "04-02-2027",
-    "Seguimiento": "CANB45379"
+    "Seguimiento": "HMMU4418920"
   },
   {
     "OrdenCompra": 5500009098,
@@ -8533,7 +9237,7 @@ const datosComex = [
     "ETA": "10-09-2026",
     "Solicitante": "STOCK",
     "FechaLlegada": "04-02-2027",
-    "Seguimiento": "CANB45379"
+    "Seguimiento": "HMMU4418920"
   },
   {
     "OrdenCompra": 5500009098,
@@ -8544,7 +9248,7 @@ const datosComex = [
     "ETA": "10-09-2026",
     "Solicitante": "STOCK",
     "FechaLlegada": "04-02-2027",
-    "Seguimiento": "CANB45379"
+    "Seguimiento": "HMMU4418920"
   },
   {
     "OrdenCompra": 5500009098,
@@ -8555,7 +9259,7 @@ const datosComex = [
     "ETA": "10-09-2026",
     "Solicitante": "STOCK",
     "FechaLlegada": "04-02-2027",
-    "Seguimiento": "CANB45379"
+    "Seguimiento": "HMMU4418920"
   },
   {
     "OrdenCompra": 5500009098,
@@ -8566,7 +9270,7 @@ const datosComex = [
     "ETA": "10-09-2026",
     "Solicitante": "STOCK",
     "FechaLlegada": "04-02-2027",
-    "Seguimiento": "CANB45379"
+    "Seguimiento": "HMMU4418920"
   },
   {
     "OrdenCompra": 5500009098,
@@ -8577,7 +9281,7 @@ const datosComex = [
     "ETA": "10-09-2026",
     "Solicitante": "STOCK",
     "FechaLlegada": "04-02-2027",
-    "Seguimiento": "CANB45379"
+    "Seguimiento": "HMMU4418920"
   },
   {
     "OrdenCompra": 5500009098,
@@ -8588,7 +9292,7 @@ const datosComex = [
     "ETA": "10-09-2026",
     "Solicitante": "STOCK",
     "FechaLlegada": "04-02-2027",
-    "Seguimiento": "CANB45379"
+    "Seguimiento": "HMMU4418920"
   },
   {
     "OrdenCompra": 5500009098,
@@ -8599,7 +9303,7 @@ const datosComex = [
     "ETA": "10-09-2026",
     "Solicitante": "STOCK",
     "FechaLlegada": "04-02-2027",
-    "Seguimiento": "CANB45379"
+    "Seguimiento": "HMMU4418920"
   },
   {
     "OrdenCompra": 5500009098,
@@ -8610,7 +9314,7 @@ const datosComex = [
     "ETA": "10-09-2026",
     "Solicitante": "STOCK",
     "FechaLlegada": "04-02-2027",
-    "Seguimiento": "CANB45379"
+    "Seguimiento": "HMMU4418920"
   },
   {
     "OrdenCompra": 5500009098,
@@ -8621,7 +9325,7 @@ const datosComex = [
     "ETA": "10-09-2026",
     "Solicitante": "STOCK",
     "FechaLlegada": "04-02-2027",
-    "Seguimiento": "CANB45379"
+    "Seguimiento": "HMMU4418920"
   },
   {
     "OrdenCompra": 5500009098,
@@ -8632,7 +9336,7 @@ const datosComex = [
     "ETA": "10-09-2026",
     "Solicitante": "STOCK",
     "FechaLlegada": "04-02-2027",
-    "Seguimiento": "CANB45379"
+    "Seguimiento": "HMMU4418920"
   },
   {
     "OrdenCompra": 5500009098,
@@ -8643,7 +9347,7 @@ const datosComex = [
     "ETA": "10-09-2026",
     "Solicitante": "STOCK",
     "FechaLlegada": "04-02-2027",
-    "Seguimiento": "CANB45379"
+    "Seguimiento": "HMMU4418920"
   },
   {
     "OrdenCompra": 5500009098,
@@ -8654,7 +9358,7 @@ const datosComex = [
     "ETA": "10-09-2026",
     "Solicitante": "STOCK",
     "FechaLlegada": "04-02-2027",
-    "Seguimiento": "CANB45379"
+    "Seguimiento": "HMMU4418920"
   },
   {
     "OrdenCompra": 5500009098,
@@ -8665,7 +9369,7 @@ const datosComex = [
     "ETA": "10-09-2026",
     "Solicitante": "STOCK",
     "FechaLlegada": "04-02-2027",
-    "Seguimiento": "CANB45379"
+    "Seguimiento": "HMMU4418920"
   },
   {
     "OrdenCompra": 5500009098,
@@ -8676,7 +9380,7 @@ const datosComex = [
     "ETA": "10-09-2026",
     "Solicitante": "STOCK",
     "FechaLlegada": "04-02-2027",
-    "Seguimiento": "CANB45379"
+    "Seguimiento": "HMMU4418920"
   },
   {
     "OrdenCompra": 5500009098,
@@ -8687,7 +9391,7 @@ const datosComex = [
     "ETA": "10-09-2026",
     "Solicitante": "STOCK",
     "FechaLlegada": "04-02-2027",
-    "Seguimiento": "CANB45379"
+    "Seguimiento": "HMMU4418920"
   },
   {
     "OrdenCompra": 5500009098,
@@ -8698,7 +9402,7 @@ const datosComex = [
     "ETA": "10-09-2026",
     "Solicitante": "STOCK",
     "FechaLlegada": "04-02-2027",
-    "Seguimiento": "CANB45379"
+    "Seguimiento": "HMMU4418920"
   },
   {
     "OrdenCompra": 5500009098,
@@ -8709,7 +9413,7 @@ const datosComex = [
     "ETA": "10-09-2026",
     "Solicitante": "STOCK",
     "FechaLlegada": "04-02-2027",
-    "Seguimiento": "CANB45379"
+    "Seguimiento": "HMMU4418920"
   },
   {
     "OrdenCompra": 5500009098,
@@ -8720,7 +9424,7 @@ const datosComex = [
     "ETA": "10-09-2026",
     "Solicitante": "STOCK",
     "FechaLlegada": "04-02-2027",
-    "Seguimiento": "CANB45379"
+    "Seguimiento": "HMMU4418920"
   },
   {
     "OrdenCompra": 5500009098,
@@ -8731,7 +9435,7 @@ const datosComex = [
     "ETA": "10-09-2026",
     "Solicitante": "STOCK",
     "FechaLlegada": "04-02-2027",
-    "Seguimiento": "CANB45379"
+    "Seguimiento": "HMMU4418920"
   },
   {
     "OrdenCompra": 5500009098,
@@ -8742,7 +9446,7 @@ const datosComex = [
     "ETA": "10-09-2026",
     "Solicitante": "STOCK",
     "FechaLlegada": "04-02-2027",
-    "Seguimiento": "CANB45379"
+    "Seguimiento": "HMMU4418920"
   },
   {
     "OrdenCompra": 5500009057,
@@ -9093,8 +9797,8 @@ const datosComex = [
     "Cantidad": 2,
     "ETA": "03-08-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "02-12-2026",
-    "Seguimiento": "WUHA34478"
+    "FechaLlegada": "",
+    "Seguimiento": ""
   },
   {
     "OrdenCompra": 5500008785,
@@ -9104,8 +9808,8 @@ const datosComex = [
     "Cantidad": 6,
     "ETA": "03-08-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "21-12-2026",
-    "Seguimiento": "GAOU6184689"
+    "FechaLlegada": "",
+    "Seguimiento": ""
   },
   {
     "OrdenCompra": 5500008785,
@@ -9115,8 +9819,8 @@ const datosComex = [
     "Cantidad": 13,
     "ETA": "03-08-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "21-12-2026",
-    "Seguimiento": "GAOU6184689"
+    "FechaLlegada": "",
+    "Seguimiento": ""
   },
   {
     "OrdenCompra": 5500008785,
@@ -9126,8 +9830,8 @@ const datosComex = [
     "Cantidad": 40,
     "ETA": "03-08-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "02-12-2026",
-    "Seguimiento": "WUHA34478"
+    "FechaLlegada": "",
+    "Seguimiento": ""
   },
   {
     "OrdenCompra": 5500008558,
@@ -9170,8 +9874,8 @@ const datosComex = [
     "Cantidad": 3,
     "ETA": "06-07-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "23-01-2027",
-    "Seguimiento": "5500009700"
+    "FechaLlegada": "19-02-2027",
+    "Seguimiento": "UETU6577671"
   },
   {
     "OrdenCompra": 5500008539,
@@ -9181,8 +9885,8 @@ const datosComex = [
     "Cantidad": 1,
     "ETA": "06-07-2026",
     "Solicitante": "STOCK",
-    "FechaLlegada": "23-01-2027",
-    "Seguimiento": "5500009700"
+    "FechaLlegada": "19-02-2027",
+    "Seguimiento": "UETU6577671"
   },
   {
     "OrdenCompra": 5500007961,
