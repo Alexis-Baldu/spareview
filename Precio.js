@@ -60613,6 +60613,13 @@ const precioData = [
     "precio30": ""
   },
   {
+    "codigoSAP": 509863,
+    "precio24": "$208.152",
+    "precio28": "$181.002",
+    "precio29": "$208.152",
+    "precio30": ""
+  },
+  {
     "codigoSAP": 509881,
     "precio24": "$3.090",
     "precio28": "",

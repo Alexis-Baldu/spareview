@@ -70347,14 +70347,14 @@ window.repuestos = [
     "descripcion": "JUEGO COST. DCH. SVT CHA",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "18-12-2026",
-    "Proveedor": ""
+    "Proveedor": "642657"
   },
   {
     "codigoSAP": 510045,
     "descripcion": "JUEGO COST. IZQ. SVT CHA",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "18-12-2026",
-    "Proveedor": ""
+    "Proveedor": "642657"
   },
   {
     "codigoSAP": 510046,
@@ -70684,5 +70684,397 @@ window.repuestos = [
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "19-12-2026",
     "Proveedor": "640102"
+  },
+  {
+    "codigoSAP": 510093,
+    "descripcion": "Parachoque Vidrio Puerta Interior 0CK071",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "22-12-2026",
+    "Proveedor": "640068"
+  },
+  {
+    "codigoSAP": 510094,
+    "descripcion": "Entrada De Agua/Medidor De Flujo 0CK9EY",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "22-12-2026",
+    "Proveedor": "640068"
+  },
+  {
+    "codigoSAP": 510095,
+    "descripcion": "Motor De Ventilador 400-480 V",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "22-12-2026",
+    "Proveedor": "640188"
+  },
+  {
+    "codigoSAP": 510096,
+    "descripcion": "Tornillo de ajuste 1,25mm",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "640068"
+  },
+  {
+    "codigoSAP": 510097,
+    "descripcion": "Soporte de montaje F 22.00.722",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "640188"
+  },
+  {
+    "codigoSAP": 510098,
+    "descripcion": "BOMBA DESCARGA (BYM-102X)",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "640066"
+  },
+  {
+    "codigoSAP": 510099,
+    "descripcion": "SONDA TEMPERATURA NTC 3M MICROPROCESADOR",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510100,
+    "descripcion": "INTERRUPTOR ON-OFF VERDE 220V",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510101,
+    "descripcion": "KIT DESAGUE",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510102,
+    "descripcion": "COMPRESOR TL4CL DANFOSS R404A",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510103,
+    "descripcion": "CONDENSADOR 8X3 CON BAFLE",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510104,
+    "descripcion": "MOTOVENTILADOR AC 10W 220V 50/60HZ",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510105,
+    "descripcion": "ASPA 200MM 34º MOTOVENTILADOR",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510106,
+    "descripcion": "MICRO 1 RELE 230V",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510107,
+    "descripcion": "VENTILADOR RESERVA CALIENTE",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510108,
+    "descripcion": "TERMOSTATO SEGURIDAD 110ºC",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510109,
+    "descripcion": "CONTROLADOR 2 RELE 230V BOTON LUZ",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510110,
+    "descripcion": "INTERRUPTOR ON-OFF NARANJA ILUMINACION",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510111,
+    "descripcion": "RESISTENCIA INTERIOR CAMARA 1000W",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510112,
+    "descripcion": "RESISTENCIA INTERIOR CAMARA 2000W",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510113,
+    "descripcion": "COMPRESOR NT6224GK ASPERA",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510114,
+    "descripcion": "CONDENSADOR 11X4 DOBLE L.A. 570MM",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510115,
+    "descripcion": "EVAPORADOR VITRINA ABIERTA 1125",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510116,
+    "descripcion": "MOTOVENTILADOR AC 18W 220V 50/60HZ",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510117,
+    "descripcion": "VENTILADOR EVAPORADOR",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510118,
+    "descripcion": "ASPA 254MM 28º MOTOVENTILADOR",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510119,
+    "descripcion": "DESHIDRATADOR CERAMICO",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510120,
+    "descripcion": "VALVULA EXPANSION TS2 R404A",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510121,
+    "descripcion": "RECIPIENTE LIQUIDO C-25 1,1 LTS",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510122,
+    "descripcion": "VALVULA SOLENOIDE 1/4",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510123,
+    "descripcion": "CONTROLADOR DIXELL XR60CX 3 RELE 230V",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510124,
+    "descripcion": "COMPRESOR NT6226GK ASPERA",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510125,
+    "descripcion": "EVAPORADOR VITRINA ABIERTA 1500",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510126,
+    "descripcion": "BARRA LED 850MM PUERTA VIDRIO",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510127,
+    "descripcion": "COMPRESOR NT2170U EMBRACO R290A",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510128,
+    "descripcion": "MOTOVENTILADOR EC10W 240V 25W C:600MM",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510129,
+    "descripcion": "MOTOVENTILADOR EC18W 240V 30W C:800MM",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510130,
+    "descripcion": "MOTOVENTILADOR EM2513LN 230V 55115.21690",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510131,
+    "descripcion": "MINI PRESOSTATO CC20W",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510132,
+    "descripcion": "PRESOSTATO 21BAR 1,8M NSDHA11B70101",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510133,
+    "descripcion": "RELE POTENCIA 30A",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510134,
+    "descripcion": "CONTROLADOR 6 RELE 24V EVY234LN3EFTXXX1",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510135,
+    "descripcion": "RELE POTENCIA 24VDC 10A 1POLO NFD100",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510136,
+    "descripcion": "CONTROLADOR XW90L",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510137,
+    "descripcion": "TRANSFORMADOR LUZ LED 12V 60W LPV-60-12",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510138,
+    "descripcion": "TIRA LUZ LED FRIA 1190MM 4350LM",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510139,
+    "descripcion": "TIRA LUZ LED FRIA 1151MM IP65",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510140,
+    "descripcion": "TIRA LUZ LED FRIA 1235MM IP65",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510141,
+    "descripcion": "INTERRUPTOR SELECTOR 3P 25A A517E2000",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510142,
+    "descripcion": "TRANSFORMADOR SEGURIDAD CSE0315 24/48VAC",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510143,
+    "descripcion": "CORTINA ROLLER 1250X550MM ESTUCH 40X40MM",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510144,
+    "descripcion": "COMPRESOR NT2180U EMBRACO R290A",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510145,
+    "descripcion": "TIRA LUZ LED FRIA 1810MM 4350LM",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510146,
+    "descripcion": "TIRA LUZ LED FRIA 1776MM IP65",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510147,
+    "descripcion": "TIRA LUZ LED FRIA 1860MM IP65",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
+  },
+  {
+    "codigoSAP": 510148,
+    "descripcion": "CORTINA ROLLER 1875X550MM ESTUCH 40X40MM",
+    "tipoMaterial": "Repuesto",
+    "fechaCreacion": "23-12-2026",
+    "Proveedor": "642657"
   }
 ];

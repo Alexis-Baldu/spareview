@@ -3171,13 +3171,13 @@ const datosDespiece = [
     "codigoFabrica": "0400197",
     "codigoSAP": 500318,
     "cantidad": 1,
-    "modelo": "MBF8501CL65C"
+    "modelo": "MBF8501"
   },
   {
     "codigoFabrica": "0400197",
     "codigoSAP": 500318,
     "cantidad": 1,
-    "modelo": "MGF8406CL65C"
+    "modelo": "MGF8406"
   },
   {
     "codigoFabrica": "0400197",
@@ -3189,7 +3189,7 @@ const datosDespiece = [
     "codigoFabrica": "0400197",
     "codigoSAP": 500318,
     "cantidad": 1,
-    "modelo": "MGF8413CL65C"
+    "modelo": "MGF8413"
   },
   {
     "codigoFabrica": "0400197",
@@ -18576,16 +18576,76 @@ const datosDespiece = [
     "modelo": "VR1PS-700V"
   },
   {
-    "codigoFabrica": "101013400001R078",
+    "codigoFabrica": "R02000000023",
     "codigoSAP": 501912,
     "cantidad": 1,
     "modelo": "VF1PS-700V"
   },
   {
-    "codigoFabrica": "101013400001R078",
+    "codigoFabrica": "R02000000023",
     "codigoSAP": 501912,
     "cantidad": 1,
     "modelo": "VR1PS-700V"
+  },
+  {
+    "codigoFabrica": "R02000000023",
+    "codigoSAP": 501912,
+    "cantidad": 1,
+    "modelo": "MGF8401"
+  },
+  {
+    "codigoFabrica": "R02000000023",
+    "codigoSAP": 501912,
+    "cantidad": 1,
+    "modelo": "MGF8402"
+  },
+  {
+    "codigoFabrica": "R02000000023",
+    "codigoSAP": 501912,
+    "cantidad": 1,
+    "modelo": "MGF8408"
+  },
+  {
+    "codigoFabrica": "R02000000023",
+    "codigoSAP": 501912,
+    "cantidad": 1,
+    "modelo": "MGF8409"
+  },
+  {
+    "codigoFabrica": "R02000000023",
+    "codigoSAP": 501912,
+    "cantidad": 1,
+    "modelo": "MGF8448"
+  },
+  {
+    "codigoFabrica": "R02000000023",
+    "codigoSAP": 501912,
+    "cantidad": 1,
+    "modelo": "MGF8450"
+  },
+  {
+    "codigoFabrica": "R02000000023",
+    "codigoSAP": 501912,
+    "cantidad": 1,
+    "modelo": "MGF8451"
+  },
+  {
+    "codigoFabrica": "R02000000023",
+    "codigoSAP": 501912,
+    "cantidad": 1,
+    "modelo": "MPF8201"
+  },
+  {
+    "codigoFabrica": "R02000000023",
+    "codigoSAP": 501912,
+    "cantidad": 1,
+    "modelo": "MSF3610"
+  },
+  {
+    "codigoFabrica": "R02000000023",
+    "codigoSAP": 501912,
+    "cantidad": 1,
+    "modelo": "MSF8302"
   },
   {
     "codigoFabrica": "101013400002R701",
@@ -18768,28 +18828,52 @@ const datosDespiece = [
     "modelo": "VR2PS-1000V"
   },
   {
-    "codigoFabrica": "101013400008R023",
+    "codigoFabrica": "R03002000041",
     "codigoSAP": 501924,
     "cantidad": 1,
     "modelo": "VR1PS-700V"
   },
   {
-    "codigoFabrica": "101013400008R023",
+    "codigoFabrica": "R03002000041",
     "codigoSAP": 501924,
     "cantidad": 1,
     "modelo": "VR2PS-1000V"
   },
   {
-    "codigoFabrica": "101013400008R023",
+    "codigoFabrica": "R03002000041",
     "codigoSAP": 501924,
     "cantidad": 1,
     "modelo": "VR2PS-1400V"
   },
   {
-    "codigoFabrica": "101013400008R023",
+    "codigoFabrica": "R03002000041",
     "codigoSAP": 501924,
     "cantidad": 1,
     "modelo": "VR2PS-600"
+  },
+  {
+    "codigoFabrica": "R03002000041",
+    "codigoSAP": 501924,
+    "cantidad": 1,
+    "modelo": "MBF8506"
+  },
+  {
+    "codigoFabrica": "R03002000041",
+    "codigoSAP": 501924,
+    "cantidad": 1,
+    "modelo": "MBF8507"
+  },
+  {
+    "codigoFabrica": "R03002000041",
+    "codigoSAP": 501924,
+    "cantidad": 1,
+    "modelo": "MBF8508"
+  },
+  {
+    "codigoFabrica": "R03002000041",
+    "codigoSAP": 501924,
+    "cantidad": 1,
+    "modelo": "MKC58"
   },
   {
     "codigoFabrica": "101013400008R026",
@@ -48969,7 +49053,7 @@ const datosDespiece = [
     "codigoFabrica": "66490313",
     "codigoSAP": 505371,
     "cantidad": 1,
-    "modelo": "MGF8403GR"
+    "modelo": "MGF8403"
   },
   {
     "codigoFabrica": "66490313",
@@ -73260,6 +73344,12 @@ const datosDespiece = [
     "modelo": "IHEXAGON"
   },
   {
+    "codigoFabrica": "87.01.581S",
+    "codigoSAP": 508315,
+    "cantidad": 1,
+    "modelo": "ICP101E"
+  },
+  {
     "codigoFabrica": "87.02.006S",
     "codigoSAP": 508325,
     "cantidad": 1,
@@ -82659,19 +82749,19 @@ const datosDespiece = [
     "codigoFabrica": "W0402572",
     "codigoSAP": 509427,
     "cantidad": 4,
-    "modelo": "MPF8202GR"
+    "modelo": "MPF8202"
   },
   {
     "codigoFabrica": "W0402573",
     "codigoSAP": 509428,
     "cantidad": 2,
-    "modelo": "MPF8202GR"
+    "modelo": "MPF8202"
   },
   {
     "codigoFabrica": "11020-201",
     "codigoSAP": 509429,
     "cantidad": 9,
-    "modelo": "MPF8202GR"
+    "modelo": "MPF8202"
   },
   {
     "codigoFabrica": "2021209203",
@@ -86031,13 +86121,13 @@ const datosDespiece = [
     "codigoFabrica": "",
     "codigoSAP": 509650,
     "cantidad": 1,
-    "modelo": "MBF8501CL65C"
+    "modelo": "MBF8501"
   },
   {
     "codigoFabrica": "",
     "codigoSAP": 509650,
     "cantidad": 1,
-    "modelo": "MGF8406CL65C"
+    "modelo": "MGF8406"
   },
   {
     "codigoFabrica": "",
@@ -86049,7 +86139,7 @@ const datosDespiece = [
     "codigoFabrica": "",
     "codigoSAP": 509650,
     "cantidad": 1,
-    "modelo": "MGF8413CL65C"
+    "modelo": "MGF8413"
   },
   {
     "codigoFabrica": "",
@@ -88506,6 +88596,1434 @@ const datosDespiece = [
     "modelo": "VMC-1500C"
   },
   {
+    "codigoFabrica": "R02000000023",
+    "codigoSAP": 509920,
+    "cantidad": 1,
+    "modelo": "VF1PS-700V"
+  },
+  {
+    "codigoFabrica": "R02000000023",
+    "codigoSAP": 509920,
+    "cantidad": 1,
+    "modelo": "VR1PS-700V"
+  },
+  {
+    "codigoFabrica": "R02000000023",
+    "codigoSAP": 509920,
+    "cantidad": 1,
+    "modelo": "MGF8401"
+  },
+  {
+    "codigoFabrica": "R02000000023",
+    "codigoSAP": 509920,
+    "cantidad": 1,
+    "modelo": "MGF8402"
+  },
+  {
+    "codigoFabrica": "R02000000023",
+    "codigoSAP": 509920,
+    "cantidad": 1,
+    "modelo": "MGF8408"
+  },
+  {
+    "codigoFabrica": "R02000000023",
+    "codigoSAP": 509920,
+    "cantidad": 1,
+    "modelo": "MGF8409"
+  },
+  {
+    "codigoFabrica": "R02000000023",
+    "codigoSAP": 509920,
+    "cantidad": 1,
+    "modelo": "MGF8448"
+  },
+  {
+    "codigoFabrica": "R02000000023",
+    "codigoSAP": 509920,
+    "cantidad": 1,
+    "modelo": "MGF8450"
+  },
+  {
+    "codigoFabrica": "R02000000023",
+    "codigoSAP": 509920,
+    "cantidad": 1,
+    "modelo": "MGF8451"
+  },
+  {
+    "codigoFabrica": "R02000000023",
+    "codigoSAP": 509920,
+    "cantidad": 1,
+    "modelo": "MPF8201"
+  },
+  {
+    "codigoFabrica": "R02000000023",
+    "codigoSAP": 509920,
+    "cantidad": 1,
+    "modelo": "MSF3610"
+  },
+  {
+    "codigoFabrica": "R02000000023",
+    "codigoSAP": 509920,
+    "cantidad": 1,
+    "modelo": "MSF8302"
+  },
+  {
+    "codigoFabrica": "R02000000024",
+    "codigoSAP": 509921,
+    "cantidad": 1,
+    "modelo": "MGF8403"
+  },
+  {
+    "codigoFabrica": "R02000000024",
+    "codigoSAP": 509921,
+    "cantidad": 1,
+    "modelo": "MGF8404"
+  },
+  {
+    "codigoFabrica": "R02000000024",
+    "codigoSAP": 509921,
+    "cantidad": 1,
+    "modelo": "MGF8410"
+  },
+  {
+    "codigoFabrica": "R02000000024",
+    "codigoSAP": 509921,
+    "cantidad": 1,
+    "modelo": "MGF8411"
+  },
+  {
+    "codigoFabrica": "R02000000024",
+    "codigoSAP": 509921,
+    "cantidad": 1,
+    "modelo": "MKC58"
+  },
+  {
+    "codigoFabrica": "R02000000024",
+    "codigoSAP": 509921,
+    "cantidad": 1,
+    "modelo": "MPF8202"
+  },
+  {
+    "codigoFabrica": "R02000000024",
+    "codigoSAP": 509921,
+    "cantidad": 1,
+    "modelo": "MSF8303"
+  },
+  {
+    "codigoFabrica": "R02000000024",
+    "codigoSAP": 509921,
+    "cantidad": 1,
+    "modelo": "MSF8304"
+  },
+  {
+    "codigoFabrica": "R02000000026",
+    "codigoSAP": 509922,
+    "cantidad": 1,
+    "modelo": "MBF8505"
+  },
+  {
+    "codigoFabrica": "R02000000032",
+    "codigoSAP": 509923,
+    "cantidad": 1,
+    "modelo": "MBF8504"
+  },
+  {
+    "codigoFabrica": "R02000000034",
+    "codigoSAP": 509924,
+    "cantidad": 1,
+    "modelo": "MBF8502"
+  },
+  {
+    "codigoFabrica": "R02000000034",
+    "codigoSAP": 509924,
+    "cantidad": 1,
+    "modelo": "MBF8503"
+  },
+  {
+    "codigoFabrica": "R02000000077",
+    "codigoSAP": 509925,
+    "cantidad": 1,
+    "modelo": "MGF8405"
+  },
+  {
+    "codigoFabrica": "R02000000077",
+    "codigoSAP": 509925,
+    "cantidad": 1,
+    "modelo": "MGF8412"
+  },
+  {
+    "codigoFabrica": "R02000000099",
+    "codigoSAP": 509926,
+    "cantidad": 1,
+    "modelo": "MBF8507"
+  },
+  {
+    "codigoFabrica": "R02000000101",
+    "codigoSAP": 509927,
+    "cantidad": 1,
+    "modelo": "MBF8508"
+  },
+  {
+    "codigoFabrica": "R02000000127",
+    "codigoSAP": 509928,
+    "cantidad": 1,
+    "modelo": "EBF-05B R290 (EBF3656)"
+  },
+  {
+    "codigoFabrica": "R02000000127",
+    "codigoSAP": 509928,
+    "cantidad": 1,
+    "modelo": "EBF-010B R290 (EBF3657)"
+  },
+  {
+    "codigoFabrica": "R02000000143",
+    "codigoSAP": 509929,
+    "cantidad": 1,
+    "modelo": "MBF8501"
+  },
+  {
+    "codigoFabrica": "R02000000143",
+    "codigoSAP": 509929,
+    "cantidad": 1,
+    "modelo": "MGF8406"
+  },
+  {
+    "codigoFabrica": "R02000000143",
+    "codigoSAP": 509929,
+    "cantidad": 1,
+    "modelo": "MGF8407"
+  },
+  {
+    "codigoFabrica": "R02000000143",
+    "codigoSAP": 509929,
+    "cantidad": 1,
+    "modelo": "MGF8413"
+  },
+  {
+    "codigoFabrica": "R02000000153",
+    "codigoSAP": 509930,
+    "cantidad": 1,
+    "modelo": "MBF8506"
+  },
+  {
+    "codigoFabrica": "R02001000114",
+    "codigoSAP": 509931,
+    "cantidad": 1,
+    "modelo": "EBF-010B R290 (EBF3657)"
+  },
+  {
+    "codigoFabrica": "R02001000116",
+    "codigoSAP": 509932,
+    "cantidad": 1,
+    "modelo": "EBF-010B R290 (EBF3657)"
+  },
+  {
+    "codigoFabrica": "R02014000001",
+    "codigoSAP": 509933,
+    "cantidad": 1,
+    "modelo": "EBF-05B R290 (EBF3656)"
+  },
+  {
+    "codigoFabrica": "R02014000001",
+    "codigoSAP": 509933,
+    "cantidad": 1,
+    "modelo": "MGF8407"
+  },
+  {
+    "codigoFabrica": "R02014000001",
+    "codigoSAP": 509933,
+    "cantidad": 1,
+    "modelo": "MGF8408"
+  },
+  {
+    "codigoFabrica": "R02014000001",
+    "codigoSAP": 509933,
+    "cantidad": 1,
+    "modelo": "MGF8409"
+  },
+  {
+    "codigoFabrica": "R02014000001",
+    "codigoSAP": 509933,
+    "cantidad": 1,
+    "modelo": "MGF8410"
+  },
+  {
+    "codigoFabrica": "R02014000001",
+    "codigoSAP": 509933,
+    "cantidad": 1,
+    "modelo": "MGF8411"
+  },
+  {
+    "codigoFabrica": "R02014000001",
+    "codigoSAP": 509933,
+    "cantidad": 1,
+    "modelo": "MGF8412"
+  },
+  {
+    "codigoFabrica": "R02014000001",
+    "codigoSAP": 509933,
+    "cantidad": 1,
+    "modelo": "MGF8413"
+  },
+  {
+    "codigoFabrica": "R02014000001",
+    "codigoSAP": 509933,
+    "cantidad": 1,
+    "modelo": "MSF3610"
+  },
+  {
+    "codigoFabrica": "R02014000001",
+    "codigoSAP": 509933,
+    "cantidad": 1,
+    "modelo": "MSF8302"
+  },
+  {
+    "codigoFabrica": "R02014000001",
+    "codigoSAP": 509933,
+    "cantidad": 1,
+    "modelo": "MSF8303"
+  },
+  {
+    "codigoFabrica": "R02014000001",
+    "codigoSAP": 509933,
+    "cantidad": 1,
+    "modelo": "MSF8304"
+  },
+  {
+    "codigoFabrica": "R02014000002",
+    "codigoSAP": 509934,
+    "cantidad": 1,
+    "modelo": "MBF8501"
+  },
+  {
+    "codigoFabrica": "R02014000002",
+    "codigoSAP": 509934,
+    "cantidad": 1,
+    "modelo": "MBF8502"
+  },
+  {
+    "codigoFabrica": "R02014000002",
+    "codigoSAP": 509934,
+    "cantidad": 1,
+    "modelo": "MBF8503"
+  },
+  {
+    "codigoFabrica": "R02014000002",
+    "codigoSAP": 509934,
+    "cantidad": 1,
+    "modelo": "MBF8504"
+  },
+  {
+    "codigoFabrica": "R02014000002",
+    "codigoSAP": 509934,
+    "cantidad": 1,
+    "modelo": "MBF8505"
+  },
+  {
+    "codigoFabrica": "R02014000002",
+    "codigoSAP": 509934,
+    "cantidad": 1,
+    "modelo": "MBF8506"
+  },
+  {
+    "codigoFabrica": "R02014000002",
+    "codigoSAP": 509934,
+    "cantidad": 1,
+    "modelo": "MBF8507"
+  },
+  {
+    "codigoFabrica": "R02014000002",
+    "codigoSAP": 509934,
+    "cantidad": 1,
+    "modelo": "MBF8508"
+  },
+  {
+    "codigoFabrica": "R02014000002",
+    "codigoSAP": 509934,
+    "cantidad": 1,
+    "modelo": "MGF8401"
+  },
+  {
+    "codigoFabrica": "R02014000002",
+    "codigoSAP": 509934,
+    "cantidad": 1,
+    "modelo": "MGF8402"
+  },
+  {
+    "codigoFabrica": "R02014000002",
+    "codigoSAP": 509934,
+    "cantidad": 1,
+    "modelo": "MGF8403"
+  },
+  {
+    "codigoFabrica": "R02014000002",
+    "codigoSAP": 509934,
+    "cantidad": 1,
+    "modelo": "MGF8404"
+  },
+  {
+    "codigoFabrica": "R02014000002",
+    "codigoSAP": 509934,
+    "cantidad": 1,
+    "modelo": "MGF8405"
+  },
+  {
+    "codigoFabrica": "R02014000002",
+    "codigoSAP": 509934,
+    "cantidad": 1,
+    "modelo": "MGF8406"
+  },
+  {
+    "codigoFabrica": "R02014000002",
+    "codigoSAP": 509934,
+    "cantidad": 1,
+    "modelo": "MGF8451"
+  },
+  {
+    "codigoFabrica": "R02014000002",
+    "codigoSAP": 509934,
+    "cantidad": 1,
+    "modelo": "MPF8201"
+  },
+  {
+    "codigoFabrica": "R02014000002",
+    "codigoSAP": 509934,
+    "cantidad": 1,
+    "modelo": "MPF8202"
+  },
+  {
+    "codigoFabrica": "R03000000008",
+    "codigoSAP": 509935,
+    "cantidad": 1,
+    "modelo": "MBF8501"
+  },
+  {
+    "codigoFabrica": "R03000000008",
+    "codigoSAP": 509935,
+    "cantidad": 1,
+    "modelo": "MBF8502"
+  },
+  {
+    "codigoFabrica": "R03000000008",
+    "codigoSAP": 509935,
+    "cantidad": 1,
+    "modelo": "MBF8503"
+  },
+  {
+    "codigoFabrica": "R03000000008",
+    "codigoSAP": 509935,
+    "cantidad": 1,
+    "modelo": "MBF8504"
+  },
+  {
+    "codigoFabrica": "R03000000008",
+    "codigoSAP": 509935,
+    "cantidad": 1,
+    "modelo": "MBF8505"
+  },
+  {
+    "codigoFabrica": "R03000000008",
+    "codigoSAP": 509935,
+    "cantidad": 1,
+    "modelo": "MBF8506"
+  },
+  {
+    "codigoFabrica": "R03000000008",
+    "codigoSAP": 509935,
+    "cantidad": 1,
+    "modelo": "MBF8507"
+  },
+  {
+    "codigoFabrica": "R03000000008",
+    "codigoSAP": 509935,
+    "cantidad": 1,
+    "modelo": "MBF8508"
+  },
+  {
+    "codigoFabrica": "R03000000008",
+    "codigoSAP": 509935,
+    "cantidad": 1,
+    "modelo": "MGF8448"
+  },
+  {
+    "codigoFabrica": "R03000000008",
+    "codigoSAP": 509935,
+    "cantidad": 1,
+    "modelo": "MGF8450"
+  },
+  {
+    "codigoFabrica": "R03000000008",
+    "codigoSAP": 509935,
+    "cantidad": 1,
+    "modelo": "MGF8451"
+  },
+  {
+    "codigoFabrica": "R03000000008",
+    "codigoSAP": 509935,
+    "cantidad": 1,
+    "modelo": "MKC58"
+  },
+  {
+    "codigoFabrica": "R03000000008",
+    "codigoSAP": 509935,
+    "cantidad": 1,
+    "modelo": "MPF8201"
+  },
+  {
+    "codigoFabrica": "R03000000008",
+    "codigoSAP": 509935,
+    "cantidad": 1,
+    "modelo": "MPF8202"
+  },
+  {
+    "codigoFabrica": "R03000000013",
+    "codigoSAP": 509936,
+    "cantidad": 1,
+    "modelo": "MGF8401"
+  },
+  {
+    "codigoFabrica": "R03000000013",
+    "codigoSAP": 509936,
+    "cantidad": 1,
+    "modelo": "MGF8402"
+  },
+  {
+    "codigoFabrica": "R03000000013",
+    "codigoSAP": 509936,
+    "cantidad": 1,
+    "modelo": "MGF8403"
+  },
+  {
+    "codigoFabrica": "R03000000013",
+    "codigoSAP": 509936,
+    "cantidad": 1,
+    "modelo": "MGF8404"
+  },
+  {
+    "codigoFabrica": "R03000000013",
+    "codigoSAP": 509936,
+    "cantidad": 1,
+    "modelo": "MGF8405"
+  },
+  {
+    "codigoFabrica": "R03000000013",
+    "codigoSAP": 509936,
+    "cantidad": 1,
+    "modelo": "MGF8406"
+  },
+  {
+    "codigoFabrica": "R03000000013",
+    "codigoSAP": 509936,
+    "cantidad": 1,
+    "modelo": "MGF8407"
+  },
+  {
+    "codigoFabrica": "R03000000013",
+    "codigoSAP": 509936,
+    "cantidad": 1,
+    "modelo": "MGF8408"
+  },
+  {
+    "codigoFabrica": "R03000000013",
+    "codigoSAP": 509936,
+    "cantidad": 1,
+    "modelo": "MGF8409"
+  },
+  {
+    "codigoFabrica": "R03000000013",
+    "codigoSAP": 509936,
+    "cantidad": 1,
+    "modelo": "MGF8410"
+  },
+  {
+    "codigoFabrica": "R03000000013",
+    "codigoSAP": 509936,
+    "cantidad": 1,
+    "modelo": "MGF8411"
+  },
+  {
+    "codigoFabrica": "R03000000013",
+    "codigoSAP": 509936,
+    "cantidad": 1,
+    "modelo": "MGF8412"
+  },
+  {
+    "codigoFabrica": "R03000000013",
+    "codigoSAP": 509936,
+    "cantidad": 1,
+    "modelo": "MGF8413"
+  },
+  {
+    "codigoFabrica": "R03000000013",
+    "codigoSAP": 509936,
+    "cantidad": 1,
+    "modelo": "MKC58"
+  },
+  {
+    "codigoFabrica": "R03000000013",
+    "codigoSAP": 509936,
+    "cantidad": 1,
+    "modelo": "MPF8201"
+  },
+  {
+    "codigoFabrica": "R03000000013",
+    "codigoSAP": 509936,
+    "cantidad": 1,
+    "modelo": "MPF8202"
+  },
+  {
+    "codigoFabrica": "R03000000013",
+    "codigoSAP": 509936,
+    "cantidad": 1,
+    "modelo": "MSF3610"
+  },
+  {
+    "codigoFabrica": "R03000000013",
+    "codigoSAP": 509936,
+    "cantidad": 1,
+    "modelo": "MSF8302"
+  },
+  {
+    "codigoFabrica": "R03000000013",
+    "codigoSAP": 509936,
+    "cantidad": 1,
+    "modelo": "MSF8303"
+  },
+  {
+    "codigoFabrica": "R03000000013",
+    "codigoSAP": 509936,
+    "cantidad": 1,
+    "modelo": "MSF8304"
+  },
+  {
+    "codigoFabrica": "R03000000018",
+    "codigoSAP": 509937,
+    "cantidad": 1,
+    "modelo": "EBF-05B R290 (EBF3656)"
+  },
+  {
+    "codigoFabrica": "R03000000018",
+    "codigoSAP": 509937,
+    "cantidad": 1,
+    "modelo": "MBF8504"
+  },
+  {
+    "codigoFabrica": "R03000000018",
+    "codigoSAP": 509937,
+    "cantidad": 1,
+    "modelo": "MBF8505"
+  },
+  {
+    "codigoFabrica": "R03000000018",
+    "codigoSAP": 509937,
+    "cantidad": 1,
+    "modelo": "MBF8506"
+  },
+  {
+    "codigoFabrica": "R03000000018",
+    "codigoSAP": 509937,
+    "cantidad": 1,
+    "modelo": "MBF8507"
+  },
+  {
+    "codigoFabrica": "R03000000018",
+    "codigoSAP": 509937,
+    "cantidad": 1,
+    "modelo": "MBF8508"
+  },
+  {
+    "codigoFabrica": "R03001000016",
+    "codigoSAP": 509938,
+    "cantidad": 1,
+    "modelo": "MGF8401"
+  },
+  {
+    "codigoFabrica": "R03001000016",
+    "codigoSAP": 509938,
+    "cantidad": 1,
+    "modelo": "MGF8402"
+  },
+  {
+    "codigoFabrica": "R03001000016",
+    "codigoSAP": 509938,
+    "cantidad": 1,
+    "modelo": "MGF8403"
+  },
+  {
+    "codigoFabrica": "R03001000016",
+    "codigoSAP": 509938,
+    "cantidad": 1,
+    "modelo": "MGF8404"
+  },
+  {
+    "codigoFabrica": "R03001000016",
+    "codigoSAP": 509938,
+    "cantidad": 1,
+    "modelo": "MGF8405"
+  },
+  {
+    "codigoFabrica": "R03001000016",
+    "codigoSAP": 509938,
+    "cantidad": 1,
+    "modelo": "MGF8406"
+  },
+  {
+    "codigoFabrica": "R03001000070",
+    "codigoSAP": 509939,
+    "cantidad": 1,
+    "modelo": "MBF8501"
+  },
+  {
+    "codigoFabrica": "R03001000070",
+    "codigoSAP": 509939,
+    "cantidad": 1,
+    "modelo": "MBF8502"
+  },
+  {
+    "codigoFabrica": "R03001000070",
+    "codigoSAP": 509939,
+    "cantidad": 1,
+    "modelo": "MBF8503"
+  },
+  {
+    "codigoFabrica": "R03001000070",
+    "codigoSAP": 509939,
+    "cantidad": 1,
+    "modelo": "MBF8504"
+  },
+  {
+    "codigoFabrica": "R03001000070",
+    "codigoSAP": 509939,
+    "cantidad": 1,
+    "modelo": "MBF8505"
+  },
+  {
+    "codigoFabrica": "R03001000070",
+    "codigoSAP": 509939,
+    "cantidad": 1,
+    "modelo": "MBF8506"
+  },
+  {
+    "codigoFabrica": "R03001000070",
+    "codigoSAP": 509939,
+    "cantidad": 1,
+    "modelo": "MBF8507"
+  },
+  {
+    "codigoFabrica": "R03001000070",
+    "codigoSAP": 509939,
+    "cantidad": 1,
+    "modelo": "MBF8508"
+  },
+  {
+    "codigoFabrica": "R03001000070",
+    "codigoSAP": 509939,
+    "cantidad": 1,
+    "modelo": "MKC58"
+  },
+  {
+    "codigoFabrica": "R03001000070",
+    "codigoSAP": 509939,
+    "cantidad": 1,
+    "modelo": "MPF8201"
+  },
+  {
+    "codigoFabrica": "R03001000070",
+    "codigoSAP": 509939,
+    "cantidad": 1,
+    "modelo": "MPF8202"
+  },
+  {
+    "codigoFabrica": "R03001000071",
+    "codigoSAP": 509940,
+    "cantidad": 1,
+    "modelo": "MBF8501"
+  },
+  {
+    "codigoFabrica": "R03001000071",
+    "codigoSAP": 509940,
+    "cantidad": 1,
+    "modelo": "MBF8502"
+  },
+  {
+    "codigoFabrica": "R03001000071",
+    "codigoSAP": 509940,
+    "cantidad": 1,
+    "modelo": "MBF8503"
+  },
+  {
+    "codigoFabrica": "R03001000071",
+    "codigoSAP": 509940,
+    "cantidad": 1,
+    "modelo": "MBF8504"
+  },
+  {
+    "codigoFabrica": "R03001000071",
+    "codigoSAP": 509940,
+    "cantidad": 1,
+    "modelo": "MBF8505"
+  },
+  {
+    "codigoFabrica": "R03001000071",
+    "codigoSAP": 509940,
+    "cantidad": 1,
+    "modelo": "MBF8506"
+  },
+  {
+    "codigoFabrica": "R03001000071",
+    "codigoSAP": 509940,
+    "cantidad": 1,
+    "modelo": "MBF8507"
+  },
+  {
+    "codigoFabrica": "R03001000071",
+    "codigoSAP": 509940,
+    "cantidad": 1,
+    "modelo": "MBF8508"
+  },
+  {
+    "codigoFabrica": "R03001000071",
+    "codigoSAP": 509940,
+    "cantidad": 1,
+    "modelo": "MGF8401"
+  },
+  {
+    "codigoFabrica": "R03001000071",
+    "codigoSAP": 509940,
+    "cantidad": 1,
+    "modelo": "MGF8402"
+  },
+  {
+    "codigoFabrica": "R03001000071",
+    "codigoSAP": 509940,
+    "cantidad": 1,
+    "modelo": "MGF8403"
+  },
+  {
+    "codigoFabrica": "R03001000071",
+    "codigoSAP": 509940,
+    "cantidad": 1,
+    "modelo": "MGF8404"
+  },
+  {
+    "codigoFabrica": "R03001000071",
+    "codigoSAP": 509940,
+    "cantidad": 1,
+    "modelo": "MGF8405"
+  },
+  {
+    "codigoFabrica": "R03001000071",
+    "codigoSAP": 509940,
+    "cantidad": 1,
+    "modelo": "MGF8406"
+  },
+  {
+    "codigoFabrica": "R03001000071",
+    "codigoSAP": 509940,
+    "cantidad": 1,
+    "modelo": "MGF8407"
+  },
+  {
+    "codigoFabrica": "R03001000071",
+    "codigoSAP": 509940,
+    "cantidad": 1,
+    "modelo": "MGF8410"
+  },
+  {
+    "codigoFabrica": "R03001000071",
+    "codigoSAP": 509940,
+    "cantidad": 1,
+    "modelo": "MGF8411"
+  },
+  {
+    "codigoFabrica": "R03001000071",
+    "codigoSAP": 509940,
+    "cantidad": 1,
+    "modelo": "MGF8448"
+  },
+  {
+    "codigoFabrica": "R03001000071",
+    "codigoSAP": 509940,
+    "cantidad": 1,
+    "modelo": "MGF8450"
+  },
+  {
+    "codigoFabrica": "R03001000071",
+    "codigoSAP": 509940,
+    "cantidad": 1,
+    "modelo": "MGF8451"
+  },
+  {
+    "codigoFabrica": "R03001000071",
+    "codigoSAP": 509940,
+    "cantidad": 1,
+    "modelo": "MKC58"
+  },
+  {
+    "codigoFabrica": "R03001000071",
+    "codigoSAP": 509940,
+    "cantidad": 1,
+    "modelo": "MPF8201"
+  },
+  {
+    "codigoFabrica": "R03001000071",
+    "codigoSAP": 509940,
+    "cantidad": 1,
+    "modelo": "MPF8202"
+  },
+  {
+    "codigoFabrica": "R03001000071",
+    "codigoSAP": 509940,
+    "cantidad": 1,
+    "modelo": "MSF3610"
+  },
+  {
+    "codigoFabrica": "R03001000071",
+    "codigoSAP": 509940,
+    "cantidad": 1,
+    "modelo": "MSF8302"
+  },
+  {
+    "codigoFabrica": "R03001000071",
+    "codigoSAP": 509940,
+    "cantidad": 1,
+    "modelo": "MSF8303"
+  },
+  {
+    "codigoFabrica": "R03001000071",
+    "codigoSAP": 509940,
+    "cantidad": 1,
+    "modelo": "MSF8304"
+  },
+  {
+    "codigoFabrica": "R03001000146",
+    "codigoSAP": 509941,
+    "cantidad": 1,
+    "modelo": "EBF-010B R290 (EBF3657)"
+  },
+  {
+    "codigoFabrica": "R03001000189",
+    "codigoSAP": 509942,
+    "cantidad": 1,
+    "modelo": "MGF8407"
+  },
+  {
+    "codigoFabrica": "R03001000189",
+    "codigoSAP": 509942,
+    "cantidad": 1,
+    "modelo": "MGF8408"
+  },
+  {
+    "codigoFabrica": "R03001000189",
+    "codigoSAP": 509942,
+    "cantidad": 1,
+    "modelo": "MGF8409"
+  },
+  {
+    "codigoFabrica": "R03001000189",
+    "codigoSAP": 509942,
+    "cantidad": 1,
+    "modelo": "MGF8410"
+  },
+  {
+    "codigoFabrica": "R03001000189",
+    "codigoSAP": 509942,
+    "cantidad": 1,
+    "modelo": "MGF8411"
+  },
+  {
+    "codigoFabrica": "R03001000189",
+    "codigoSAP": 509942,
+    "cantidad": 1,
+    "modelo": "MGF8412"
+  },
+  {
+    "codigoFabrica": "R03001000189",
+    "codigoSAP": 509942,
+    "cantidad": 1,
+    "modelo": "MGF8413"
+  },
+  {
+    "codigoFabrica": "R03001000189",
+    "codigoSAP": 509942,
+    "cantidad": 1,
+    "modelo": "MGF8448"
+  },
+  {
+    "codigoFabrica": "R03001000189",
+    "codigoSAP": 509942,
+    "cantidad": 1,
+    "modelo": "MGF8450"
+  },
+  {
+    "codigoFabrica": "R03001000189",
+    "codigoSAP": 509942,
+    "cantidad": 1,
+    "modelo": "MGF8451"
+  },
+  {
+    "codigoFabrica": "R03001000189",
+    "codigoSAP": 509942,
+    "cantidad": 1,
+    "modelo": "MSF3610"
+  },
+  {
+    "codigoFabrica": "R03001000189",
+    "codigoSAP": 509942,
+    "cantidad": 1,
+    "modelo": "MSF8302"
+  },
+  {
+    "codigoFabrica": "R03001000189",
+    "codigoSAP": 509942,
+    "cantidad": 1,
+    "modelo": "MSF8303"
+  },
+  {
+    "codigoFabrica": "R03001000189",
+    "codigoSAP": 509942,
+    "cantidad": 1,
+    "modelo": "MSF8304"
+  },
+  {
+    "codigoFabrica": "R03002000031",
+    "codigoSAP": 509943,
+    "cantidad": 1,
+    "modelo": "MGF8407"
+  },
+  {
+    "codigoFabrica": "R03002000039",
+    "codigoSAP": 509944,
+    "cantidad": 1,
+    "modelo": "MBF8501"
+  },
+  {
+    "codigoFabrica": "R03002000039",
+    "codigoSAP": 509944,
+    "cantidad": 1,
+    "modelo": "MBF8502"
+  },
+  {
+    "codigoFabrica": "R03002000039",
+    "codigoSAP": 509944,
+    "cantidad": 1,
+    "modelo": "MBF8503"
+  },
+  {
+    "codigoFabrica": "R03002000039",
+    "codigoSAP": 509944,
+    "cantidad": 1,
+    "modelo": "MBF8504"
+  },
+  {
+    "codigoFabrica": "R03002000040",
+    "codigoSAP": 509945,
+    "cantidad": 1,
+    "modelo": "MGF8448"
+  },
+  {
+    "codigoFabrica": "R03002000040",
+    "codigoSAP": 509945,
+    "cantidad": 1,
+    "modelo": "MGF8450"
+  },
+  {
+    "codigoFabrica": "R03002000040",
+    "codigoSAP": 509945,
+    "cantidad": 1,
+    "modelo": "MGF8451"
+  },
+  {
+    "codigoFabrica": "R03002000040",
+    "codigoSAP": 509945,
+    "cantidad": 1,
+    "modelo": "MPF8201"
+  },
+  {
+    "codigoFabrica": "R03002000040",
+    "codigoSAP": 509945,
+    "cantidad": 1,
+    "modelo": "MPF8202"
+  },
+  {
+    "codigoFabrica": "R03002000041",
+    "codigoSAP": 509946,
+    "cantidad": 1,
+    "modelo": "VR1PS-700V"
+  },
+  {
+    "codigoFabrica": "R03002000041",
+    "codigoSAP": 509946,
+    "cantidad": 1,
+    "modelo": "VR2PS-1000V"
+  },
+  {
+    "codigoFabrica": "R03002000041",
+    "codigoSAP": 509946,
+    "cantidad": 1,
+    "modelo": "VR2PS-1400V"
+  },
+  {
+    "codigoFabrica": "R03002000041",
+    "codigoSAP": 509946,
+    "cantidad": 1,
+    "modelo": "VR2PS-600"
+  },
+  {
+    "codigoFabrica": "R03002000041",
+    "codigoSAP": 509946,
+    "cantidad": 1,
+    "modelo": "MBF8506"
+  },
+  {
+    "codigoFabrica": "R03002000041",
+    "codigoSAP": 509946,
+    "cantidad": 1,
+    "modelo": "MBF8507"
+  },
+  {
+    "codigoFabrica": "R03002000041",
+    "codigoSAP": 509946,
+    "cantidad": 1,
+    "modelo": "MBF8508"
+  },
+  {
+    "codigoFabrica": "R03002000041",
+    "codigoSAP": 509946,
+    "cantidad": 1,
+    "modelo": "MKC58"
+  },
+  {
+    "codigoFabrica": "R03002000043",
+    "codigoSAP": 509947,
+    "cantidad": 1,
+    "modelo": "MBF8505"
+  },
+  {
+    "codigoFabrica": "R03002000057",
+    "codigoSAP": 509948,
+    "cantidad": 1,
+    "modelo": "MGF8401"
+  },
+  {
+    "codigoFabrica": "R03002000057",
+    "codigoSAP": 509948,
+    "cantidad": 1,
+    "modelo": "MGF8402"
+  },
+  {
+    "codigoFabrica": "R03002000057",
+    "codigoSAP": 509948,
+    "cantidad": 1,
+    "modelo": "MGF8403"
+  },
+  {
+    "codigoFabrica": "R03002000057",
+    "codigoSAP": 509948,
+    "cantidad": 1,
+    "modelo": "MGF8404"
+  },
+  {
+    "codigoFabrica": "R03002000057",
+    "codigoSAP": 509948,
+    "cantidad": 1,
+    "modelo": "MGF8408"
+  },
+  {
+    "codigoFabrica": "R03002000057",
+    "codigoSAP": 509948,
+    "cantidad": 1,
+    "modelo": "MGF8410"
+  },
+  {
+    "codigoFabrica": "R03002000057",
+    "codigoSAP": 509948,
+    "cantidad": 1,
+    "modelo": "MGF8411"
+  },
+  {
+    "codigoFabrica": "R03002000057",
+    "codigoSAP": 509948,
+    "cantidad": 1,
+    "modelo": "MSF3610"
+  },
+  {
+    "codigoFabrica": "R03002000057",
+    "codigoSAP": 509948,
+    "cantidad": 1,
+    "modelo": "MSF8302"
+  },
+  {
+    "codigoFabrica": "R03002000057",
+    "codigoSAP": 509948,
+    "cantidad": 1,
+    "modelo": "MSF8303"
+  },
+  {
+    "codigoFabrica": "R03002000057",
+    "codigoSAP": 509948,
+    "cantidad": 1,
+    "modelo": "MSF8304"
+  },
+  {
+    "codigoFabrica": "R03002000058",
+    "codigoSAP": 509949,
+    "cantidad": 1,
+    "modelo": "MGF8405"
+  },
+  {
+    "codigoFabrica": "R03002000058",
+    "codigoSAP": 509949,
+    "cantidad": 1,
+    "modelo": "MGF8406"
+  },
+  {
+    "codigoFabrica": "R03002000058",
+    "codigoSAP": 509949,
+    "cantidad": 1,
+    "modelo": "MGF8407"
+  },
+  {
+    "codigoFabrica": "R03002000058",
+    "codigoSAP": 509949,
+    "cantidad": 1,
+    "modelo": "MGF8412"
+  },
+  {
+    "codigoFabrica": "R03002000058",
+    "codigoSAP": 509949,
+    "cantidad": 1,
+    "modelo": "MGF8413"
+  },
+  {
+    "codigoFabrica": "R03002000142",
+    "codigoSAP": 509950,
+    "cantidad": 1,
+    "modelo": "ATFS-50"
+  },
+  {
+    "codigoFabrica": "R03002000161",
+    "codigoSAP": 509951,
+    "cantidad": 1,
+    "modelo": "CR7E4G-C"
+  },
+  {
+    "codigoFabrica": "R03002000161",
+    "codigoSAP": 509951,
+    "cantidad": 1,
+    "modelo": "CR7E8G-C"
+  },
+  {
+    "codigoFabrica": "R03002000183",
+    "codigoSAP": 509952,
+    "cantidad": 1,
+    "modelo": "EBF-05B R290 (EBF3656)"
+  },
+  {
+    "codigoFabrica": "R03004000012",
+    "codigoSAP": 509953,
+    "cantidad": 1,
+    "modelo": "MBF8501"
+  },
+  {
+    "codigoFabrica": "R03004000012",
+    "codigoSAP": 509953,
+    "cantidad": 1,
+    "modelo": "MBF8502"
+  },
+  {
+    "codigoFabrica": "R03004000012",
+    "codigoSAP": 509953,
+    "cantidad": 1,
+    "modelo": "MBF8503"
+  },
+  {
+    "codigoFabrica": "R03004000012",
+    "codigoSAP": 509953,
+    "cantidad": 1,
+    "modelo": "MBF8505"
+  },
+  {
+    "codigoFabrica": "R03004000012",
+    "codigoSAP": 509953,
+    "cantidad": 1,
+    "modelo": "MBF8506"
+  },
+  {
+    "codigoFabrica": "R03004000012",
+    "codigoSAP": 509953,
+    "cantidad": 1,
+    "modelo": "MBF8507"
+  },
+  {
+    "codigoFabrica": "R03005000006",
+    "codigoSAP": 509954,
+    "cantidad": 1,
+    "modelo": "MGF8401"
+  },
+  {
+    "codigoFabrica": "R03005000006",
+    "codigoSAP": 509954,
+    "cantidad": 1,
+    "modelo": "MGF8402"
+  },
+  {
+    "codigoFabrica": "R03005000006",
+    "codigoSAP": 509954,
+    "cantidad": 1,
+    "modelo": "MGF8403"
+  },
+  {
+    "codigoFabrica": "R03005000006",
+    "codigoSAP": 509954,
+    "cantidad": 1,
+    "modelo": "MGF8404"
+  },
+  {
+    "codigoFabrica": "R03005000006",
+    "codigoSAP": 509954,
+    "cantidad": 1,
+    "modelo": "MGF8405"
+  },
+  {
+    "codigoFabrica": "R03005000006",
+    "codigoSAP": 509954,
+    "cantidad": 1,
+    "modelo": "MGF8406"
+  },
+  {
+    "codigoFabrica": "R03005000006",
+    "codigoSAP": 509954,
+    "cantidad": 1,
+    "modelo": "MGF8408"
+  },
+  {
+    "codigoFabrica": "R03005000006",
+    "codigoSAP": 509954,
+    "cantidad": 1,
+    "modelo": "MGF8409"
+  },
+  {
+    "codigoFabrica": "R03005000006",
+    "codigoSAP": 509954,
+    "cantidad": 1,
+    "modelo": "MGF8410"
+  },
+  {
+    "codigoFabrica": "R03005000006",
+    "codigoSAP": 509954,
+    "cantidad": 1,
+    "modelo": "MGF8411"
+  },
+  {
+    "codigoFabrica": "R03005000006",
+    "codigoSAP": 509954,
+    "cantidad": 1,
+    "modelo": "MGF8412"
+  },
+  {
+    "codigoFabrica": "R03005000006",
+    "codigoSAP": 509954,
+    "cantidad": 1,
+    "modelo": "MGF8413"
+  },
+  {
+    "codigoFabrica": "R03005000006",
+    "codigoSAP": 509954,
+    "cantidad": 1,
+    "modelo": "MGF8448"
+  },
+  {
+    "codigoFabrica": "R03005000006",
+    "codigoSAP": 509954,
+    "cantidad": 1,
+    "modelo": "MGF8450"
+  },
+  {
+    "codigoFabrica": "R03005000006",
+    "codigoSAP": 509954,
+    "cantidad": 1,
+    "modelo": "MGF8451"
+  },
+  {
+    "codigoFabrica": "R03005000006",
+    "codigoSAP": 509954,
+    "cantidad": 1,
+    "modelo": "MKC58"
+  },
+  {
+    "codigoFabrica": "R03005000006",
+    "codigoSAP": 509954,
+    "cantidad": 1,
+    "modelo": "MPF8201"
+  },
+  {
+    "codigoFabrica": "R03005000006",
+    "codigoSAP": 509954,
+    "cantidad": 1,
+    "modelo": "MSF3610"
+  },
+  {
+    "codigoFabrica": "R03005000006",
+    "codigoSAP": 509954,
+    "cantidad": 1,
+    "modelo": "MSF8302"
+  },
+  {
+    "codigoFabrica": "R03005000006",
+    "codigoSAP": 509954,
+    "cantidad": 1,
+    "modelo": "MSF8303"
+  },
+  {
+    "codigoFabrica": "R03005000006",
+    "codigoSAP": 509954,
+    "cantidad": 1,
+    "modelo": "MSF8304"
+  },
+  {
+    "codigoFabrica": "R03007000046",
+    "codigoSAP": 509955,
+    "cantidad": 1,
+    "modelo": "AEFF-50-1"
+  },
+  {
+    "codigoFabrica": "R03007000046",
+    "codigoSAP": 509955,
+    "cantidad": 1,
+    "modelo": "AEFF-50-1B"
+  },
+  {
+    "codigoFabrica": "R03007000047",
+    "codigoSAP": 509956,
+    "cantidad": 1,
+    "modelo": "AEFF-50-1"
+  },
+  {
+    "codigoFabrica": "R03007000047",
+    "codigoSAP": 509956,
+    "cantidad": 1,
+    "modelo": "AEFF-50-1B"
+  },
+  {
+    "codigoFabrica": "R03007000054",
+    "codigoSAP": 509957,
+    "cantidad": 1,
+    "modelo": "EBF-010B R290 (EBF3657)"
+  },
+  {
+    "codigoFabrica": "R03007000065",
+    "codigoSAP": 509958,
+    "cantidad": 1,
+    "modelo": "AEFF-50-1"
+  },
+  {
+    "codigoFabrica": "R03007000065",
+    "codigoSAP": 509958,
+    "cantidad": 1,
+    "modelo": "AEFF-50-1B"
+  },
+  {
     "codigoFabrica": "2013100008",
     "codigoSAP": 509959,
     "cantidad": 1,
@@ -88530,6 +90048,552 @@ const datosDespiece = [
     "modelo": "CSE"
   },
   {
+    "codigoFabrica": "R03010000013",
+    "codigoSAP": 509962,
+    "cantidad": 1,
+    "modelo": "MBF8501"
+  },
+  {
+    "codigoFabrica": "R03010000013",
+    "codigoSAP": 509962,
+    "cantidad": 1,
+    "modelo": "MBF8502"
+  },
+  {
+    "codigoFabrica": "R03010000013",
+    "codigoSAP": 509962,
+    "cantidad": 1,
+    "modelo": "MBF8503"
+  },
+  {
+    "codigoFabrica": "R03010000013",
+    "codigoSAP": 509962,
+    "cantidad": 1,
+    "modelo": "MBF8504"
+  },
+  {
+    "codigoFabrica": "R03011000188",
+    "codigoSAP": 509963,
+    "cantidad": 1,
+    "modelo": "CR7E4G-C"
+  },
+  {
+    "codigoFabrica": "R03011000188",
+    "codigoSAP": 509963,
+    "cantidad": 1,
+    "modelo": "CR7E8G-C"
+  },
+  {
+    "codigoFabrica": "R03012000030",
+    "codigoSAP": 509964,
+    "cantidad": 1,
+    "modelo": "AEFF-50-1"
+  },
+  {
+    "codigoFabrica": "R03012000030",
+    "codigoSAP": 509964,
+    "cantidad": 1,
+    "modelo": "AEFF-50-1B"
+  },
+  {
+    "codigoFabrica": "R03016001138",
+    "codigoSAP": 509965,
+    "cantidad": 1,
+    "modelo": "ATFS-50"
+  },
+  {
+    "codigoFabrica": "R03016001142",
+    "codigoSAP": 509966,
+    "cantidad": 1,
+    "modelo": "AT7G4F-F"
+  },
+  {
+    "codigoFabrica": "R03016001151",
+    "codigoSAP": 509967,
+    "cantidad": 1,
+    "modelo": "CR7E4G-C"
+  },
+  {
+    "codigoFabrica": "R03016001151",
+    "codigoSAP": 509967,
+    "cantidad": 1,
+    "modelo": "CR7E8G-C"
+  },
+  {
+    "codigoFabrica": "R03016001159",
+    "codigoSAP": 509968,
+    "cantidad": 1,
+    "modelo": "AEFF-50-1"
+  },
+  {
+    "codigoFabrica": "R03016001159",
+    "codigoSAP": 509968,
+    "cantidad": 1,
+    "modelo": "AEFF-50-1B"
+  },
+  {
+    "codigoFabrica": "R03016001163",
+    "codigoSAP": 509969,
+    "cantidad": 1,
+    "modelo": "AEFF-50-1"
+  },
+  {
+    "codigoFabrica": "R03016001163",
+    "codigoSAP": 509969,
+    "cantidad": 1,
+    "modelo": "AEFF-50-1B"
+  },
+  {
+    "codigoFabrica": "R03018000002",
+    "codigoSAP": 509970,
+    "cantidad": 1,
+    "modelo": "MGF8401"
+  },
+  {
+    "codigoFabrica": "R03018000002",
+    "codigoSAP": 509970,
+    "cantidad": 1,
+    "modelo": "MGF8402"
+  },
+  {
+    "codigoFabrica": "R03018000002",
+    "codigoSAP": 509970,
+    "cantidad": 1,
+    "modelo": "MGF8403"
+  },
+  {
+    "codigoFabrica": "R03018000002",
+    "codigoSAP": 509970,
+    "cantidad": 1,
+    "modelo": "MGF8404"
+  },
+  {
+    "codigoFabrica": "R03018000002",
+    "codigoSAP": 509970,
+    "cantidad": 1,
+    "modelo": "MGF8405"
+  },
+  {
+    "codigoFabrica": "R03018000002",
+    "codigoSAP": 509970,
+    "cantidad": 1,
+    "modelo": "MGF8406"
+  },
+  {
+    "codigoFabrica": "R03018000002",
+    "codigoSAP": 509970,
+    "cantidad": 1,
+    "modelo": "MGF8407"
+  },
+  {
+    "codigoFabrica": "R03018000002",
+    "codigoSAP": 509970,
+    "cantidad": 1,
+    "modelo": "MGF8408"
+  },
+  {
+    "codigoFabrica": "R03018000002",
+    "codigoSAP": 509970,
+    "cantidad": 1,
+    "modelo": "MGF8409"
+  },
+  {
+    "codigoFabrica": "R03018000002",
+    "codigoSAP": 509970,
+    "cantidad": 1,
+    "modelo": "MGF8410"
+  },
+  {
+    "codigoFabrica": "R03018000002",
+    "codigoSAP": 509970,
+    "cantidad": 1,
+    "modelo": "MGF8411"
+  },
+  {
+    "codigoFabrica": "R03018000002",
+    "codigoSAP": 509970,
+    "cantidad": 1,
+    "modelo": "MGF8412"
+  },
+  {
+    "codigoFabrica": "R03018000002",
+    "codigoSAP": 509970,
+    "cantidad": 1,
+    "modelo": "MGF8413"
+  },
+  {
+    "codigoFabrica": "R03018000002",
+    "codigoSAP": 509970,
+    "cantidad": 1,
+    "modelo": "MSF3610"
+  },
+  {
+    "codigoFabrica": "R03018000002",
+    "codigoSAP": 509970,
+    "cantidad": 1,
+    "modelo": "MSF8302"
+  },
+  {
+    "codigoFabrica": "R03018000002",
+    "codigoSAP": 509970,
+    "cantidad": 1,
+    "modelo": "MSF8303"
+  },
+  {
+    "codigoFabrica": "R03018000002",
+    "codigoSAP": 509970,
+    "cantidad": 1,
+    "modelo": "MSF8304"
+  },
+  {
+    "codigoFabrica": "R03019000006",
+    "codigoSAP": 509971,
+    "cantidad": 1,
+    "modelo": "MGF8448"
+  },
+  {
+    "codigoFabrica": "R03019000006",
+    "codigoSAP": 509971,
+    "cantidad": 1,
+    "modelo": "MGF8450"
+  },
+  {
+    "codigoFabrica": "R03019000006",
+    "codigoSAP": 509971,
+    "cantidad": 1,
+    "modelo": "MGF8451"
+  },
+  {
+    "codigoFabrica": "R03019000007",
+    "codigoSAP": 509972,
+    "cantidad": 1,
+    "modelo": "MBF8501"
+  },
+  {
+    "codigoFabrica": "R03019000007",
+    "codigoSAP": 509972,
+    "cantidad": 1,
+    "modelo": "MBF8502"
+  },
+  {
+    "codigoFabrica": "R03019000007",
+    "codigoSAP": 509972,
+    "cantidad": 1,
+    "modelo": "MBF8503"
+  },
+  {
+    "codigoFabrica": "R03019000007",
+    "codigoSAP": 509972,
+    "cantidad": 1,
+    "modelo": "MBF8504"
+  },
+  {
+    "codigoFabrica": "R03019000007",
+    "codigoSAP": 509972,
+    "cantidad": 1,
+    "modelo": "MBF8505"
+  },
+  {
+    "codigoFabrica": "R03019000007",
+    "codigoSAP": 509972,
+    "cantidad": 1,
+    "modelo": "MBF8506"
+  },
+  {
+    "codigoFabrica": "R03019000007",
+    "codigoSAP": 509972,
+    "cantidad": 1,
+    "modelo": "MBF8507"
+  },
+  {
+    "codigoFabrica": "R03019000007",
+    "codigoSAP": 509972,
+    "cantidad": 1,
+    "modelo": "MBF8508"
+  },
+  {
+    "codigoFabrica": "R03019000008",
+    "codigoSAP": 509973,
+    "cantidad": 1,
+    "modelo": "MBF8501"
+  },
+  {
+    "codigoFabrica": "R03019000008",
+    "codigoSAP": 509973,
+    "cantidad": 1,
+    "modelo": "MBF8502"
+  },
+  {
+    "codigoFabrica": "R03019000008",
+    "codigoSAP": 509973,
+    "cantidad": 1,
+    "modelo": "MBF8503"
+  },
+  {
+    "codigoFabrica": "R03019000008",
+    "codigoSAP": 509973,
+    "cantidad": 1,
+    "modelo": "MBF8504"
+  },
+  {
+    "codigoFabrica": "R03019000009",
+    "codigoSAP": 509974,
+    "cantidad": 1,
+    "modelo": "MGF8404"
+  },
+  {
+    "codigoFabrica": "R03019000009",
+    "codigoSAP": 509974,
+    "cantidad": 1,
+    "modelo": "MGF8411"
+  },
+  {
+    "codigoFabrica": "R03019000009",
+    "codigoSAP": 509974,
+    "cantidad": 1,
+    "modelo": "MSF8304"
+  },
+  {
+    "codigoFabrica": "R03019000010",
+    "codigoSAP": 509975,
+    "cantidad": 1,
+    "modelo": "MGF8403"
+  },
+  {
+    "codigoFabrica": "R03019000010",
+    "codigoSAP": 509975,
+    "cantidad": 1,
+    "modelo": "MGF8407"
+  },
+  {
+    "codigoFabrica": "R03019000010",
+    "codigoSAP": 509975,
+    "cantidad": 1,
+    "modelo": "MGF8410"
+  },
+  {
+    "codigoFabrica": "R03019000010",
+    "codigoSAP": 509975,
+    "cantidad": 1,
+    "modelo": "MSF8303"
+  },
+  {
+    "codigoFabrica": "R03019000011",
+    "codigoSAP": 509976,
+    "cantidad": 1,
+    "modelo": "MGF8402"
+  },
+  {
+    "codigoFabrica": "R03019000011",
+    "codigoSAP": 509976,
+    "cantidad": 1,
+    "modelo": "MGF8406"
+  },
+  {
+    "codigoFabrica": "R03019000011",
+    "codigoSAP": 509976,
+    "cantidad": 1,
+    "modelo": "MGF8409"
+  },
+  {
+    "codigoFabrica": "R03019000011",
+    "codigoSAP": 509976,
+    "cantidad": 1,
+    "modelo": "MGF8413"
+  },
+  {
+    "codigoFabrica": "R03019000011",
+    "codigoSAP": 509976,
+    "cantidad": 1,
+    "modelo": "MSF3610"
+  },
+  {
+    "codigoFabrica": "R03019000011",
+    "codigoSAP": 509976,
+    "cantidad": 1,
+    "modelo": "MSF8302"
+  },
+  {
+    "codigoFabrica": "R03019000012",
+    "codigoSAP": 509977,
+    "cantidad": 1,
+    "modelo": "MGF8401"
+  },
+  {
+    "codigoFabrica": "R03019000012",
+    "codigoSAP": 509977,
+    "cantidad": 1,
+    "modelo": "MGF8405"
+  },
+  {
+    "codigoFabrica": "R03019000012",
+    "codigoSAP": 509977,
+    "cantidad": 1,
+    "modelo": "MGF8408"
+  },
+  {
+    "codigoFabrica": "R03019000012",
+    "codigoSAP": 509977,
+    "cantidad": 1,
+    "modelo": "MGF8412"
+  },
+  {
+    "codigoFabrica": "R03019000013",
+    "codigoSAP": 509978,
+    "cantidad": 1,
+    "modelo": "MGF8406"
+  },
+  {
+    "codigoFabrica": "R03019000013",
+    "codigoSAP": 509978,
+    "cantidad": 1,
+    "modelo": "MGF8413"
+  },
+  {
+    "codigoFabrica": "R03019000014",
+    "codigoSAP": 509979,
+    "cantidad": 1,
+    "modelo": "MGF8405"
+  },
+  {
+    "codigoFabrica": "R03019000014",
+    "codigoSAP": 509979,
+    "cantidad": 1,
+    "modelo": "MGF8412"
+  },
+  {
+    "codigoFabrica": "R03019000034",
+    "codigoSAP": 509980,
+    "cantidad": 1,
+    "modelo": "EBF-05B R290 (EBF3656)"
+  },
+  {
+    "codigoFabrica": "R03019000034",
+    "codigoSAP": 509980,
+    "cantidad": 1,
+    "modelo": "EBF-010B R290 (EBF3657)"
+  },
+  {
+    "codigoFabrica": "R03019000035",
+    "codigoSAP": 509981,
+    "cantidad": 1,
+    "modelo": "EBF-05B R290 (EBF3656)"
+  },
+  {
+    "codigoFabrica": "R03019000035",
+    "codigoSAP": 509981,
+    "cantidad": 1,
+    "modelo": "EBF-010B R290 (EBF3657)"
+  },
+  {
+    "codigoFabrica": "R03024000003",
+    "codigoSAP": 509982,
+    "cantidad": 1,
+    "modelo": "MBF8501"
+  },
+  {
+    "codigoFabrica": "R03024000003",
+    "codigoSAP": 509982,
+    "cantidad": 1,
+    "modelo": "MBF8502"
+  },
+  {
+    "codigoFabrica": "R03024000003",
+    "codigoSAP": 509982,
+    "cantidad": 1,
+    "modelo": "MBF8504"
+  },
+  {
+    "codigoFabrica": "R03024000003",
+    "codigoSAP": 509982,
+    "cantidad": 1,
+    "modelo": "MBF8505"
+  },
+  {
+    "codigoFabrica": "R03024000003",
+    "codigoSAP": 509982,
+    "cantidad": 1,
+    "modelo": "MBF8506"
+  },
+  {
+    "codigoFabrica": "R03024000003",
+    "codigoSAP": 509982,
+    "cantidad": 1,
+    "modelo": "MBF8508"
+  },
+  {
+    "codigoFabrica": "R03024000003",
+    "codigoSAP": 509982,
+    "cantidad": 1,
+    "modelo": "MKC58"
+  },
+  {
+    "codigoFabrica": "R03024000010",
+    "codigoSAP": 509983,
+    "cantidad": 1,
+    "modelo": "AEFF-50-1"
+  },
+  {
+    "codigoFabrica": "R03024000010",
+    "codigoSAP": 509983,
+    "cantidad": 1,
+    "modelo": "AEFF-50-1B"
+  },
+  {
+    "codigoFabrica": "R03027000006",
+    "codigoSAP": 509984,
+    "cantidad": 1,
+    "modelo": "AEFF-50-1"
+  },
+  {
+    "codigoFabrica": "R03027000006",
+    "codigoSAP": 509984,
+    "cantidad": 1,
+    "modelo": "AEFF-50-1B"
+  },
+  {
+    "codigoFabrica": "R03027000016",
+    "codigoSAP": 509985,
+    "cantidad": 1,
+    "modelo": "AEFF-50-1B"
+  },
+  {
+    "codigoFabrica": "R03099000011",
+    "codigoSAP": 509986,
+    "cantidad": 1,
+    "modelo": "MBF8501"
+  },
+  {
+    "codigoFabrica": "R03099000011",
+    "codigoSAP": 509986,
+    "cantidad": 1,
+    "modelo": "MBF8502"
+  },
+  {
+    "codigoFabrica": "R03099000011",
+    "codigoSAP": 509986,
+    "cantidad": 1,
+    "modelo": "MBF8504"
+  },
+  {
+    "codigoFabrica": "R03099000011",
+    "codigoSAP": 509986,
+    "cantidad": 1,
+    "modelo": "MBF8505"
+  },
+  {
+    "codigoFabrica": "R03099000011",
+    "codigoSAP": 509986,
+    "cantidad": 1,
+    "modelo": "MBF8506"
+  },
+  {
+    "codigoFabrica": "R03099000011",
+    "codigoSAP": 509986,
+    "cantidad": 1,
+    "modelo": "MBF8508"
+  },
+  {
     "codigoFabrica": "69569.1",
     "codigoSAP": 509987,
     "cantidad": 1,
@@ -88540,6 +90604,186 @@ const datosDespiece = [
     "codigoSAP": 509988,
     "cantidad": 1,
     "modelo": "CSE"
+  },
+  {
+    "codigoFabrica": "R04003000046",
+    "codigoSAP": 509989,
+    "cantidad": 1,
+    "modelo": "MGF8401"
+  },
+  {
+    "codigoFabrica": "R04003000046",
+    "codigoSAP": 509989,
+    "cantidad": 1,
+    "modelo": "MGF8405"
+  },
+  {
+    "codigoFabrica": "R04003000046",
+    "codigoSAP": 509989,
+    "cantidad": 1,
+    "modelo": "MGF8408"
+  },
+  {
+    "codigoFabrica": "R04003000046",
+    "codigoSAP": 509989,
+    "cantidad": 1,
+    "modelo": "MGF8412"
+  },
+  {
+    "codigoFabrica": "R04003000047",
+    "codigoSAP": 509990,
+    "cantidad": 1,
+    "modelo": "MGF8403"
+  },
+  {
+    "codigoFabrica": "R04003000047",
+    "codigoSAP": 509990,
+    "cantidad": 1,
+    "modelo": "MGF8407"
+  },
+  {
+    "codigoFabrica": "R04003000047",
+    "codigoSAP": 509990,
+    "cantidad": 1,
+    "modelo": "MGF8410"
+  },
+  {
+    "codigoFabrica": "R04003000047",
+    "codigoSAP": 509990,
+    "cantidad": 1,
+    "modelo": "MSF8303"
+  },
+  {
+    "codigoFabrica": "R04003000048",
+    "codigoSAP": 509991,
+    "cantidad": 1,
+    "modelo": "MGF8402"
+  },
+  {
+    "codigoFabrica": "R04003000048",
+    "codigoSAP": 509991,
+    "cantidad": 1,
+    "modelo": "MGF8404"
+  },
+  {
+    "codigoFabrica": "R04003000048",
+    "codigoSAP": 509991,
+    "cantidad": 1,
+    "modelo": "MGF8406"
+  },
+  {
+    "codigoFabrica": "R04003000048",
+    "codigoSAP": 509991,
+    "cantidad": 1,
+    "modelo": "MGF8409"
+  },
+  {
+    "codigoFabrica": "R04003000048",
+    "codigoSAP": 509991,
+    "cantidad": 1,
+    "modelo": "MGF8411"
+  },
+  {
+    "codigoFabrica": "R04003000048",
+    "codigoSAP": 509991,
+    "cantidad": 1,
+    "modelo": "MGF8413"
+  },
+  {
+    "codigoFabrica": "R04003000048",
+    "codigoSAP": 509991,
+    "cantidad": 1,
+    "modelo": "MSF8302"
+  },
+  {
+    "codigoFabrica": "R04003000048",
+    "codigoSAP": 509991,
+    "cantidad": 1,
+    "modelo": "MSF8304"
+  },
+  {
+    "codigoFabrica": "R04003000053",
+    "codigoSAP": 509992,
+    "cantidad": 1,
+    "modelo": "MBF8501"
+  },
+  {
+    "codigoFabrica": "R04003000053",
+    "codigoSAP": 509992,
+    "cantidad": 1,
+    "modelo": "MBF8503"
+  },
+  {
+    "codigoFabrica": "R04003000053",
+    "codigoSAP": 509992,
+    "cantidad": 1,
+    "modelo": "MBF8504"
+  },
+  {
+    "codigoFabrica": "R04003000053",
+    "codigoSAP": 509992,
+    "cantidad": 1,
+    "modelo": "MBF8505"
+  },
+  {
+    "codigoFabrica": "R04003000053",
+    "codigoSAP": 509992,
+    "cantidad": 1,
+    "modelo": "MBF8507"
+  },
+  {
+    "codigoFabrica": "R04003000053",
+    "codigoSAP": 509992,
+    "cantidad": 1,
+    "modelo": "MBF8508"
+  },
+  {
+    "codigoFabrica": "R04011000088",
+    "codigoSAP": 509993,
+    "cantidad": 1,
+    "modelo": "MBF8501"
+  },
+  {
+    "codigoFabrica": "R04011000088",
+    "codigoSAP": 509993,
+    "cantidad": 1,
+    "modelo": "MBF8502"
+  },
+  {
+    "codigoFabrica": "R04011000088",
+    "codigoSAP": 509993,
+    "cantidad": 1,
+    "modelo": "MBF8503"
+  },
+  {
+    "codigoFabrica": "R04011000088",
+    "codigoSAP": 509993,
+    "cantidad": 1,
+    "modelo": "MBF8504"
+  },
+  {
+    "codigoFabrica": "R04011000088",
+    "codigoSAP": 509993,
+    "cantidad": 1,
+    "modelo": "MBF8505"
+  },
+  {
+    "codigoFabrica": "R04011000088",
+    "codigoSAP": 509993,
+    "cantidad": 1,
+    "modelo": "MBF8506"
+  },
+  {
+    "codigoFabrica": "R04011000088",
+    "codigoSAP": 509993,
+    "cantidad": 1,
+    "modelo": "MBF8507"
+  },
+  {
+    "codigoFabrica": "R04011000088",
+    "codigoSAP": 509993,
+    "cantidad": 1,
+    "modelo": "MBF8508"
   },
   {
     "codigoFabrica": "61197.2",
@@ -88560,6 +90804,1224 @@ const datosDespiece = [
     "modelo": "VFP-400"
   },
   {
+    "codigoFabrica": "R04099000011",
+    "codigoSAP": 509997,
+    "cantidad": 1,
+    "modelo": "MPF8201"
+  },
+  {
+    "codigoFabrica": "R04099000011",
+    "codigoSAP": 509997,
+    "cantidad": 1,
+    "modelo": "MPF8202"
+  },
+  {
+    "codigoFabrica": "R04099000011",
+    "codigoSAP": 509997,
+    "cantidad": 1,
+    "modelo": "MSF3610"
+  },
+  {
+    "codigoFabrica": "R04099000011",
+    "codigoSAP": 509997,
+    "cantidad": 1,
+    "modelo": "MSF8302"
+  },
+  {
+    "codigoFabrica": "R04099000011",
+    "codigoSAP": 509997,
+    "cantidad": 1,
+    "modelo": "MSF8303"
+  },
+  {
+    "codigoFabrica": "R04099000011",
+    "codigoSAP": 509997,
+    "cantidad": 1,
+    "modelo": "MSF8304"
+  },
+  {
+    "codigoFabrica": "R06001000002",
+    "codigoSAP": 509998,
+    "cantidad": 1,
+    "modelo": "MGF8448"
+  },
+  {
+    "codigoFabrica": "R06001000002",
+    "codigoSAP": 509998,
+    "cantidad": 1,
+    "modelo": "MGF8450"
+  },
+  {
+    "codigoFabrica": "R06001000002",
+    "codigoSAP": 509998,
+    "cantidad": 1,
+    "modelo": "MGF8451"
+  },
+  {
+    "codigoFabrica": "R06001000002",
+    "codigoSAP": 509998,
+    "cantidad": 1,
+    "modelo": "MPF8201"
+  },
+  {
+    "codigoFabrica": "R06001000002",
+    "codigoSAP": 509998,
+    "cantidad": 1,
+    "modelo": "MPF8202"
+  },
+  {
+    "codigoFabrica": "R06001000004",
+    "codigoSAP": 509999,
+    "cantidad": 1,
+    "modelo": "MGF8448"
+  },
+  {
+    "codigoFabrica": "R06001000004",
+    "codigoSAP": 509999,
+    "cantidad": 1,
+    "modelo": "MGF8450"
+  },
+  {
+    "codigoFabrica": "R06001000004",
+    "codigoSAP": 509999,
+    "cantidad": 1,
+    "modelo": "MGF8451"
+  },
+  {
+    "codigoFabrica": "R06001000004",
+    "codigoSAP": 509999,
+    "cantidad": 1,
+    "modelo": "MPF8201"
+  },
+  {
+    "codigoFabrica": "R06001000004",
+    "codigoSAP": 509999,
+    "cantidad": 1,
+    "modelo": "MPF8202"
+  },
+  {
+    "codigoFabrica": "R06001000010",
+    "codigoSAP": 510000,
+    "cantidad": 1,
+    "modelo": "MBF8501"
+  },
+  {
+    "codigoFabrica": "R06001000010",
+    "codigoSAP": 510000,
+    "cantidad": 1,
+    "modelo": "MBF8502"
+  },
+  {
+    "codigoFabrica": "R06001000010",
+    "codigoSAP": 510000,
+    "cantidad": 1,
+    "modelo": "MBF8503"
+  },
+  {
+    "codigoFabrica": "R06001000010",
+    "codigoSAP": 510000,
+    "cantidad": 1,
+    "modelo": "MBF8504"
+  },
+  {
+    "codigoFabrica": "R06001000010",
+    "codigoSAP": 510000,
+    "cantidad": 1,
+    "modelo": "MBF8505"
+  },
+  {
+    "codigoFabrica": "R06001000010",
+    "codigoSAP": 510000,
+    "cantidad": 1,
+    "modelo": "MBF8506"
+  },
+  {
+    "codigoFabrica": "R06001000010",
+    "codigoSAP": 510000,
+    "cantidad": 1,
+    "modelo": "MBF8507"
+  },
+  {
+    "codigoFabrica": "R06001000010",
+    "codigoSAP": 510000,
+    "cantidad": 1,
+    "modelo": "MBF8508"
+  },
+  {
+    "codigoFabrica": "R06001000011",
+    "codigoSAP": 510001,
+    "cantidad": 1,
+    "modelo": "MBF8501"
+  },
+  {
+    "codigoFabrica": "R06001000011",
+    "codigoSAP": 510001,
+    "cantidad": 1,
+    "modelo": "MBF8502"
+  },
+  {
+    "codigoFabrica": "R06001000011",
+    "codigoSAP": 510001,
+    "cantidad": 1,
+    "modelo": "MBF8503"
+  },
+  {
+    "codigoFabrica": "R06001000011",
+    "codigoSAP": 510001,
+    "cantidad": 1,
+    "modelo": "MBF8504"
+  },
+  {
+    "codigoFabrica": "R06001000011",
+    "codigoSAP": 510001,
+    "cantidad": 1,
+    "modelo": "MBF8505"
+  },
+  {
+    "codigoFabrica": "R06001000011",
+    "codigoSAP": 510001,
+    "cantidad": 1,
+    "modelo": "MBF8506"
+  },
+  {
+    "codigoFabrica": "R06001000011",
+    "codigoSAP": 510001,
+    "cantidad": 1,
+    "modelo": "MBF8507"
+  },
+  {
+    "codigoFabrica": "R06001000011",
+    "codigoSAP": 510001,
+    "cantidad": 1,
+    "modelo": "MBF8508"
+  },
+  {
+    "codigoFabrica": "R06001000015",
+    "codigoSAP": 510002,
+    "cantidad": 1,
+    "modelo": "EBF-05B R290 (EBF3656)"
+  },
+  {
+    "codigoFabrica": "R06001000015",
+    "codigoSAP": 510002,
+    "cantidad": 1,
+    "modelo": "MGF8401"
+  },
+  {
+    "codigoFabrica": "R06001000015",
+    "codigoSAP": 510002,
+    "cantidad": 1,
+    "modelo": "MGF8402"
+  },
+  {
+    "codigoFabrica": "R06001000015",
+    "codigoSAP": 510002,
+    "cantidad": 1,
+    "modelo": "MGF8403"
+  },
+  {
+    "codigoFabrica": "R06001000015",
+    "codigoSAP": 510002,
+    "cantidad": 1,
+    "modelo": "MGF8404"
+  },
+  {
+    "codigoFabrica": "R06001000015",
+    "codigoSAP": 510002,
+    "cantidad": 1,
+    "modelo": "MGF8405"
+  },
+  {
+    "codigoFabrica": "R06001000015",
+    "codigoSAP": 510002,
+    "cantidad": 1,
+    "modelo": "MGF8406"
+  },
+  {
+    "codigoFabrica": "R06001000015",
+    "codigoSAP": 510002,
+    "cantidad": 1,
+    "modelo": "MGF8407"
+  },
+  {
+    "codigoFabrica": "R06001000015",
+    "codigoSAP": 510002,
+    "cantidad": 1,
+    "modelo": "MGF8408"
+  },
+  {
+    "codigoFabrica": "R06001000015",
+    "codigoSAP": 510002,
+    "cantidad": 1,
+    "modelo": "MGF8410"
+  },
+  {
+    "codigoFabrica": "R06001000015",
+    "codigoSAP": 510002,
+    "cantidad": 1,
+    "modelo": "MGF8411"
+  },
+  {
+    "codigoFabrica": "R06001000015",
+    "codigoSAP": 510002,
+    "cantidad": 1,
+    "modelo": "MGF8412"
+  },
+  {
+    "codigoFabrica": "R06001000015",
+    "codigoSAP": 510002,
+    "cantidad": 1,
+    "modelo": "MGF8413"
+  },
+  {
+    "codigoFabrica": "R06001000015",
+    "codigoSAP": 510002,
+    "cantidad": 1,
+    "modelo": "MKC58"
+  },
+  {
+    "codigoFabrica": "R06001000015",
+    "codigoSAP": 510002,
+    "cantidad": 1,
+    "modelo": "MSF3610"
+  },
+  {
+    "codigoFabrica": "R06001000015",
+    "codigoSAP": 510002,
+    "cantidad": 1,
+    "modelo": "MSF8302"
+  },
+  {
+    "codigoFabrica": "R06001000015",
+    "codigoSAP": 510002,
+    "cantidad": 1,
+    "modelo": "MSF8303"
+  },
+  {
+    "codigoFabrica": "R06001000015",
+    "codigoSAP": 510002,
+    "cantidad": 1,
+    "modelo": "MSF8304"
+  },
+  {
+    "codigoFabrica": "R06001000016",
+    "codigoSAP": 510003,
+    "cantidad": 1,
+    "modelo": "MGF8401"
+  },
+  {
+    "codigoFabrica": "R06001000016",
+    "codigoSAP": 510003,
+    "cantidad": 1,
+    "modelo": "MGF8402"
+  },
+  {
+    "codigoFabrica": "R06001000016",
+    "codigoSAP": 510003,
+    "cantidad": 1,
+    "modelo": "MGF8403"
+  },
+  {
+    "codigoFabrica": "R06001000016",
+    "codigoSAP": 510003,
+    "cantidad": 1,
+    "modelo": "MGF8404"
+  },
+  {
+    "codigoFabrica": "R06001000016",
+    "codigoSAP": 510003,
+    "cantidad": 1,
+    "modelo": "MGF8405"
+  },
+  {
+    "codigoFabrica": "R06001000016",
+    "codigoSAP": 510003,
+    "cantidad": 1,
+    "modelo": "MGF8406"
+  },
+  {
+    "codigoFabrica": "R06001000016",
+    "codigoSAP": 510003,
+    "cantidad": 1,
+    "modelo": "MGF8407"
+  },
+  {
+    "codigoFabrica": "R06001000016",
+    "codigoSAP": 510003,
+    "cantidad": 1,
+    "modelo": "MGF8408"
+  },
+  {
+    "codigoFabrica": "R06001000016",
+    "codigoSAP": 510003,
+    "cantidad": 1,
+    "modelo": "MGF8410"
+  },
+  {
+    "codigoFabrica": "R06001000016",
+    "codigoSAP": 510003,
+    "cantidad": 1,
+    "modelo": "MGF8411"
+  },
+  {
+    "codigoFabrica": "R06001000016",
+    "codigoSAP": 510003,
+    "cantidad": 1,
+    "modelo": "MGF8412"
+  },
+  {
+    "codigoFabrica": "R06001000016",
+    "codigoSAP": 510003,
+    "cantidad": 1,
+    "modelo": "MGF8413"
+  },
+  {
+    "codigoFabrica": "R06001000016",
+    "codigoSAP": 510003,
+    "cantidad": 1,
+    "modelo": "MKC58"
+  },
+  {
+    "codigoFabrica": "R06001000016",
+    "codigoSAP": 510003,
+    "cantidad": 1,
+    "modelo": "MSF3610"
+  },
+  {
+    "codigoFabrica": "R06001000016",
+    "codigoSAP": 510003,
+    "cantidad": 1,
+    "modelo": "MSF8302"
+  },
+  {
+    "codigoFabrica": "R06001000016",
+    "codigoSAP": 510003,
+    "cantidad": 1,
+    "modelo": "MSF8303"
+  },
+  {
+    "codigoFabrica": "R06001000016",
+    "codigoSAP": 510003,
+    "cantidad": 1,
+    "modelo": "MSF8304"
+  },
+  {
+    "codigoFabrica": "R06003000004",
+    "codigoSAP": 510004,
+    "cantidad": 1,
+    "modelo": "EBF-010B R290 (EBF3657)"
+  },
+  {
+    "codigoFabrica": "R06003000004",
+    "codigoSAP": 510004,
+    "cantidad": 1,
+    "modelo": "MBF8501"
+  },
+  {
+    "codigoFabrica": "R06003000004",
+    "codigoSAP": 510004,
+    "cantidad": 1,
+    "modelo": "MBF8502"
+  },
+  {
+    "codigoFabrica": "R06003000004",
+    "codigoSAP": 510004,
+    "cantidad": 1,
+    "modelo": "MBF8503"
+  },
+  {
+    "codigoFabrica": "R06003000004",
+    "codigoSAP": 510004,
+    "cantidad": 1,
+    "modelo": "MBF8504"
+  },
+  {
+    "codigoFabrica": "R06003000004",
+    "codigoSAP": 510004,
+    "cantidad": 1,
+    "modelo": "MBF8505"
+  },
+  {
+    "codigoFabrica": "R06003000004",
+    "codigoSAP": 510004,
+    "cantidad": 1,
+    "modelo": "MBF8506"
+  },
+  {
+    "codigoFabrica": "R06003000004",
+    "codigoSAP": 510004,
+    "cantidad": 1,
+    "modelo": "MBF8507"
+  },
+  {
+    "codigoFabrica": "R06003000004",
+    "codigoSAP": 510004,
+    "cantidad": 1,
+    "modelo": "MBF8508"
+  },
+  {
+    "codigoFabrica": "R06003000004",
+    "codigoSAP": 510004,
+    "cantidad": 1,
+    "modelo": "MKC58"
+  },
+  {
+    "codigoFabrica": "R06004000009",
+    "codigoSAP": 510005,
+    "cantidad": 1,
+    "modelo": "MGF8402"
+  },
+  {
+    "codigoFabrica": "R06004000009",
+    "codigoSAP": 510005,
+    "cantidad": 1,
+    "modelo": "MGF8404"
+  },
+  {
+    "codigoFabrica": "R06004000009",
+    "codigoSAP": 510005,
+    "cantidad": 1,
+    "modelo": "MGF8406"
+  },
+  {
+    "codigoFabrica": "R06004000009",
+    "codigoSAP": 510005,
+    "cantidad": 1,
+    "modelo": "MGF8411"
+  },
+  {
+    "codigoFabrica": "R06004000009",
+    "codigoSAP": 510005,
+    "cantidad": 1,
+    "modelo": "MSF8304"
+  },
+  {
+    "codigoFabrica": "R06004000036",
+    "codigoSAP": 510006,
+    "cantidad": 1,
+    "modelo": "MBF8503"
+  },
+  {
+    "codigoFabrica": "R06004000036",
+    "codigoSAP": 510006,
+    "cantidad": 1,
+    "modelo": "MBF8504"
+  },
+  {
+    "codigoFabrica": "R06004000036",
+    "codigoSAP": 510006,
+    "cantidad": 1,
+    "modelo": "MBF8507"
+  },
+  {
+    "codigoFabrica": "R06004000036",
+    "codigoSAP": 510006,
+    "cantidad": 1,
+    "modelo": "MBF8508"
+  },
+  {
+    "codigoFabrica": "R06007000039",
+    "codigoSAP": 510007,
+    "cantidad": 1,
+    "modelo": "MBF8501"
+  },
+  {
+    "codigoFabrica": "R06007000039",
+    "codigoSAP": 510007,
+    "cantidad": 1,
+    "modelo": "MBF8502"
+  },
+  {
+    "codigoFabrica": "R06007000039",
+    "codigoSAP": 510007,
+    "cantidad": 1,
+    "modelo": "MBF8503"
+  },
+  {
+    "codigoFabrica": "R06007000039",
+    "codigoSAP": 510007,
+    "cantidad": 1,
+    "modelo": "MBF8504"
+  },
+  {
+    "codigoFabrica": "R06007000039",
+    "codigoSAP": 510007,
+    "cantidad": 1,
+    "modelo": "MBF8505"
+  },
+  {
+    "codigoFabrica": "R06007000039",
+    "codigoSAP": 510007,
+    "cantidad": 1,
+    "modelo": "MBF8506"
+  },
+  {
+    "codigoFabrica": "R06007000039",
+    "codigoSAP": 510007,
+    "cantidad": 1,
+    "modelo": "MBF8507"
+  },
+  {
+    "codigoFabrica": "R06007000039",
+    "codigoSAP": 510007,
+    "cantidad": 1,
+    "modelo": "MBF8508"
+  },
+  {
+    "codigoFabrica": "R06007000040",
+    "codigoSAP": 510008,
+    "cantidad": 1,
+    "modelo": "MBF8502"
+  },
+  {
+    "codigoFabrica": "R06007000040",
+    "codigoSAP": 510008,
+    "cantidad": 1,
+    "modelo": "MBF8504"
+  },
+  {
+    "codigoFabrica": "R06007000040",
+    "codigoSAP": 510008,
+    "cantidad": 1,
+    "modelo": "MBF8506"
+  },
+  {
+    "codigoFabrica": "R06007000040",
+    "codigoSAP": 510008,
+    "cantidad": 1,
+    "modelo": "MBF8508"
+  },
+  {
+    "codigoFabrica": "R06007000041",
+    "codigoSAP": 510009,
+    "cantidad": 1,
+    "modelo": "MBF8501"
+  },
+  {
+    "codigoFabrica": "R06007000041",
+    "codigoSAP": 510009,
+    "cantidad": 1,
+    "modelo": "MBF8502"
+  },
+  {
+    "codigoFabrica": "R06007000041",
+    "codigoSAP": 510009,
+    "cantidad": 1,
+    "modelo": "MBF8503"
+  },
+  {
+    "codigoFabrica": "R06007000041",
+    "codigoSAP": 510009,
+    "cantidad": 1,
+    "modelo": "MBF8504"
+  },
+  {
+    "codigoFabrica": "R06007000041",
+    "codigoSAP": 510009,
+    "cantidad": 1,
+    "modelo": "MBF8505"
+  },
+  {
+    "codigoFabrica": "R06007000041",
+    "codigoSAP": 510009,
+    "cantidad": 1,
+    "modelo": "MBF8506"
+  },
+  {
+    "codigoFabrica": "R06007000041",
+    "codigoSAP": 510009,
+    "cantidad": 1,
+    "modelo": "MBF8507"
+  },
+  {
+    "codigoFabrica": "R06007000041",
+    "codigoSAP": 510009,
+    "cantidad": 1,
+    "modelo": "MBF8508"
+  },
+  {
+    "codigoFabrica": "R06007000042",
+    "codigoSAP": 510010,
+    "cantidad": 1,
+    "modelo": "MBF8502"
+  },
+  {
+    "codigoFabrica": "R06007000042",
+    "codigoSAP": 510010,
+    "cantidad": 1,
+    "modelo": "MBF8503"
+  },
+  {
+    "codigoFabrica": "R06007000042",
+    "codigoSAP": 510010,
+    "cantidad": 1,
+    "modelo": "MBF8504"
+  },
+  {
+    "codigoFabrica": "R06007000042",
+    "codigoSAP": 510010,
+    "cantidad": 1,
+    "modelo": "MBF8506"
+  },
+  {
+    "codigoFabrica": "R06007000042",
+    "codigoSAP": 510010,
+    "cantidad": 1,
+    "modelo": "MBF8507"
+  },
+  {
+    "codigoFabrica": "R06007000042",
+    "codigoSAP": 510010,
+    "cantidad": 1,
+    "modelo": "MBF8508"
+  },
+  {
+    "codigoFabrica": "R06007000043",
+    "codigoSAP": 510011,
+    "cantidad": 1,
+    "modelo": "MGF8401"
+  },
+  {
+    "codigoFabrica": "R06007000043",
+    "codigoSAP": 510011,
+    "cantidad": 1,
+    "modelo": "MGF8402"
+  },
+  {
+    "codigoFabrica": "R06007000043",
+    "codigoSAP": 510011,
+    "cantidad": 1,
+    "modelo": "MGF8403"
+  },
+  {
+    "codigoFabrica": "R06007000043",
+    "codigoSAP": 510011,
+    "cantidad": 1,
+    "modelo": "MGF8404"
+  },
+  {
+    "codigoFabrica": "R06007000043",
+    "codigoSAP": 510011,
+    "cantidad": 1,
+    "modelo": "MGF8405"
+  },
+  {
+    "codigoFabrica": "R06007000043",
+    "codigoSAP": 510011,
+    "cantidad": 1,
+    "modelo": "MGF8406"
+  },
+  {
+    "codigoFabrica": "R06007000043",
+    "codigoSAP": 510011,
+    "cantidad": 1,
+    "modelo": "MGF8407"
+  },
+  {
+    "codigoFabrica": "R06007000043",
+    "codigoSAP": 510011,
+    "cantidad": 1,
+    "modelo": "MGF8408"
+  },
+  {
+    "codigoFabrica": "R06007000043",
+    "codigoSAP": 510011,
+    "cantidad": 1,
+    "modelo": "MGF8409"
+  },
+  {
+    "codigoFabrica": "R06007000043",
+    "codigoSAP": 510011,
+    "cantidad": 1,
+    "modelo": "MGF8410"
+  },
+  {
+    "codigoFabrica": "R06007000043",
+    "codigoSAP": 510011,
+    "cantidad": 1,
+    "modelo": "MGF8411"
+  },
+  {
+    "codigoFabrica": "R06007000043",
+    "codigoSAP": 510011,
+    "cantidad": 1,
+    "modelo": "MGF8412"
+  },
+  {
+    "codigoFabrica": "R06007000043",
+    "codigoSAP": 510011,
+    "cantidad": 1,
+    "modelo": "MGF8413"
+  },
+  {
+    "codigoFabrica": "R06007000043",
+    "codigoSAP": 510011,
+    "cantidad": 1,
+    "modelo": "MPF8202"
+  },
+  {
+    "codigoFabrica": "R06007000043",
+    "codigoSAP": 510011,
+    "cantidad": 1,
+    "modelo": "MSF3610"
+  },
+  {
+    "codigoFabrica": "R06007000043",
+    "codigoSAP": 510011,
+    "cantidad": 1,
+    "modelo": "MSF8302"
+  },
+  {
+    "codigoFabrica": "R06007000043",
+    "codigoSAP": 510011,
+    "cantidad": 1,
+    "modelo": "MSF8303"
+  },
+  {
+    "codigoFabrica": "R06007000043",
+    "codigoSAP": 510011,
+    "cantidad": 1,
+    "modelo": "MSF8304"
+  },
+  {
+    "codigoFabrica": "R06007000044",
+    "codigoSAP": 510012,
+    "cantidad": 1,
+    "modelo": "MGF8402"
+  },
+  {
+    "codigoFabrica": "R06007000044",
+    "codigoSAP": 510012,
+    "cantidad": 1,
+    "modelo": "MGF8403"
+  },
+  {
+    "codigoFabrica": "R06007000044",
+    "codigoSAP": 510012,
+    "cantidad": 1,
+    "modelo": "MGF8404"
+  },
+  {
+    "codigoFabrica": "R06007000044",
+    "codigoSAP": 510012,
+    "cantidad": 1,
+    "modelo": "MGF8406"
+  },
+  {
+    "codigoFabrica": "R06007000044",
+    "codigoSAP": 510012,
+    "cantidad": 1,
+    "modelo": "MGF8407"
+  },
+  {
+    "codigoFabrica": "R06007000044",
+    "codigoSAP": 510012,
+    "cantidad": 1,
+    "modelo": "MGF8409"
+  },
+  {
+    "codigoFabrica": "R06007000044",
+    "codigoSAP": 510012,
+    "cantidad": 1,
+    "modelo": "MGF8410"
+  },
+  {
+    "codigoFabrica": "R06007000044",
+    "codigoSAP": 510012,
+    "cantidad": 1,
+    "modelo": "MGF8411"
+  },
+  {
+    "codigoFabrica": "R06007000044",
+    "codigoSAP": 510012,
+    "cantidad": 1,
+    "modelo": "MGF8413"
+  },
+  {
+    "codigoFabrica": "R06007000044",
+    "codigoSAP": 510012,
+    "cantidad": 1,
+    "modelo": "MPF8201"
+  },
+  {
+    "codigoFabrica": "R06007000044",
+    "codigoSAP": 510012,
+    "cantidad": 1,
+    "modelo": "MPF8202"
+  },
+  {
+    "codigoFabrica": "R06007000044",
+    "codigoSAP": 510012,
+    "cantidad": 1,
+    "modelo": "MSF3610"
+  },
+  {
+    "codigoFabrica": "R06007000044",
+    "codigoSAP": 510012,
+    "cantidad": 1,
+    "modelo": "MSF8302"
+  },
+  {
+    "codigoFabrica": "R06007000044",
+    "codigoSAP": 510012,
+    "cantidad": 1,
+    "modelo": "MSF8303"
+  },
+  {
+    "codigoFabrica": "R06007000044",
+    "codigoSAP": 510012,
+    "cantidad": 1,
+    "modelo": "MSF8304"
+  },
+  {
+    "codigoFabrica": "R06007000045",
+    "codigoSAP": 510013,
+    "cantidad": 1,
+    "modelo": "MGF8401"
+  },
+  {
+    "codigoFabrica": "R06007000045",
+    "codigoSAP": 510013,
+    "cantidad": 1,
+    "modelo": "MGF8402"
+  },
+  {
+    "codigoFabrica": "R06007000045",
+    "codigoSAP": 510013,
+    "cantidad": 1,
+    "modelo": "MGF8403"
+  },
+  {
+    "codigoFabrica": "R06007000045",
+    "codigoSAP": 510013,
+    "cantidad": 1,
+    "modelo": "MGF8404"
+  },
+  {
+    "codigoFabrica": "R06007000045",
+    "codigoSAP": 510013,
+    "cantidad": 1,
+    "modelo": "MGF8405"
+  },
+  {
+    "codigoFabrica": "R06007000045",
+    "codigoSAP": 510013,
+    "cantidad": 1,
+    "modelo": "MGF8406"
+  },
+  {
+    "codigoFabrica": "R06007000045",
+    "codigoSAP": 510013,
+    "cantidad": 1,
+    "modelo": "MGF8407"
+  },
+  {
+    "codigoFabrica": "R06007000045",
+    "codigoSAP": 510013,
+    "cantidad": 1,
+    "modelo": "MGF8408"
+  },
+  {
+    "codigoFabrica": "R06007000045",
+    "codigoSAP": 510013,
+    "cantidad": 1,
+    "modelo": "MGF8409"
+  },
+  {
+    "codigoFabrica": "R06007000045",
+    "codigoSAP": 510013,
+    "cantidad": 1,
+    "modelo": "MGF8410"
+  },
+  {
+    "codigoFabrica": "R06007000045",
+    "codigoSAP": 510013,
+    "cantidad": 1,
+    "modelo": "MGF8411"
+  },
+  {
+    "codigoFabrica": "R06007000045",
+    "codigoSAP": 510013,
+    "cantidad": 1,
+    "modelo": "MGF8412"
+  },
+  {
+    "codigoFabrica": "R06007000045",
+    "codigoSAP": 510013,
+    "cantidad": 1,
+    "modelo": "MGF8413"
+  },
+  {
+    "codigoFabrica": "R06007000045",
+    "codigoSAP": 510013,
+    "cantidad": 1,
+    "modelo": "MPF8202"
+  },
+  {
+    "codigoFabrica": "R06007000045",
+    "codigoSAP": 510013,
+    "cantidad": 1,
+    "modelo": "MSF3610"
+  },
+  {
+    "codigoFabrica": "R06007000045",
+    "codigoSAP": 510013,
+    "cantidad": 1,
+    "modelo": "MSF8302"
+  },
+  {
+    "codigoFabrica": "R06007000045",
+    "codigoSAP": 510013,
+    "cantidad": 1,
+    "modelo": "MSF8303"
+  },
+  {
+    "codigoFabrica": "R06007000045",
+    "codigoSAP": 510013,
+    "cantidad": 1,
+    "modelo": "MSF8304"
+  },
+  {
+    "codigoFabrica": "R06007000046",
+    "codigoSAP": 510014,
+    "cantidad": 1,
+    "modelo": "MGF8402"
+  },
+  {
+    "codigoFabrica": "R06007000046",
+    "codigoSAP": 510014,
+    "cantidad": 1,
+    "modelo": "MGF8403"
+  },
+  {
+    "codigoFabrica": "R06007000046",
+    "codigoSAP": 510014,
+    "cantidad": 1,
+    "modelo": "MGF8404"
+  },
+  {
+    "codigoFabrica": "R06007000046",
+    "codigoSAP": 510014,
+    "cantidad": 1,
+    "modelo": "MGF8406"
+  },
+  {
+    "codigoFabrica": "R06007000046",
+    "codigoSAP": 510014,
+    "cantidad": 1,
+    "modelo": "MGF8407"
+  },
+  {
+    "codigoFabrica": "R06007000046",
+    "codigoSAP": 510014,
+    "cantidad": 1,
+    "modelo": "MGF8409"
+  },
+  {
+    "codigoFabrica": "R06007000046",
+    "codigoSAP": 510014,
+    "cantidad": 1,
+    "modelo": "MGF8410"
+  },
+  {
+    "codigoFabrica": "R06007000046",
+    "codigoSAP": 510014,
+    "cantidad": 1,
+    "modelo": "MGF8411"
+  },
+  {
+    "codigoFabrica": "R06007000046",
+    "codigoSAP": 510014,
+    "cantidad": 1,
+    "modelo": "MGF8413"
+  },
+  {
+    "codigoFabrica": "R06007000046",
+    "codigoSAP": 510014,
+    "cantidad": 1,
+    "modelo": "MPF8201"
+  },
+  {
+    "codigoFabrica": "R06007000046",
+    "codigoSAP": 510014,
+    "cantidad": 1,
+    "modelo": "MPF8202"
+  },
+  {
+    "codigoFabrica": "R06007000046",
+    "codigoSAP": 510014,
+    "cantidad": 1,
+    "modelo": "MSF3610"
+  },
+  {
+    "codigoFabrica": "R06007000046",
+    "codigoSAP": 510014,
+    "cantidad": 1,
+    "modelo": "MSF8302"
+  },
+  {
+    "codigoFabrica": "R06007000046",
+    "codigoSAP": 510014,
+    "cantidad": 1,
+    "modelo": "MSF8303"
+  },
+  {
+    "codigoFabrica": "R06007000046",
+    "codigoSAP": 510014,
+    "cantidad": 1,
+    "modelo": "MSF8304"
+  },
+  {
+    "codigoFabrica": "R06007000083",
+    "codigoSAP": 510015,
+    "cantidad": 1,
+    "modelo": "MBF8501"
+  },
+  {
+    "codigoFabrica": "R06007000083",
+    "codigoSAP": 510015,
+    "cantidad": 1,
+    "modelo": "MBF8503"
+  },
+  {
+    "codigoFabrica": "R06007000083",
+    "codigoSAP": 510015,
+    "cantidad": 1,
+    "modelo": "MBF8504"
+  },
+  {
+    "codigoFabrica": "R06007000083",
+    "codigoSAP": 510015,
+    "cantidad": 1,
+    "modelo": "MBF8505"
+  },
+  {
+    "codigoFabrica": "R06007000083",
+    "codigoSAP": 510015,
+    "cantidad": 1,
+    "modelo": "MBF8507"
+  },
+  {
+    "codigoFabrica": "R06007000083",
+    "codigoSAP": 510015,
+    "cantidad": 1,
+    "modelo": "MBF8508"
+  },
+  {
+    "codigoFabrica": "R06007000086",
+    "codigoSAP": 510016,
+    "cantidad": 1,
+    "modelo": "MGF8401"
+  },
+  {
+    "codigoFabrica": "R06007000086",
+    "codigoSAP": 510016,
+    "cantidad": 1,
+    "modelo": "MGF8402"
+  },
+  {
+    "codigoFabrica": "R06007000086",
+    "codigoSAP": 510016,
+    "cantidad": 1,
+    "modelo": "MGF8403"
+  },
+  {
+    "codigoFabrica": "R06007000086",
+    "codigoSAP": 510016,
+    "cantidad": 1,
+    "modelo": "MGF8404"
+  },
+  {
+    "codigoFabrica": "R06007000086",
+    "codigoSAP": 510016,
+    "cantidad": 1,
+    "modelo": "MGF8405"
+  },
+  {
+    "codigoFabrica": "R06007000086",
+    "codigoSAP": 510016,
+    "cantidad": 1,
+    "modelo": "MGF8406"
+  },
+  {
+    "codigoFabrica": "R06007000086",
+    "codigoSAP": 510016,
+    "cantidad": 1,
+    "modelo": "MGF8407"
+  },
+  {
+    "codigoFabrica": "R06007000086",
+    "codigoSAP": 510016,
+    "cantidad": 1,
+    "modelo": "MGF8408"
+  },
+  {
+    "codigoFabrica": "R06007000086",
+    "codigoSAP": 510016,
+    "cantidad": 1,
+    "modelo": "MGF8409"
+  },
+  {
+    "codigoFabrica": "R06007000086",
+    "codigoSAP": 510016,
+    "cantidad": 1,
+    "modelo": "MGF8410"
+  },
+  {
+    "codigoFabrica": "R06007000086",
+    "codigoSAP": 510016,
+    "cantidad": 1,
+    "modelo": "MGF8411"
+  },
+  {
+    "codigoFabrica": "R06007000086",
+    "codigoSAP": 510016,
+    "cantidad": 1,
+    "modelo": "MGF8412"
+  },
+  {
+    "codigoFabrica": "R06007000086",
+    "codigoSAP": 510016,
+    "cantidad": 1,
+    "modelo": "MGF8413"
+  },
+  {
+    "codigoFabrica": "R06007000086",
+    "codigoSAP": 510016,
+    "cantidad": 1,
+    "modelo": "MPF8201"
+  },
+  {
+    "codigoFabrica": "R06007000086",
+    "codigoSAP": 510016,
+    "cantidad": 1,
+    "modelo": "MPF8202"
+  },
+  {
+    "codigoFabrica": "R06007000086",
+    "codigoSAP": 510016,
+    "cantidad": 1,
+    "modelo": "MSF3610"
+  },
+  {
+    "codigoFabrica": "R06007000086",
+    "codigoSAP": 510016,
+    "cantidad": 1,
+    "modelo": "MSF8302"
+  },
+  {
+    "codigoFabrica": "R06007000086",
+    "codigoSAP": 510016,
+    "cantidad": 1,
+    "modelo": "MSF8303"
+  },
+  {
+    "codigoFabrica": "R06007000086",
+    "codigoSAP": 510016,
+    "cantidad": 1,
+    "modelo": "MSF8304"
+  },
+  {
     "codigoFabrica": "69165.7",
     "codigoSAP": 510017,
     "cantidad": 1,
@@ -88570,6 +92032,54 @@ const datosDespiece = [
     "codigoSAP": 510018,
     "cantidad": 1,
     "modelo": "VFP-400"
+  },
+  {
+    "codigoFabrica": "R06007000101",
+    "codigoSAP": 510019,
+    "cantidad": 1,
+    "modelo": "MBF8501"
+  },
+  {
+    "codigoFabrica": "R06007000101",
+    "codigoSAP": 510019,
+    "cantidad": 1,
+    "modelo": "MBF8502"
+  },
+  {
+    "codigoFabrica": "R06007000101",
+    "codigoSAP": 510019,
+    "cantidad": 1,
+    "modelo": "MBF8503"
+  },
+  {
+    "codigoFabrica": "R06007000101",
+    "codigoSAP": 510019,
+    "cantidad": 1,
+    "modelo": "MBF8504"
+  },
+  {
+    "codigoFabrica": "R06007000101",
+    "codigoSAP": 510019,
+    "cantidad": 1,
+    "modelo": "MBF8505"
+  },
+  {
+    "codigoFabrica": "R06007000101",
+    "codigoSAP": 510019,
+    "cantidad": 1,
+    "modelo": "MBF8506"
+  },
+  {
+    "codigoFabrica": "R06007000101",
+    "codigoSAP": 510019,
+    "cantidad": 1,
+    "modelo": "MBF8507"
+  },
+  {
+    "codigoFabrica": "R06007000101",
+    "codigoSAP": 510019,
+    "cantidad": 1,
+    "modelo": "MBF8508"
   },
   {
     "codigoFabrica": "67273.4",
@@ -88602,16 +92112,148 @@ const datosDespiece = [
     "modelo": "DC-06"
   },
   {
+    "codigoFabrica": "R06015000017",
+    "codigoSAP": 510025,
+    "cantidad": 1,
+    "modelo": "ATMG-36"
+  },
+  {
     "codigoFabrica": "69247.5",
     "codigoSAP": 510026,
     "cantidad": 1,
     "modelo": "DC-06"
   },
   {
+    "codigoFabrica": "R16001000002",
+    "codigoSAP": 510027,
+    "cantidad": 1,
+    "modelo": "ATMG-36"
+  },
+  {
+    "codigoFabrica": "R16001000002",
+    "codigoSAP": 510027,
+    "cantidad": 1,
+    "modelo": "ATMG-48"
+  },
+  {
+    "codigoFabrica": "R16001000004",
+    "codigoSAP": 510028,
+    "cantidad": 1,
+    "modelo": "ATFS-50"
+  },
+  {
+    "codigoFabrica": "R16001000033",
+    "codigoSAP": 510029,
+    "cantidad": 1,
+    "modelo": "AT7G4F-F"
+  },
+  {
+    "codigoFabrica": "R16002000000",
+    "codigoSAP": 510030,
+    "cantidad": 1,
+    "modelo": "ATMG-36"
+  },
+  {
+    "codigoFabrica": "R16002000001",
+    "codigoSAP": 510031,
+    "cantidad": 1,
+    "modelo": "ATMG-36"
+  },
+  {
+    "codigoFabrica": "R16002000005",
+    "codigoSAP": 510032,
+    "cantidad": 1,
+    "modelo": "ATMG-36"
+  },
+  {
+    "codigoFabrica": "R16002000005",
+    "codigoSAP": 510032,
+    "cantidad": 1,
+    "modelo": "ATMG-48"
+  },
+  {
+    "codigoFabrica": "R16002000006",
+    "codigoSAP": 510033,
+    "cantidad": 1,
+    "modelo": "ATFS-50"
+  },
+  {
+    "codigoFabrica": "R16002000038",
+    "codigoSAP": 510034,
+    "cantidad": 1,
+    "modelo": "AT7G4F-F"
+  },
+  {
+    "codigoFabrica": "R16005000001",
+    "codigoSAP": 510035,
+    "cantidad": 1,
+    "modelo": "AT7G4F-F"
+  },
+  {
+    "codigoFabrica": "R16005000015",
+    "codigoSAP": 510036,
+    "cantidad": 1,
+    "modelo": "ATFS-50"
+  },
+  {
+    "codigoFabrica": "R16005000016",
+    "codigoSAP": 510037,
+    "cantidad": 1,
+    "modelo": "AEFF-50-1"
+  },
+  {
+    "codigoFabrica": "R16005000016",
+    "codigoSAP": 510037,
+    "cantidad": 1,
+    "modelo": "AEFF-50-1B"
+  },
+  {
+    "codigoFabrica": "R16005000023",
+    "codigoSAP": 510038,
+    "cantidad": 1,
+    "modelo": "ATMG-36"
+  },
+  {
+    "codigoFabrica": "R16005000023",
+    "codigoSAP": 510038,
+    "cantidad": 1,
+    "modelo": "ATMG-48"
+  },
+  {
+    "codigoFabrica": "R16006000035",
+    "codigoSAP": 510039,
+    "cantidad": 1,
+    "modelo": "AT7G4F-F"
+  },
+  {
+    "codigoFabrica": "R16007000002",
+    "codigoSAP": 510040,
+    "cantidad": 1,
+    "modelo": "ATMG-36"
+  },
+  {
+    "codigoFabrica": "R16007000004",
+    "codigoSAP": 510041,
+    "cantidad": 1,
+    "modelo": "ATMG-36"
+  },
+  {
+    "codigoFabrica": "R16007000004",
+    "codigoSAP": 510041,
+    "cantidad": 1,
+    "modelo": "ATMG-48"
+  },
+  {
     "codigoFabrica": "64306.8",
     "codigoSAP": 510042,
     "cantidad": 1,
     "modelo": "DC-06"
+  },
+  {
+    "codigoFabrica": "R16999000005",
+    "codigoSAP": 510043,
+    "cantidad": 1,
+    "modelo": "AT7G4F-F"
   },
   {
     "codigoFabrica": "Pág 1 - 1",
@@ -88936,5 +92578,761 @@ const datosDespiece = [
     "codigoSAP": 510092,
     "cantidad": 1,
     "modelo": "DC-06"
+  },
+  {
+    "codigoFabrica": "0CK071",
+    "codigoSAP": 510093,
+    "cantidad": 1,
+    "modelo": "ECOE101K2A0"
+  },
+  {
+    "codigoFabrica": "0CK071",
+    "codigoSAP": 510093,
+    "cantidad": 1,
+    "modelo": "ECOE201K2A0"
+  },
+  {
+    "codigoFabrica": "0CK071",
+    "codigoSAP": 510093,
+    "cantidad": 1,
+    "modelo": "ECOE202C2A0"
+  },
+  {
+    "codigoFabrica": "0CK071",
+    "codigoSAP": 510093,
+    "cantidad": 1,
+    "modelo": "ECOG101K2H0"
+  },
+  {
+    "codigoFabrica": "0CK071",
+    "codigoSAP": 510093,
+    "cantidad": 1,
+    "modelo": "ECOG201K2H0"
+  },
+  {
+    "codigoFabrica": "006652",
+    "codigoSAP": 510096,
+    "cantidad": 1,
+    "modelo": "E9FTGHHS00"
+  },
+  {
+    "codigoFabrica": "006652",
+    "codigoSAP": 510096,
+    "cantidad": 1,
+    "modelo": "E9FTGHSP00"
+  },
+  {
+    "codigoFabrica": "006652",
+    "codigoSAP": 510096,
+    "cantidad": 1,
+    "modelo": "E9IILAAOMCA"
+  },
+  {
+    "codigoFabrica": "006652",
+    "codigoSAP": 510096,
+    "cantidad": 1,
+    "modelo": "E9IIMAAOMEA"
+  },
+  {
+    "codigoFabrica": "22.00.722P",
+    "codigoSAP": 510097,
+    "cantidad": 1,
+    "modelo": "ICPXS6X2-3"
+  },
+  {
+    "codigoFabrica": "2021008400",
+    "codigoSAP": 510098,
+    "cantidad": 1,
+    "modelo": "BYM-102X"
+  },
+  {
+    "codigoFabrica": "308X04",
+    "codigoSAP": 510099,
+    "cantidad": 1,
+    "modelo": "EEBMV3"
+  },
+  {
+    "codigoFabrica": "308X04",
+    "codigoSAP": 510099,
+    "cantidad": 1,
+    "modelo": "EEBMV4"
+  },
+  {
+    "codigoFabrica": "308X04",
+    "codigoSAP": 510099,
+    "cantidad": 1,
+    "modelo": "EEPF3"
+  },
+  {
+    "codigoFabrica": "308X04",
+    "codigoSAP": 510099,
+    "cantidad": 1,
+    "modelo": "EEPF4"
+  },
+  {
+    "codigoFabrica": "308X04",
+    "codigoSAP": 510099,
+    "cantidad": 1,
+    "modelo": "SSBMVA3"
+  },
+  {
+    "codigoFabrica": "308X04",
+    "codigoSAP": 510099,
+    "cantidad": 1,
+    "modelo": "SSBMVA4"
+  },
+  {
+    "codigoFabrica": "308X04",
+    "codigoSAP": 510099,
+    "cantidad": 1,
+    "modelo": "SSVASF3"
+  },
+  {
+    "codigoFabrica": "308X04",
+    "codigoSAP": 510099,
+    "cantidad": 1,
+    "modelo": "SSVASF4"
+  },
+  {
+    "codigoFabrica": "308X04",
+    "codigoSAP": 510099,
+    "cantidad": 1,
+    "modelo": "VCB12H"
+  },
+  {
+    "codigoFabrica": "308X04",
+    "codigoSAP": 510099,
+    "cantidad": 1,
+    "modelo": "VCB18H"
+  },
+  {
+    "codigoFabrica": "405X04",
+    "codigoSAP": 510100,
+    "cantidad": 1,
+    "modelo": "EEBMV3"
+  },
+  {
+    "codigoFabrica": "405X04",
+    "codigoSAP": 510100,
+    "cantidad": 1,
+    "modelo": "EEBMV4"
+  },
+  {
+    "codigoFabrica": "405X04",
+    "codigoSAP": 510100,
+    "cantidad": 1,
+    "modelo": "EEPF3"
+  },
+  {
+    "codigoFabrica": "405X04",
+    "codigoSAP": 510100,
+    "cantidad": 1,
+    "modelo": "EEPF4"
+  },
+  {
+    "codigoFabrica": "405X04",
+    "codigoSAP": 510100,
+    "cantidad": 1,
+    "modelo": "SSBMVA3"
+  },
+  {
+    "codigoFabrica": "405X04",
+    "codigoSAP": 510100,
+    "cantidad": 1,
+    "modelo": "SSBMVA4"
+  },
+  {
+    "codigoFabrica": "405X04",
+    "codigoSAP": 510100,
+    "cantidad": 1,
+    "modelo": "SSVASF3"
+  },
+  {
+    "codigoFabrica": "405X04",
+    "codigoSAP": 510100,
+    "cantidad": 1,
+    "modelo": "SSVASF4"
+  },
+  {
+    "codigoFabrica": "KTUBSSF1C",
+    "codigoSAP": 510101,
+    "cantidad": 1,
+    "modelo": "EEBMV3"
+  },
+  {
+    "codigoFabrica": "KTUBSSF1C",
+    "codigoSAP": 510101,
+    "cantidad": 1,
+    "modelo": "EEBMV4"
+  },
+  {
+    "codigoFabrica": "KTUBSSF1C",
+    "codigoSAP": 510101,
+    "cantidad": 1,
+    "modelo": "EEPF3"
+  },
+  {
+    "codigoFabrica": "KTUBSSF1C",
+    "codigoSAP": 510101,
+    "cantidad": 1,
+    "modelo": "EEPF4"
+  },
+  {
+    "codigoFabrica": "KTUBSSF1C",
+    "codigoSAP": 510101,
+    "cantidad": 1,
+    "modelo": "SSBMVA3"
+  },
+  {
+    "codigoFabrica": "KTUBSSF1C",
+    "codigoSAP": 510101,
+    "cantidad": 1,
+    "modelo": "SSBMVA4"
+  },
+  {
+    "codigoFabrica": "KTUBSSF1C",
+    "codigoSAP": 510101,
+    "cantidad": 1,
+    "modelo": "SSVASF3"
+  },
+  {
+    "codigoFabrica": "KTUBSSF1C",
+    "codigoSAP": 510101,
+    "cantidad": 1,
+    "modelo": "SSVASF4"
+  },
+  {
+    "codigoFabrica": "301D34",
+    "codigoSAP": 510102,
+    "cantidad": 1,
+    "modelo": "EEPF3"
+  },
+  {
+    "codigoFabrica": "301D34",
+    "codigoSAP": 510102,
+    "cantidad": 1,
+    "modelo": "EEPF4"
+  },
+  {
+    "codigoFabrica": "302X05",
+    "codigoSAP": 510103,
+    "cantidad": 1,
+    "modelo": "EEPF3"
+  },
+  {
+    "codigoFabrica": "302X05",
+    "codigoSAP": 510103,
+    "cantidad": 1,
+    "modelo": "EEPF4"
+  },
+  {
+    "codigoFabrica": "304X01",
+    "codigoSAP": 510104,
+    "cantidad": 1,
+    "modelo": "EEPF3"
+  },
+  {
+    "codigoFabrica": "304X01",
+    "codigoSAP": 510104,
+    "cantidad": 1,
+    "modelo": "EEPF4"
+  },
+  {
+    "codigoFabrica": "304X40",
+    "codigoSAP": 510105,
+    "cantidad": 1,
+    "modelo": "EEPF3"
+  },
+  {
+    "codigoFabrica": "304X40",
+    "codigoSAP": 510105,
+    "cantidad": 1,
+    "modelo": "EEPF4"
+  },
+  {
+    "codigoFabrica": "304X40",
+    "codigoSAP": 510105,
+    "cantidad": 1,
+    "modelo": "SSVASF3"
+  },
+  {
+    "codigoFabrica": "304X40",
+    "codigoSAP": 510105,
+    "cantidad": 1,
+    "modelo": "SSVASF4"
+  },
+  {
+    "codigoFabrica": "308X57",
+    "codigoSAP": 510106,
+    "cantidad": 1,
+    "modelo": "EEPF3"
+  },
+  {
+    "codigoFabrica": "308X57",
+    "codigoSAP": 510106,
+    "cantidad": 1,
+    "modelo": "EEPF4"
+  },
+  {
+    "codigoFabrica": "304S01",
+    "codigoSAP": 510107,
+    "cantidad": 1,
+    "modelo": "SSBMVA3"
+  },
+  {
+    "codigoFabrica": "304S01",
+    "codigoSAP": 510107,
+    "cantidad": 1,
+    "modelo": "SSBMVA4"
+  },
+  {
+    "codigoFabrica": "304S01",
+    "codigoSAP": 510107,
+    "cantidad": 1,
+    "modelo": "EEBMV3"
+  },
+  {
+    "codigoFabrica": "304S01",
+    "codigoSAP": 510107,
+    "cantidad": 1,
+    "modelo": "EEBMV4"
+  },
+  {
+    "codigoFabrica": "308S03",
+    "codigoSAP": 510108,
+    "cantidad": 1,
+    "modelo": "SSBMVA3"
+  },
+  {
+    "codigoFabrica": "308S03",
+    "codigoSAP": 510108,
+    "cantidad": 1,
+    "modelo": "SSBMVA4"
+  },
+  {
+    "codigoFabrica": "308S03",
+    "codigoSAP": 510108,
+    "cantidad": 1,
+    "modelo": "EEBMV3"
+  },
+  {
+    "codigoFabrica": "308S03",
+    "codigoSAP": 510108,
+    "cantidad": 1,
+    "modelo": "EEBMV4"
+  },
+  {
+    "codigoFabrica": "308X50",
+    "codigoSAP": 510109,
+    "cantidad": 1,
+    "modelo": "SSBMVA3"
+  },
+  {
+    "codigoFabrica": "308X50",
+    "codigoSAP": 510109,
+    "cantidad": 1,
+    "modelo": "SSBMVA4"
+  },
+  {
+    "codigoFabrica": "308X50",
+    "codigoSAP": 510109,
+    "cantidad": 1,
+    "modelo": "EEBMV3"
+  },
+  {
+    "codigoFabrica": "308X50",
+    "codigoSAP": 510109,
+    "cantidad": 1,
+    "modelo": "EEBMV4"
+  },
+  {
+    "codigoFabrica": "405X02",
+    "codigoSAP": 510110,
+    "cantidad": 1,
+    "modelo": "SSBMVA3"
+  },
+  {
+    "codigoFabrica": "405X02",
+    "codigoSAP": 510110,
+    "cantidad": 1,
+    "modelo": "SSBMVA4"
+  },
+  {
+    "codigoFabrica": "405X02",
+    "codigoSAP": 510110,
+    "cantidad": 1,
+    "modelo": "SSVASF3"
+  },
+  {
+    "codigoFabrica": "405X02",
+    "codigoSAP": 510110,
+    "cantidad": 1,
+    "modelo": "SSVASF4"
+  },
+  {
+    "codigoFabrica": "406S03",
+    "codigoSAP": 510111,
+    "cantidad": 1,
+    "modelo": "SSBMVA3"
+  },
+  {
+    "codigoFabrica": "406S03",
+    "codigoSAP": 510111,
+    "cantidad": 1,
+    "modelo": "EEBMV3"
+  },
+  {
+    "codigoFabrica": "406X44",
+    "codigoSAP": 510112,
+    "cantidad": 1,
+    "modelo": "SSBMVA4"
+  },
+  {
+    "codigoFabrica": "406X44",
+    "codigoSAP": 510112,
+    "cantidad": 1,
+    "modelo": "EEBMV4"
+  },
+  {
+    "codigoFabrica": "301D62",
+    "codigoSAP": 510113,
+    "cantidad": 1,
+    "modelo": "SSVASF3"
+  },
+  {
+    "codigoFabrica": "302X35",
+    "codigoSAP": 510114,
+    "cantidad": 1,
+    "modelo": "SSVASF3"
+  },
+  {
+    "codigoFabrica": "302X35",
+    "codigoSAP": 510114,
+    "cantidad": 1,
+    "modelo": "SSVASF4"
+  },
+  {
+    "codigoFabrica": "303S06",
+    "codigoSAP": 510115,
+    "cantidad": 1,
+    "modelo": "SSVASF3"
+  },
+  {
+    "codigoFabrica": "304X04",
+    "codigoSAP": 510116,
+    "cantidad": 1,
+    "modelo": "SSVASF3"
+  },
+  {
+    "codigoFabrica": "304X04",
+    "codigoSAP": 510116,
+    "cantidad": 1,
+    "modelo": "SSVASF4"
+  },
+  {
+    "codigoFabrica": "304X26",
+    "codigoSAP": 510117,
+    "cantidad": 1,
+    "modelo": "SSVASF3"
+  },
+  {
+    "codigoFabrica": "304X26",
+    "codigoSAP": 510117,
+    "cantidad": 1,
+    "modelo": "SSVASF4"
+  },
+  {
+    "codigoFabrica": "304X41",
+    "codigoSAP": 510118,
+    "cantidad": 1,
+    "modelo": "SSVASF3"
+  },
+  {
+    "codigoFabrica": "304X41",
+    "codigoSAP": 510118,
+    "cantidad": 1,
+    "modelo": "SSVASF4"
+  },
+  {
+    "codigoFabrica": "305X03",
+    "codigoSAP": 510119,
+    "cantidad": 1,
+    "modelo": "SSVASF3"
+  },
+  {
+    "codigoFabrica": "305X03",
+    "codigoSAP": 510119,
+    "cantidad": 1,
+    "modelo": "SSVASF4"
+  },
+  {
+    "codigoFabrica": "305X11",
+    "codigoSAP": 510120,
+    "cantidad": 1,
+    "modelo": "SSVASF3"
+  },
+  {
+    "codigoFabrica": "305X11",
+    "codigoSAP": 510120,
+    "cantidad": 1,
+    "modelo": "SSVASF4"
+  },
+  {
+    "codigoFabrica": "307X10",
+    "codigoSAP": 510121,
+    "cantidad": 1,
+    "modelo": "SSVASF3"
+  },
+  {
+    "codigoFabrica": "307X10",
+    "codigoSAP": 510121,
+    "cantidad": 1,
+    "modelo": "SSVASF4"
+  },
+  {
+    "codigoFabrica": "308X03",
+    "codigoSAP": 510122,
+    "cantidad": 1,
+    "modelo": "SSVASF3"
+  },
+  {
+    "codigoFabrica": "308X03",
+    "codigoSAP": 510122,
+    "cantidad": 1,
+    "modelo": "SSVASF4"
+  },
+  {
+    "codigoFabrica": "308X51",
+    "codigoSAP": 510123,
+    "cantidad": 1,
+    "modelo": "SSVASF3"
+  },
+  {
+    "codigoFabrica": "308X51",
+    "codigoSAP": 510123,
+    "cantidad": 1,
+    "modelo": "SSVASF4"
+  },
+  {
+    "codigoFabrica": "301D63",
+    "codigoSAP": 510124,
+    "cantidad": 1,
+    "modelo": "SSVASF4"
+  },
+  {
+    "codigoFabrica": "303S07",
+    "codigoSAP": 510125,
+    "cantidad": 1,
+    "modelo": "SSVASF4"
+  },
+  {
+    "codigoFabrica": "LEDLM850",
+    "codigoSAP": 510126,
+    "cantidad": 1,
+    "modelo": "SSVASF4"
+  },
+  {
+    "codigoFabrica": "301P07_02",
+    "codigoSAP": 510127,
+    "cantidad": 1,
+    "modelo": "VCB12H"
+  },
+  {
+    "codigoFabrica": "304P02",
+    "codigoSAP": 510128,
+    "cantidad": 1,
+    "modelo": "VCB12H"
+  },
+  {
+    "codigoFabrica": "304P02",
+    "codigoSAP": 510128,
+    "cantidad": 1,
+    "modelo": "VCB18H"
+  },
+  {
+    "codigoFabrica": "304P03",
+    "codigoSAP": 510129,
+    "cantidad": 1,
+    "modelo": "VCB12H"
+  },
+  {
+    "codigoFabrica": "304P03",
+    "codigoSAP": 510129,
+    "cantidad": 1,
+    "modelo": "VCB18H"
+  },
+  {
+    "codigoFabrica": "304V01",
+    "codigoSAP": 510130,
+    "cantidad": 1,
+    "modelo": "VCB12H"
+  },
+  {
+    "codigoFabrica": "304V01",
+    "codigoSAP": 510130,
+    "cantidad": 1,
+    "modelo": "VCB18H"
+  },
+  {
+    "codigoFabrica": "305X06",
+    "codigoSAP": 510131,
+    "cantidad": 1,
+    "modelo": "VCB12H"
+  },
+  {
+    "codigoFabrica": "305X06",
+    "codigoSAP": 510131,
+    "cantidad": 1,
+    "modelo": "VCB18H"
+  },
+  {
+    "codigoFabrica": "305X40",
+    "codigoSAP": 510132,
+    "cantidad": 1,
+    "modelo": "VCB12H"
+  },
+  {
+    "codigoFabrica": "305X40",
+    "codigoSAP": 510132,
+    "cantidad": 1,
+    "modelo": "VCB18H"
+  },
+  {
+    "codigoFabrica": "308X20",
+    "codigoSAP": 510133,
+    "cantidad": 1,
+    "modelo": "VCB12H"
+  },
+  {
+    "codigoFabrica": "308X20",
+    "codigoSAP": 510133,
+    "cantidad": 1,
+    "modelo": "VCB18H"
+  },
+  {
+    "codigoFabrica": "308X212",
+    "codigoSAP": 510134,
+    "cantidad": 1,
+    "modelo": "VCB12H"
+  },
+  {
+    "codigoFabrica": "308X212",
+    "codigoSAP": 510134,
+    "cantidad": 1,
+    "modelo": "VCB18H"
+  },
+  {
+    "codigoFabrica": "308X219",
+    "codigoSAP": 510135,
+    "cantidad": 1,
+    "modelo": "VCB12H"
+  },
+  {
+    "codigoFabrica": "308X219",
+    "codigoSAP": 510135,
+    "cantidad": 1,
+    "modelo": "VCB18H"
+  },
+  {
+    "codigoFabrica": "308X94",
+    "codigoSAP": 510136,
+    "cantidad": 1,
+    "modelo": "VCB12H"
+  },
+  {
+    "codigoFabrica": "308X94",
+    "codigoSAP": 510136,
+    "cantidad": 1,
+    "modelo": "VCB18H"
+  },
+  {
+    "codigoFabrica": "401X59",
+    "codigoSAP": 510137,
+    "cantidad": 1,
+    "modelo": "VCB12H"
+  },
+  {
+    "codigoFabrica": "401X59",
+    "codigoSAP": 510137,
+    "cantidad": 1,
+    "modelo": "VCB18H"
+  },
+  {
+    "codigoFabrica": "401X62(1190)",
+    "codigoSAP": 510138,
+    "cantidad": 1,
+    "modelo": "VCB12H"
+  },
+  {
+    "codigoFabrica": "401X69(1151)",
+    "codigoSAP": 510139,
+    "cantidad": 1,
+    "modelo": "VCB12H"
+  },
+  {
+    "codigoFabrica": "401X69(1235)",
+    "codigoSAP": 510140,
+    "cantidad": 1,
+    "modelo": "VCB12H"
+  },
+  {
+    "codigoFabrica": "405X39",
+    "codigoSAP": 510141,
+    "cantidad": 1,
+    "modelo": "VCB12H"
+  },
+  {
+    "codigoFabrica": "405X39",
+    "codigoSAP": 510141,
+    "cantidad": 1,
+    "modelo": "VCB18H"
+  },
+  {
+    "codigoFabrica": "407X16",
+    "codigoSAP": 510142,
+    "cantidad": 1,
+    "modelo": "VCB12H"
+  },
+  {
+    "codigoFabrica": "407X16",
+    "codigoSAP": 510142,
+    "cantidad": 1,
+    "modelo": "VCB18H"
+  },
+  {
+    "codigoFabrica": "608N51",
+    "codigoSAP": 510143,
+    "cantidad": 1,
+    "modelo": "VCB12H"
+  },
+  {
+    "codigoFabrica": "301P06_02",
+    "codigoSAP": 510144,
+    "cantidad": 1,
+    "modelo": "VCB18H"
+  },
+  {
+    "codigoFabrica": "401X621(1810)",
+    "codigoSAP": 510145,
+    "cantidad": 1,
+    "modelo": "VCB18H"
+  },
+  {
+    "codigoFabrica": "401X691(1776)",
+    "codigoSAP": 510146,
+    "cantidad": 1,
+    "modelo": "VCB18H"
+  },
+  {
+    "codigoFabrica": "401X691(1860)",
+    "codigoSAP": 510147,
+    "cantidad": 1,
+    "modelo": "VCB18H"
+  },
+  {
+    "codigoFabrica": "608N53",
+    "codigoSAP": 510148,
+    "cantidad": 1,
+    "modelo": "VCB18H"
   }
 ];
