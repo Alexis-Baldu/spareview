@@ -11620,6 +11620,10 @@ const ubicacionData = [
     "ubicacion": "EA010603"
   },
   {
+    "codigoSAP": 505915,
+    "ubicacion": "EU030301"
+  },
+  {
     "codigoSAP": 505917,
     "ubicacion": "EA040202"
   },
@@ -16229,7 +16233,7 @@ const ubicacionData = [
   },
   {
     "codigoSAP": 508316,
-    "ubicacion": "EK040101"
+    "ubicacion": "EK050401"
   },
   {
     "codigoSAP": 508317,
@@ -17190,6 +17194,10 @@ const ubicacionData = [
   {
     "codigoSAP": 508686,
     "ubicacion": "EN020401"
+  },
+  {
+    "codigoSAP": 508690,
+    "ubicacion": "EK060501"
   },
   {
     "codigoSAP": 508694,
@@ -18972,6 +18980,10 @@ const ubicacionData = [
     "ubicacion": "EC020803"
   },
   {
+    "codigoSAP": 509190,
+    "ubicacion": "EN060101"
+  },
+  {
     "codigoSAP": 509204,
     "ubicacion": "EU050401"
   },
@@ -19978,6 +19990,10 @@ const ubicacionData = [
   {
     "codigoSAP": 509657,
     "ubicacion": "EN060201"
+  },
+  {
+    "codigoSAP": 509659,
+    "ubicacion": "EU020101"
   },
   {
     "codigoSAP": 509660,

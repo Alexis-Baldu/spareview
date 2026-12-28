@@ -67785,7 +67785,7 @@ window.repuestos = [
     "descripcion": "FILTRO INTERFERENCIA (VHCA-1000)",
     "tipoMaterial": "Repuesto",
     "fechaCreacion": "02-12-2026",
-    "Proveedor": "640003"
+    "Proveedor": "642674"
   },
   {
     "codigoSAP": 509679,
